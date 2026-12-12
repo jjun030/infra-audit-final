@@ -1,0 +1,9 @@
+auditlab | 16d_tf_state_list | started 2026-11-22 10:44:27Z
+> terraform.exe -chdir=terraform/school state list
+data.cloudstack_service_offering.small
+data.cloudstack_template.ubuntu
+data.cloudstack_zone.course
+cloudstack_instance.node["collector-1"]
+cloudstack_instance.node["collector-2"]
+cloudstack_instance.node["store"]
+exit 0 | ended 2026-11-22 10:44:27Z

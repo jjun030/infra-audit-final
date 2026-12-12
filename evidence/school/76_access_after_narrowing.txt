@@ -1,0 +1,18 @@
+auditlab | 76_access_after_narrowing | started 2026-11-23 01:59:35Z
+> python.exe -I access_matrix.py --narrow
+operator-pc  -> collector-1  tcp/8443  expect open got open
+operator-pc  -> store        tcp/22    expect open got open
+operator-pc  -> store        tcp/9443  expect deny got refused-or-dropped TimeoutError
+operator-pc  -> collector-2  tcp/9443  expect deny got refused-or-dropped TimeoutError
+store        -> collector-2  tcp/9443  expect open got open
+collector-1  -> collector-2  tcp/9443  expect open got open
+collector-1  -> store        tcp/9443  expect open got open
+collector-2  -> store        tcp/9443  expect open got open
+collector-1  -> store        tcp/22    expect deny got refused-or-dropped TimeoutError
+collector-2  -> collector-1  tcp/22    expect deny got refused-or-dropped TimeoutError
+collector-2  -> collector-1  tcp/8443  expect deny got refused-or-dropped TimeoutError
+store        -> collector-1  tcp/8443  expect deny got refused-or-dropped TimeoutError
+store        -> collector-2  tcp/8443  expect deny got refused-or-dropped TimeoutError
+store        -> collector-2  tcp/22    expect deny got refused-or-dropped TimeoutError
+paths 14 mismatches 0
+exit 0 | ended 2026-11-23 02:00:12Z

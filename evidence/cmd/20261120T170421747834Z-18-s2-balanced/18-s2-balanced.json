@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T17:04:23.2915182Z",
+  "Ended": "2026-11-20T17:05:19.8177523Z",
+  "Command": "python",
+  "Label": "18-s2-balanced",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

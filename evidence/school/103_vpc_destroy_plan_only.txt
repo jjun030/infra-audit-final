@@ -1,0 +1,21 @@
+auditlab | 103_vpc_destroy_plan_only | started 2026-11-23 08:02:55Z
+> python.exe -I vpc_destroy_plan.py
+vpc destroy plan (not saved, not applied): exit 0
+# cloudstack_instance.node["backup"] will be destroyed
+# cloudstack_instance.node["collector-1"] will be destroyed
+# cloudstack_instance.node["collector-2"] will be destroyed
+# cloudstack_instance.node["replica"] will be destroyed
+# cloudstack_instance.node["store"] will be destroyed
+# cloudstack_ipaddress.tier["app"] will be destroyed
+# cloudstack_ipaddress.tier["data"] will be destroyed
+# cloudstack_network.tier["app"] will be destroyed
+# cloudstack_network.tier["data"] will be destroyed
+# cloudstack_network_acl.tier["app"] will be destroyed
+# cloudstack_network_acl.tier["data"] will be destroyed
+# cloudstack_network_acl_rule.app will be destroyed
+# cloudstack_network_acl_rule.data will be destroyed
+# cloudstack_port_forward.app will be destroyed
+# cloudstack_port_forward.data will be destroyed
+# cloudstack_vpc.lab will be destroyed
+Plan: 0 to add, 0 to change, 16 to destroy.
+exit 0 | ended 2026-11-23 08:02:59Z

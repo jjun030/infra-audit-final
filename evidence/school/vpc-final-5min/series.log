@@ -1,0 +1,44 @@
+== before round 1: 2026-12-11T04:47:26+00:00 (KST 13:47:26) healthy=True pc_free_gib=7.5
+collector-1 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+collector-2 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+backup {"config_keys": ["backup_token", "ca", "role", "stores"], "cache_ttl": null, "role": "backup", "health": "ERR InvalidURL", "units(infra-audit,backup.timer,health.timer)": ["inactive", "active", "inactive"]}
+collector-1 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+collector-2 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+replica {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+store {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+round 1 start 2026-12-11T04:47:26+00:00 (KST 13:47:26)
+round 1 end 2026-12-11T04:52:57+00:00 (KST 13:52:57) exit 0
+20261211T044728072857Z-capacity-vpc-final-r1-240rps-300s {'peak_rps': 349, 'avg_rps': 239.9, 'p95_ms': 256.11, 'error_percent': 0.02, 'missing_before_replay': 5, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 75.2} SLO misses: none
+offered 240/s, served 239.9/s, p95 from schedule 265 ms, errors 0.02%, generator delay p95 16 ms
+== before round 2: 2026-12-11T04:53:03+00:00 (KST 13:53:03) healthy=True pc_free_gib=7.4
+collector-1 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+collector-2 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+backup {"config_keys": ["backup_token", "ca", "role", "stores"], "cache_ttl": null, "role": "backup", "health": "ERR InvalidURL", "units(infra-audit,backup.timer,health.timer)": ["inactive", "active", "inactive"]}
+collector-1 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+collector-2 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+replica {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+store {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+round 2 start 2026-12-11T04:53:03+00:00 (KST 13:53:03)
+round 2 end 2026-12-11T04:58:31+00:00 (KST 13:58:31) exit 0
+20261211T045304561582Z-capacity-vpc-final-r2-240rps-300s {'peak_rps': 406, 'avg_rps': 239.73, 'p95_ms': 593.08, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 70.9} SLO misses: none
+offered 240/s, served 239.7/s, p95 from schedule 764 ms, errors 0.00%, generator delay p95 69 ms
+== before round 3: 2026-12-11T04:58:37+00:00 (KST 13:58:37) healthy=True pc_free_gib=7.4
+collector-1 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+collector-2 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+backup {"config_keys": ["backup_token", "ca", "role", "stores"], "cache_ttl": null, "role": "backup", "health": "ERR InvalidURL", "units(infra-audit,backup.timer,health.timer)": ["inactive", "active", "inactive"]}
+collector-1 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+collector-2 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+replica {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+store {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+round 3 start 2026-12-11T04:58:37+00:00 (KST 13:58:37)
+round 3 end 2026-12-11T05:04:04+00:00 (KST 14:04:04) exit 0
+20261211T045838620243Z-capacity-vpc-final-r3-240rps-300s {'peak_rps': 402, 'avg_rps': 239.93, 'p95_ms': 573.36, 'error_percent': 0.01, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 76.8} SLO misses: none
+offered 240/s, served 239.9/s, p95 from schedule 898 ms, errors 0.01%, generator delay p95 251 ms
+== after series: 2026-12-11T05:04:10+00:00 (KST 14:04:10) healthy=True
+collector-1 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+collector-2 via VPN /health HTTP 200 keys=['process'] {'process': 'up'}
+backup {"config_keys": ["backup_token", "ca", "role", "stores"], "cache_ttl": null, "role": "backup", "health": "ERR InvalidURL", "units(infra-audit,backup.timer,health.timer)": ["inactive", "active", "inactive"]}
+collector-1 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+collector-2 {"config_keys": ["bind", "ca", "cache_ttl", "cert", "heartbeat_timeout", "key", "port", "read_token", "role", "store", "stores", "upstream_read", "upstream_write", "write_token"], "cache_ttl": 0.0, "role": "collector", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+replica {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}
+store {"config_keys": ["backup_token", "bind", "ca", "cache_ttl", "cert", "db", "heartbeat_timeout", "key", "peers", "port", "read_token", "replication_token", "role", "write_token"], "cache_ttl": 0, "role": "store", "health": {"http": 200, "process": "up"}, "units(infra-audit,backup.timer,health.timer)": ["active", "inactive", "active"]}

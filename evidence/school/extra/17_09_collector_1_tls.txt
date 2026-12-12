@@ -1,0 +1,13 @@
+auditlab | 17_09_collector_1_tls | started 2026-11-22 10:45:42Z
+> python.exe -I node_extra.py tls collector-1
+[auditlab-collector-1]
+$ openssl x509 -in /etc/infra-audit/tls.pem -noout -subject -issuer -dates -ext subjectAltName,extendedKeyUsage
+  subject=CN = auditlab-collector-1
+  issuer=CN = auditlab-ca
+  notBefore=Nov 22 10:25:24 2026 GMT
+  notAfter=Jan 21 10:25:24 2027 GMT
+  X509v3 Subject Alternative Name:
+      IP Address:<collector-1>
+  X509v3 Extended Key Usage:
+      TLS Web Server Authentication
+exit 0 | ended 2026-11-22 10:45:43Z

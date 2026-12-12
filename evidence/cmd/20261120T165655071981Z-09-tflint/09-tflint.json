@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:56:55.6473811Z",
+  "Ended": "2026-11-20T16:56:57.4309814Z",
+  "Command": "tflint.exe",
+  "Label": "09-tflint",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

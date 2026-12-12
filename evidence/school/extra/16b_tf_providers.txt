@@ -1,0 +1,12 @@
+auditlab | 16b_tf_providers | started 2026-11-22 10:44:15Z
+> terraform.exe -chdir=terraform/school providers
+
+Providers required by configuration:
+.
+└── provider[registry.terraform.io/cloudstack/cloudstack] 0.5.0
+
+Providers required by state:
+
+    provider[registry.terraform.io/cloudstack/cloudstack]
+
+exit 0 | ended 2026-11-22 10:44:16Z

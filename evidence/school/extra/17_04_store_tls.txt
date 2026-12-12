@@ -1,0 +1,13 @@
+auditlab | 17_04_store_tls | started 2026-11-22 10:45:14Z
+> python.exe -I node_extra.py tls store
+[auditlab-store]
+$ openssl x509 -in /etc/infra-audit/tls.pem -noout -subject -issuer -dates -ext subjectAltName,extendedKeyUsage
+  subject=CN = auditlab-store
+  issuer=CN = auditlab-ca
+  notBefore=Nov 22 10:25:25 2026 GMT
+  notAfter=Jan 21 10:25:25 2027 GMT
+  X509v3 Subject Alternative Name:
+      IP Address:<store>
+  X509v3 Extended Key Usage:
+      TLS Web Server Authentication
+exit 0 | ended 2026-11-22 10:45:15Z

@@ -1,0 +1,8 @@
+auditlab | 16a_tf_version | started 2026-11-22 10:44:09Z
+> terraform.exe version
+Terraform v1.9.8
+on windows_amd64
+
+Your version of Terraform is out of date! The latest version
+is 1.17.2. You can update by downloading from https://www.terraform.io/downloads.html
+exit 0 | ended 2026-11-22 10:44:10Z

@@ -1,0 +1,6 @@
+auditlab | 11_pre_destroy_backup | started 2026-11-22 10:20:52Z
+> python.exe -I pre_destroy_backup.py
+integrity ok
+events in backup 34623 bytes 8523776 sha256 a6baccbcb625f4c20f753aeac7fd555ab43791cd1cafa50473e066de1245d33f
+runs 51 ids recorded as stored 34620 absent from final backup 0
+exit 0 | ended 2026-11-22 10:20:56Z

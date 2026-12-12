@@ -1,0 +1,72 @@
+{
+ "scope": "local, synthetic events, folders in one temporary directory (mock, not two physical devices); code of 2026-12-07",
+ "results": {
+  "divergent_copies": {
+   "sent": 1,
+   "conflict_sent": false,
+   "primary_kept": "ok",
+   "mirror_kept": "denied",
+   "cli_conflicts": 1
+  },
+  "same_file": {
+   "cases": {
+    "same path": {
+     "status": "partial",
+     "copies": 1,
+     "required": 2,
+     "kept": false
+    },
+    "other spelling": {
+     "status": "partial",
+     "copies": 1,
+     "required": 2,
+     "kept": false
+    },
+    "symlink": {
+     "status": "partial",
+     "copies": 1,
+     "required": 2,
+     "kept": false
+    },
+    "hard link": {
+     "status": "partial",
+     "copies": 1,
+     "required": 2,
+     "kept": false
+    }
+   },
+   "cli_exit_code": 3
+  },
+  "recovery": {
+   "expected": 10,
+   "refilled_primary": 10,
+   "stored": 10,
+   "duplicates": 0
+  },
+  "same_id": {
+   "retry_same_body": {
+    "status": "kept",
+    "copies": 2,
+    "required": 2,
+    "kept": true
+   },
+   "different_body": {
+    "status": "conflict",
+    "copies": 0,
+    "required": 2,
+    "kept": false
+   },
+   "cli_exit_code": 4,
+   "both_spools_still_hold": "result=ok"
+  },
+  "unreadable": {
+   "empty_spool_waiting": 0,
+   "both_unreadable": "SpoolError",
+   "one_unreadable": {
+    "waiting": 1,
+    "unreadable": 1
+   },
+   "cli_exit_code": 5
+  }
+ }
+}

@@ -1,0 +1,8 @@
+auditlab | 50_spool_replay_after_r1 | started 2026-11-22 18:44:33Z
+> python.exe -I spool_replay.py failover-both-loss-backup-ack-r1
+round failover-both-loss-backup-ack-r1 spool before 55
+spool after 0
+auditlab-store: 155 of 155 IDs
+auditlab-collector-2: 155 of 155 IDs
+auditlab-collector-1: 155 of 155 IDs
+exit 0 | ended 2026-11-22 18:45:08Z

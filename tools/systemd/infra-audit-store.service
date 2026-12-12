@@ -1,0 +1,20 @@
+[Unit]
+Description=Audit journal replica
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=infra-audit-store
+WorkingDirectory=/var/lib/infra-audit-store
+LoadCredential=config.json:/etc/infra-audit/replica.json
+LoadCredential=tls.key:/etc/infra-audit/tls.key
+ExecStart=/usr/bin/python3 /opt/infra-audit/service.py %d/config.json
+Restart=on-failure
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

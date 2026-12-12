@@ -1,0 +1,34 @@
+{
+  "run_id": "20261122T112038793874Z-internal-small-c2-surge-cache-r1",
+  "name": "internal-small-c2-surge-cache-r1",
+  "environment": "school-internal",
+  "collectors": 2,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "generator_processes": 4,
+  "peak_rps": 1514,
+  "avg_rps": 457.30272357404215,
+  "load_s": 10.491955881000024,
+  "p95_ms": 120.5136260000188,
+  "p95_write_ms": 351.03327500002024,
+  "p95_read_ms": 39.77351099999282,
+  "error_percent": 0.041666666666666664,
+  "error_causes": {
+    "TimeoutError|TimeoutError": 2
+  },
+  "cache_hit_percent": 98.27777777777777,
+  "replayed": 2,
+  "missing_after_replay": 0,
+  "missing_before_replay": 2,
+  "duplicate_rows": 0,
+  "acked_missing": 0,
+  "client_cpu_percent": 20.04136980004597,
+  "node_cpu_seconds": {
+    "store": 3.34,
+    "collector-1": 4.62,
+    "collector-2": 4.5
+  },
+  "node_cpu_window_s": 14.417676700000811,
+  "slo_misses": []
+}

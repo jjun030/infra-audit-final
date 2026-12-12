@@ -1,0 +1,43 @@
+source: copy of this checkout
+new folder has .work or .terraform: False
+terraform and tflint come from PATH; no provider cache or plugin directory is configured
+[ok] README 1: missing inputs are named -> exit 1 (expected 1, must show: missing)
+    missing C:\Users\[USER]\AppData\Local\Temp\auditlab 새 폴더 orakn5j8\DKU-InfraAudit\secret.tfvars: create it with two lines, api_key = "..." and secret_key = "..." (CloudStack console > account > API keys). It must stay outside the repository.
+inputs: throwaway test values
+[ok] README 1: inputs present, tools found on PATH -> exit 0 (expected 0, must show: terraform:)
+    vpc.tfvars: {'admin_cidr': 'set', 'ssh_public_key': 'set', 'prefix': 'set'}
+    openssl: C:\Program Files\Git\ucrt64\bin\openssl.EXE
+    terraform: C:\Users\[USER]\Desktop\대학교\3학년 2학기\인프라설계및구축\infra-audit\.work\terraform\terraform.EXE
+    tflint: C:\Users\[USER]\Desktop\대학교\3학년 2학기\인프라설계및구축\infra-audit\.work\tflint\tflint.EXE
+injected: terraform/vpc/broken.tf with a syntax error
+[FAILED] README 2: terraform -chdir=terraform/vpc init -> exit 1 (expected 0, must show: Terraform has been successfully initialized)
+    Error: Terraform encountered problems during initialisation, including problems
+    Error: Invalid expression
+      on broken.tf line 2, in resource "cloudstack_vpc" "broken":
+       2:   name = 
+       3: }
+    Expected the start of an expression, but found an invalid expression token.
+[FAILED] README 2: terraform -chdir=terraform/vpc fmt -check -> exit 2 (expected 0)
+    [31m│[0m [0m[1m[31mError: [0m[0m[1mInvalid expression[0m
+    [31m│[0m [0m
+    [31m│[0m [0mExpected the start of an expression, but found an invalid expression token.
+    [31m╵[0m[0m
+    [0m[0m
+[FAILED] README 2: terraform -chdir=terraform/vpc validate -> exit 1 (expected 0, must show: Success!)
+    Error: Invalid expression
+      on broken.tf line 2, in resource "cloudstack_vpc" "broken":
+       2:   name = 
+       3: }
+    Expected the start of an expression, but found an invalid expression token.
+[FAILED] README 2: tflint --chdir=terraform/vpc -> exit 1 (expected 0)
+    [31mError[0m: Invalid expression
+      on terraform\vpc\broken.tf line 2, in resource "cloudstack_vpc" "broken":
+       2:   name = 
+       3: }
+    Expected the start of an expression, but found an invalid expression token.
+[ok] README 3-A: deploy_vpc.py --prepare-only (new CA and tokens) -> exit 0 (expected 0, must show: new tokens)
+    new private CA in C:\Users\[USER]\AppData\Local\Temp\auditlab 새 폴더 orakn5j8\DKU-InfraAudit\work\pki-vpc
+    new tokens in C:\Users\[USER]\AppData\Local\Temp\auditlab 새 폴더 orakn5j8\DKU-InfraAudit\work\pki-vpc\tokens.json (values not shown)
+[ok] README 3-A: deploy_vpc.py --rehearsal (write/read on loopback) -> exit 0 (expected 0, must show: 'replica_has_event': True)
+    loopback rehearsal {'post_201': True, 'repeat_200': True, 'read_200': True, 'read_token_cannot_write': True, 'replica_has_event': True}
+failed steps: ['README 2: terraform -chdir=terraform/vpc init', 'README 2: terraform -chdir=terraform/vpc fmt -check', 'README 2: terraform -chdir=terraform/vpc validate', 'README 2: tflint --chdir=terraform/vpc']; nothing was applied

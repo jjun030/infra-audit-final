@@ -1,0 +1,26 @@
+empty work folder with spaces and Korean in its path; old pki or DB: False
+[ok] inputs missing: settings.py names what to create -> exit 1
+    missing C:\Users\[USER]\AppData\Local\Temp\auditlab fresh 폴더 vdmmzqa3\secret.tfvars: create it with two lines, api_key = "..." and secret_key = "..." (CloudStack console > account > API keys). It must stay outside the repository.
+[ok] vpc.tfvars missing: tf_vpc.py names what to set -> exit 1
+    missing C:\Users\[USER]\AppData\Local\Temp\auditlab fresh 폴더 vdmmzqa3\work\vpc.tfvars: copy terraform/vpc/terraform.tfvars.example there and set admin_cidr (the VPN exit address the VMs see, /32) and ssh_public_key (the .pub line of a dedicated Ed25519 key).
+[ok] inputs present -> exit 0
+    secret.tfvars: present (values not shown)
+    vpc.tfvars: {'admin_cidr': 'set', 'ssh_public_key': 'set', 'prefix': 'set'}
+    openssl: C:\Program Files\Git\ucrt64\bin\openssl.EXE
+[ok] terraform init (copy of terraform/vpc, no state) -> exit 0
+    should now work.
+    If you ever set or change modules or backend configuration for Terraform,
+    rerun this command to reinitialize your working directory. If you forget, other
+    commands will detect it and remind you to do so if necessary.
+[ok] terraform fmt -check -> exit 0
+[ok] terraform validate -> exit 0
+    Success! The configuration is valid.
+[ok] tflint -> exit 0
+[ok] new private CA and tokens -> exit 0
+    new private CA in C:\Users\[USER]\AppData\Local\Temp\auditlab fresh 폴더 vdmmzqa3\work\pki-vpc
+    new tokens in C:\Users\[USER]\AppData\Local\Temp\auditlab fresh 폴더 vdmmzqa3\work\pki-vpc\tokens.json (values not shown)
+    created: ['ca.key', 'ca.pem', 'tokens.json']
+    differs from the operator's real tokens: True
+[ok] loopback service: write, repeat, read, role check, replication -> exit 0
+    loopback rehearsal {'post_201': True, 'repeat_200': True, 'read_200': True, 'read_token_cannot_write': True, 'replica_has_event': True}
+no cloud resource was read or changed; throwaway values only

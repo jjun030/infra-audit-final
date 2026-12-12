@@ -1,0 +1,68 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # cloudstack_instance.node["collector-1"] will be destroyed
+  - resource "cloudstack_instance" "node" {
+      - display_name     = "auditlab-collector-1" -> null
+      - expunge          = true -> null
+      - id               = "c19fab7e-d6db-4ba2-800b-b09ea43e23d1" -> null
+      - ip_address       = "x.x.x.x" -> null
+      - name             = "auditlab-collector-1" -> null
+      - network_id       = "****" -> null
+      - root_disk_size   = 20 -> null
+      - service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba" -> null
+      - start_vm         = true -> null
+      - tags             = {} -> null
+      - template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8" -> null
+      - uefi             = false -> null
+      - user_data        = "****"
+      - zone             = "DKU" -> null
+        # (2 unchanged attributes hidden)
+    }
+
+  # cloudstack_instance.node["collector-2"] will be destroyed
+  - resource "cloudstack_instance" "node" {
+      - display_name     = "auditlab-collector-2" -> null
+      - expunge          = true -> null
+      - id               = "6dd526f1-668b-4eda-a873-1e5b95836fc4" -> null
+      - ip_address       = "x.x.x.x" -> null
+      - name             = "auditlab-collector-2" -> null
+      - network_id       = "****" -> null
+      - root_disk_size   = 20 -> null
+      - service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba" -> null
+      - start_vm         = true -> null
+      - tags             = {} -> null
+      - template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8" -> null
+      - uefi             = false -> null
+      - user_data        = "****"
+      - zone             = "DKU" -> null
+        # (2 unchanged attributes hidden)
+    }
+
+  # cloudstack_instance.node["store"] will be destroyed
+  - resource "cloudstack_instance" "node" {
+      - display_name     = "auditlab-store" -> null
+      - expunge          = true -> null
+      - id               = "da8c236a-6099-49a4-8d69-0b317f044417" -> null
+      - ip_address       = "x.x.x.x" -> null
+      - name             = "auditlab-store" -> null
+      - network_id       = "****" -> null
+      - root_disk_size   = 20 -> null
+      - service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba" -> null
+      - start_vm         = true -> null
+      - tags             = {} -> null
+      - template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8" -> null
+      - uefi             = false -> null
+      - user_data        = "****"
+      - zone             = "DKU" -> null
+        # (2 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 3 to destroy.
+
+Changes to Outputs:
+  - node_addresses = (sensitive value) -> null

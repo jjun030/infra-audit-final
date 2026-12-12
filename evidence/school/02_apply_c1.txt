@@ -1,0 +1,25 @@
+auditlab | terraform apply c1 | collector_count = 1
+pre-check passed: 2 add, 0 change, 0 destroy; existing VMs 6
+Started UTC: 2026-11-22T09:15:35+00:00
+> terraform apply c1.tfplan
+cloudstack_instance.node["collector-1"]: Creating...
+cloudstack_instance.node["store"]: Creating...
+cloudstack_instance.node["collector-1"]: Creation complete after 22s [id=c8c6986f-f3ff-4b44-8e54-47faaf838da5]
+cloudstack_instance.node["store"]: Creation complete after 37s [id=a35a3858-e233-4ba7-8af1-045c06ee0863]
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+Outputs:
+node_addresses = <sensitive>
+apply exit: 0    Ended UTC: 2026-11-22T09:16:14+00:00
+> terraform state list
+  data.cloudstack_service_offering.small
+  data.cloudstack_template.ubuntu
+  data.cloudstack_zone.course
+  cloudstack_instance.node["collector-1"]
+  cloudstack_instance.node["store"]
+Compared UTC: 2026-11-22T09:16:15+00:00
+name | in state | in CloudStack with same id | VM state
+auditlab-store | True | True | Running
+auditlab-collector-1 | True | True | Running
+pre-existing VMs unchanged (id, name, state, created): True (6)
+VMs outside state created during apply: 0
+total VMs: 6 -> 8

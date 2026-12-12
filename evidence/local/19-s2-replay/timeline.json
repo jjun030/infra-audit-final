@@ -1,0 +1,50 @@
+[
+  {
+    "step": "store_started",
+    "utc": "2026-11-20T17:06:01.783+00:00"
+  },
+  {
+    "step": "normal_start",
+    "utc": "2026-11-20T17:06:05.537+00:00"
+  },
+  {
+    "step": "normal_done",
+    "utc": "2026-11-20T17:06:07.874+00:00"
+  },
+  {
+    "step": "surge_start",
+    "utc": "2026-11-20T17:06:12.249+00:00"
+  },
+  {
+    "step": "surge_post_load_probe_started",
+    "utc": "2026-11-20T17:06:20.175+00:00"
+  },
+  {
+    "step": "surge_post_load_probe_completed",
+    "utc": "2026-11-20T17:06:20.237+00:00",
+    "replay_count": 0,
+    "replay_acked": 0
+  },
+  {
+    "step": "surge_done",
+    "utc": "2026-11-20T17:06:20.256+00:00"
+  },
+  {
+    "step": "scaled_start",
+    "utc": "2026-11-20T17:06:24.015+00:00"
+  },
+  {
+    "step": "scaled_post_load_probe_started",
+    "utc": "2026-11-20T17:06:30.003+00:00"
+  },
+  {
+    "step": "scaled_post_load_probe_completed",
+    "utc": "2026-11-20T17:06:30.047+00:00",
+    "replay_count": 0,
+    "replay_acked": 0
+  },
+  {
+    "step": "scaled_done",
+    "utc": "2026-11-20T17:06:30.059+00:00"
+  }
+]

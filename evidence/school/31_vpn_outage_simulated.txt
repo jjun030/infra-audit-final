@@ -1,0 +1,9 @@
+auditlab | 31_vpn_outage_simulated | started 2026-11-22 14:01:04Z
+> python.exe school-resilience.py vpn --config client.json --repeats 3
+20261122T140105803706Z-vpn-r1 {'spool_pending': 0, 'missing_after_replay': 0, 'duplicate_rows': {'primary': 0, 'replica': 0, 'backup': 0}} SLO misses: none
+round 1: outage 63.9 s, spool 250, resent in 15.4 s, missing {'primary': 0, 'replica': 0, 'backup': 0}, pending 0
+20261122T140301177020Z-vpn-r2 {'spool_pending': 0, 'missing_after_replay': 0, 'duplicate_rows': {'primary': 0, 'replica': 0, 'backup': 0}} SLO misses: none
+round 2: outage 64.8 s, spool 250, resent in 15.5 s, missing {'primary': 0, 'replica': 0, 'backup': 0}, pending 0
+20261122T140503135619Z-vpn-r3 {'spool_pending': 0, 'missing_after_replay': 0, 'duplicate_rows': {'primary': 0, 'replica': 0, 'backup': 0}} SLO misses: none
+round 3: outage 65.2 s, spool 250, resent in 15.3 s, missing {'primary': 0, 'replica': 0, 'backup': 0}, pending 0
+exit 0 | ended 2026-11-22 14:07:01Z

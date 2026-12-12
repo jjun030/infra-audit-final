@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:59:33.1731327Z",
+  "Ended": "2026-11-20T16:59:35.3991668Z",
+  "Command": "python",
+  "Label": "16-plan-policy",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

@@ -1,0 +1,7 @@
+Compared UTC: 2026-11-22T09:16:15+00:00
+name | in state | in CloudStack with same id | VM state
+auditlab-store | True | True | Running
+auditlab-collector-1 | True | True | Running
+pre-existing VMs unchanged (id, name, state, created): True (6)
+VMs outside state created during apply: 0
+total VMs: 6 -> 8

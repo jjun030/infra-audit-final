@@ -1,0 +1,18 @@
+[
+  {
+    "step": "store_started",
+    "utc": "2026-11-20T16:59:15.070+00:00"
+  },
+  {
+    "step": "backup_committed",
+    "utc": "2026-11-20T16:59:18.671+00:00"
+  },
+  {
+    "step": "store_terminated",
+    "utc": "2026-11-20T16:59:19.371+00:00"
+  },
+  {
+    "step": "store_restored_and_queue_replayed",
+    "utc": "2026-11-20T16:59:23.647+00:00"
+  }
+]

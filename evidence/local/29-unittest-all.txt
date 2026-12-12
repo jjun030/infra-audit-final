@@ -1,0 +1,288 @@
+# 2026-12-07 local container (Linux, Python 3.13.18), python -m unittest discover -s tests -v (AUDITLAB_WRITE_EVIDENCE=1)
+# The two "WRONG" lines inside test_wrongly_judged_fixture_fails_the_run are intended: that test plugs the old (no-op skipping) check back in and asserts the self-test catches it. ResourceWarning lines come from an unchanged original test.
+test_new_runs_record_planned_peak_and_offered_rate_apart (test_capacity_rates.CapacityRates.test_new_runs_record_planned_peak_and_offered_rate_apart) ... ok
+test_planned_peak_reads_both_formats (test_capacity_rates.CapacityRates.test_planned_peak_reads_both_formats) ... ok
+test_saved_runs_from_before_the_change_still_read (test_capacity_rates.CapacityRates.test_saved_runs_from_before_the_change_still_read) ... ok
+test_reads_the_final_vpc_config_first (test_dashboard_bridge.Bridge.test_reads_the_final_vpc_config_first) ... ok
+test_viewing_is_read_only_and_a_real_heartbeat_counts (test_dashboard_bridge.Bridge.test_viewing_is_read_only_and_a_real_heartbeat_counts) ... ok
+test_ack_alone_does_not_empty_the_spool (test_durability.Durability.test_ack_alone_does_not_empty_the_spool) ... ok
+test_acked_after_backup_survives_store_loss (test_durability.Durability.test_acked_after_backup_survives_store_loss) ... ok
+test_backup_releases_only_what_it_covers (test_durability.Durability.test_backup_releases_only_what_it_covers) ... ok
+test_backup_routes_are_internal_and_role_separated (test_durability.Durability.test_backup_routes_are_internal_and_role_separated) ... ok
+test_empty_journal_can_be_backed_up (test_durability.Durability.test_empty_journal_can_be_backed_up) ... ok
+test_healthcheck_sees_a_dead_store_behind_a_live_collector (test_durability.Durability.test_healthcheck_sees_a_dead_store_behind_a_live_collector) ... ok
+test_idle_journal_is_not_copied_again (test_durability.Durability.test_idle_journal_is_not_copied_again) ... ok
+test_restored_journal_is_copied_again (test_durability.Durability.test_restored_journal_is_copied_again) ... ok
+test_stale_claim_cannot_cover_a_reused_row (test_durability.Durability.test_stale_claim_cannot_cover_a_reused_row) ... ok
+test_summary_totals_equal_a_full_scan (test_durability.Durability.test_summary_totals_equal_a_full_scan) ... ok
+test_full_create_passes (test_plan_policy.PlanPolicy.test_full_create_passes) ... ok
+test_open_ingress_on_an_existing_rule_is_refused (test_plan_policy.PlanPolicy.test_open_ingress_on_an_existing_rule_is_refused) ... ok
+test_partial_create_like_87 (test_plan_policy.PlanPolicy.test_partial_create_like_87) ... ok
+test_six_vms_in_total_is_refused_even_if_five_exist (test_plan_policy.PlanPolicy.test_six_vms_in_total_is_refused_even_if_five_exist) ... ok
+test_wrongly_judged_fixture_fails_the_run (test_plan_policy.PlanPolicy.test_wrongly_judged_fixture_fails_the_run) ... EVIDENCE fixture[compliant] as intended
+EVIDENCE fixture[compliant, partly existing] WRONG {"scope": true, "size": false, "ingress": true, "forwards": true}
+EVIDENCE fixture[open SSH ingress] as intended
+EVIDENCE fixture[open SSH ingress on an existing rule] WRONG {"scope": true, "size": false, "ingress": true, "forwards": true}
+EVIDENCE fixture[port forward to the store] as intended
+EVIDENCE fixture[foreign VM name] as intended
+EVIDENCE fixture[plan deletes a VM] as intended
+EVIDENCE fixture[compliant] as intended
+EVIDENCE fixture[compliant, partly existing] as intended
+EVIDENCE fixture[open SSH ingress] as intended
+EVIDENCE fixture[open SSH ingress on an existing rule] as intended
+EVIDENCE fixture[port forward to the store] as intended
+EVIDENCE fixture[foreign VM name] as intended
+EVIDENCE fixture[plan deletes a VM] as intended
+ok
+test_checker_errors_are_never_read_as_pass_or_violation (test_plan_policy.Verdict.test_checker_errors_are_never_read_as_pass_or_violation) ... ok
+test_exit_codes_and_lines_agree (test_plan_policy.Verdict.test_exit_codes_and_lines_agree) ... ok
+test_fresh_folder_check_reads_the_verdict (test_plan_policy.Verdict.test_fresh_folder_check_reads_the_verdict) ... ok
+test_a_wiped_primary_is_rebuilt_from_the_replica (test_replication.Replication.test_a_wiped_primary_is_rebuilt_from_the_replica) ... ok
+test_backup_is_incremental_and_survives_one_dead_store (test_replication.Replication.test_backup_is_incremental_and_survives_one_dead_store) ... ALERT backup source unreachable: ConnectionRefusedError
+ok
+test_health_reports_a_store_hidden_by_failover (test_replication.Replication.test_health_reports_a_store_hidden_by_failover) ... ok
+test_losing_both_stores_after_replication_loses_nothing (test_replication.Replication.test_losing_both_stores_after_replication_loses_nothing) ... ok
+test_only_the_backup_releases_the_spool (test_replication.Replication.test_only_the_backup_releases_the_spool) ... ok
+test_paging_crosses_page_boundaries (test_replication.Replication.test_paging_crosses_page_boundaries) ... ok
+test_writes_continue_without_the_primary_and_return_to_it (test_replication.Replication.test_writes_continue_without_the_primary_and_return_to_it) ... ok
+test_old_config_still_works (test_roles.LegacyStoreConfig.test_old_config_still_works) ... ok
+test_backup_runs_with_its_single_token (test_roles.Roles.test_backup_runs_with_its_single_token) ... ok
+test_collector_keeps_its_own_two_routes (test_roles.Roles.test_collector_keeps_its_own_two_routes) ... ok
+test_role_matrix (test_roles.Roles.test_role_matrix) ... ok
+test_apply_then_rollback_restores_the_old_bytes (test_roles_vpc.Rehearsal.test_apply_then_rollback_restores_the_old_bytes) ... plan 20261207T100646Z: tokens on this PC ['read', 'upstream_read', 'upstream_write', 'write']; to add ['replication', 'backup']
+  auditlab-vpc-store: config.json on VM matches work/pki-vpc/store.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-replica: config.json on VM matches work/pki-vpc/replica.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-backup: config.json on VM matches work/pki-vpc/backup.json: True
+    config keys: add ['backup_token'], remove ['upstream_read', 'upstream_write'], change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    /opt/infra-audit/backup.py: replace with this repository version
+    then: one backup run, timer back on
+  collector-1, collector-2: not touched (they use upstream_read/upstream_write, which keep working)
+  not touched anywhere: certificates, ufw, Terraform, journals, VM count
+this PC: added tokens ['replication', 'backup'] to work/pki-vpc/tokens.json (values not shown); old file kept as tokens.json.bak-20261207T100646Z
+auditlab-vpc-store: rollback copy in /etc/infra-audit/rollback-20261207T100646Z (config.json, service.py)
+auditlab-vpc-replica: rollback copy in /etc/infra-audit/rollback-20261207T100646Z (config.json, service.py)
+auditlab-vpc-backup: rollback copy in /etc/infra-audit/rollback-20261207T100646Z (config.json, service.py, backup.py)
+auditlab-vpc-backup: backup timer stopped for the change
+auditlab-vpc-store: service.py and config replaced, restarted, healthy True
+auditlab-vpc-replica: service.py and config replaced, restarted, healthy True
+auditlab-vpc-backup: service.py, backup.py and config replaced, one run exit 1, timer on
+next: python -I roles_vpc.py check   (rollback: python -I roles_vpc.py rollback --stamp 20261207T100646Z)
+auditlab-vpc-store: restore /etc/infra-audit/rollback-20261207T100646Z
+auditlab-vpc-replica: restore /etc/infra-audit/rollback-20261207T100646Z
+auditlab-vpc-backup: restore /etc/infra-audit/rollback-20261207T100646Z
+auditlab-vpc-store: restored and restarted, healthy True
+auditlab-vpc-replica: restored and restarted, healthy True
+auditlab-vpc-backup: restored, one run exit 1, timer on
+this PC: work/pki-vpc/{role}.json restored; the two extra tokens in tokens.json are unused by the old configs
+ok
+test_check_fails_on_shared_tokens (test_roles_vpc.Rehearsal.test_check_fails_on_shared_tokens) ... check 20261207T100646Z: from auditlab-vpc-collector-1 to both stores, 6 tokens x 4 routes (tokens not shown)
+  store   upstream_write events     -> 201  expect 201
+  store   upstream_write summary    -> 403  expect 403
+  store   upstream_write changes    -> 403  expect 403
+  store   upstream_write backup-ack -> 409  expect 403  MISMATCH
+  store   upstream_read  events     -> 403  expect 403
+  store   upstream_read  summary    -> 200  expect 200
+  store   upstream_read  changes    -> 200  expect 403  MISMATCH
+  store   upstream_read  backup-ack -> 403  expect 403
+  store   replication    events     -> 403  expect 403
+  store   replication    summary    -> 403  expect 403
+  store   replication    changes    -> 403  expect 200  MISMATCH
+  store   replication    backup-ack -> 403  expect 403
+  store   backup         events     -> 403  expect 403
+  store   backup         summary    -> 403  expect 403
+  store   backup         changes    -> 403  expect 200  MISMATCH
+  store   backup         backup-ack -> 403  expect 409  MISMATCH
+  store   write          events     -> 403  expect 403
+  store   write          summary    -> 403  expect 403
+  store   write          changes    -> 403  expect 403
+  store   write          backup-ack -> 403  expect 403
+  store   read           events     -> 403  expect 403
+  store   read           summary    -> 403  expect 403
+  store   read           changes    -> 403  expect 403
+  store   read           backup-ack -> 403  expect 403
+  replica upstream_write events     -> 201  expect 201
+  replica upstream_write summary    -> 403  expect 403
+  replica upstream_write changes    -> 403  expect 403
+  replica upstream_write backup-ack -> 409  expect 403  MISMATCH
+  replica upstream_read  events     -> 403  expect 403
+  replica upstream_read  summary    -> 200  expect 200
+  replica upstream_read  changes    -> 200  expect 403  MISMATCH
+  replica upstream_read  backup-ack -> 403  expect 403
+  replica replication    events     -> 403  expect 403
+  replica replication    summary    -> 403  expect 403
+  replica replication    changes    -> 403  expect 200  MISMATCH
+  replica replication    backup-ack -> 403  expect 403
+  replica backup         events     -> 403  expect 403
+  replica backup         summary    -> 403  expect 403
+  replica backup         changes    -> 403  expect 200  MISMATCH
+  replica backup         backup-ack -> 403  expect 409  MISMATCH
+  replica write          events     -> 403  expect 403
+  replica write          summary    -> 403  expect 403
+  replica write          changes    -> 403  expect 403
+  replica write          backup-ack -> 403  expect 403
+  replica read           events     -> 403  expect 403
+  replica read           summary    -> 403  expect 403
+  replica read           changes    -> 403  expect 403
+  replica read           backup-ack -> 403  expect 403
+matrix: 48 calls, 48 of 48 combinations present, problems 10
+collector record token on /backup-ack: [409, 409] (expect 403)
+check events on store 2, on replica 2 before the backup run
+backup run on store: watermark 0 -> 0, covers this check's newest row: False
+backup run on replica: watermark 0 -> 0, covers this check's newest row: False
+test event role-check-20261207t100646z-store-upstream-write: store True, replica True, backup copy False
+test event role-check-20261207t100646z-replica-upstream-write: store True, replica True, backup copy False
+backup service exit 1; '403' in its log: False; other check IDs found: 0
+  PROBLEM store/upstream_write/backup-ack: 409, expected 403
+  PROBLEM store/upstream_read/changes: 200, expected 403
+  PROBLEM store/replication/changes: 403, expected 200
+  PROBLEM store/backup/changes: 403, expected 200
+  PROBLEM store/backup/backup-ack: 403, expected 409
+  PROBLEM replica/upstream_write/backup-ack: 409, expected 403
+  PROBLEM replica/upstream_read/changes: 200, expected 403
+  PROBLEM replica/replication/changes: 403, expected 200
+  PROBLEM replica/backup/changes: 403, expected 200
+  PROBLEM replica/backup/backup-ack: 403, expected 409
+  PROBLEM test event role-check-20261207t100646z-replica-upstream-write not on backup
+  PROBLEM test event role-check-20261207t100646z-store-upstream-write not on backup
+  PROBLEM backup run exit 1
+  PROBLEM backup watermark on store does not cover the test events
+  PROBLEM backup watermark on replica does not cover the test events
+RESULT FAIL
+ok
+test_check_passes_on_split_roles (test_roles_vpc.Rehearsal.test_check_passes_on_split_roles) ... check 20261207T100646Z: from auditlab-vpc-collector-1 to both stores, 6 tokens x 4 routes (tokens not shown)
+  store   upstream_write events     -> 201  expect 201
+  store   upstream_write summary    -> 403  expect 403
+  store   upstream_write changes    -> 403  expect 403
+  store   upstream_write backup-ack -> 403  expect 403
+  store   upstream_read  events     -> 403  expect 403
+  store   upstream_read  summary    -> 200  expect 200
+  store   upstream_read  changes    -> 403  expect 403
+  store   upstream_read  backup-ack -> 403  expect 403
+  store   replication    events     -> 403  expect 403
+  store   replication    summary    -> 403  expect 403
+  store   replication    changes    -> 200  expect 200
+  store   replication    backup-ack -> 403  expect 403
+  store   backup         events     -> 403  expect 403
+  store   backup         summary    -> 403  expect 403
+  store   backup         changes    -> 200  expect 200
+  store   backup         backup-ack -> 409  expect 409
+  store   write          events     -> 403  expect 403
+  store   write          summary    -> 403  expect 403
+  store   write          changes    -> 403  expect 403
+  store   write          backup-ack -> 403  expect 403
+  store   read           events     -> 403  expect 403
+  store   read           summary    -> 403  expect 403
+  store   read           changes    -> 403  expect 403
+  store   read           backup-ack -> 403  expect 403
+  replica upstream_write events     -> 201  expect 201
+  replica upstream_write summary    -> 403  expect 403
+  replica upstream_write changes    -> 403  expect 403
+  replica upstream_write backup-ack -> 403  expect 403
+  replica upstream_read  events     -> 403  expect 403
+  replica upstream_read  summary    -> 200  expect 200
+  replica upstream_read  changes    -> 403  expect 403
+  replica upstream_read  backup-ack -> 403  expect 403
+  replica replication    events     -> 403  expect 403
+  replica replication    summary    -> 403  expect 403
+  replica replication    changes    -> 200  expect 200
+  replica replication    backup-ack -> 403  expect 403
+  replica backup         events     -> 403  expect 403
+  replica backup         summary    -> 403  expect 403
+  replica backup         changes    -> 200  expect 200
+  replica backup         backup-ack -> 409  expect 409
+  replica write          events     -> 403  expect 403
+  replica write          summary    -> 403  expect 403
+  replica write          changes    -> 403  expect 403
+  replica write          backup-ack -> 403  expect 403
+  replica read           events     -> 403  expect 403
+  replica read           summary    -> 403  expect 403
+  replica read           changes    -> 403  expect 403
+  replica read           backup-ack -> 403  expect 403
+matrix: 48 calls, 48 of 48 combinations present, problems 0
+collector record token on /backup-ack: [403, 403] (expect 403)
+check events on store 2, on replica 2 before the backup run
+backup run on store: watermark 0 -> 2, covers this check's newest row: True
+backup run on replica: watermark 0 -> 2, covers this check's newest row: True
+test event role-check-20261207t100646z-store-upstream-write: store True, replica True, backup copy True
+test event role-check-20261207t100646z-replica-upstream-write: store True, replica True, backup copy True
+backup service exit 0; '403' in its log: False; other check IDs found: 0
+RESULT PASS
+ok
+test_new_config_moves_only_the_internal_tokens (test_roles_vpc.Rehearsal.test_new_config_moves_only_the_internal_tokens) ... ok
+test_plan_is_read_only_and_shows_no_values (test_roles_vpc.Rehearsal.test_plan_is_read_only_and_shows_no_values) ... plan 20261207T100646Z: tokens on this PC ['read', 'upstream_read', 'upstream_write', 'write']; to add ['replication', 'backup']
+  auditlab-vpc-store: config.json on VM matches work/pki-vpc/store.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-replica: config.json on VM matches work/pki-vpc/replica.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-backup: config.json on VM matches work/pki-vpc/backup.json: True
+    config keys: add ['backup_token'], remove ['upstream_read', 'upstream_write'], change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    /opt/infra-audit/backup.py: replace with this repository version
+    then: one backup run, timer back on
+  collector-1, collector-2: not touched (they use upstream_read/upstream_write, which keep working)
+  not touched anywhere: certificates, ufw, Terraform, journals, VM count
+plan 20261207T100646Z: tokens on this PC ['read', 'upstream_read', 'upstream_write', 'write']; to add ['replication', 'backup']
+  auditlab-vpc-store: config.json on VM matches work/pki-vpc/store.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-replica: config.json on VM matches work/pki-vpc/replica.json: False
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-backup: config.json on VM matches work/pki-vpc/backup.json: True
+    config keys: add ['backup_token'], remove ['upstream_read', 'upstream_write'], change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    /opt/infra-audit/backup.py: replace with this repository version
+    then: one backup run, timer back on
+  collector-1, collector-2: not touched (they use upstream_read/upstream_write, which keep working)
+  not touched anywhere: certificates, ufw, Terraform, journals, VM count
+STOP: config on ['replica'] differs from the copy on this PC; apply would overwrite unknown settings
+ok
+test_a_500_fails (test_roles_vpc.SchoolRecord.test_a_500_fails) ... ok
+test_a_missing_combination_fails (test_roles_vpc.SchoolRecord.test_a_missing_combination_fails) ... ok
+test_a_repeated_row_does_not_stand_in_for_a_missing_one (test_roles_vpc.SchoolRecord.test_a_repeated_row_does_not_stand_in_for_a_missing_one) ... ok
+test_collector_token_accepted_fails (test_roles_vpc.SchoolRecord.test_collector_token_accepted_fails) ... ok
+test_missing_replication_fails (test_roles_vpc.SchoolRecord.test_missing_replication_fails) ... ok
+test_school_record_passes (test_roles_vpc.SchoolRecord.test_school_record_passes) ... ok
+test_modes_full_partial_none (test_secret_scan.SecretScan.test_modes_full_partial_none) ... ok
+test_ocr_findings_find_tokens_and_split_addresses (test_secret_scan.SecretScan.test_ocr_findings_find_tokens_and_split_addresses) ... ok
+test_package_verify_finds_planted_values_in_text (test_secret_scan.SecretScan.test_package_verify_finds_planted_values_in_text) ... ok
+test_one_collector_down_loses_and_duplicates_nothing (test_sender_spread.Spread.test_one_collector_down_loses_and_duplicates_nothing) ... ok
+test_retry_starts_at_the_same_collector (test_sender_spread.Spread.test_retry_starts_at_the_same_collector) ... ok
+test_separate_cli_runs_reach_both_collectors (test_sender_spread.Spread.test_separate_cli_runs_reach_both_collectors) ... /usr/local/lib/python3.13/unittest/case.py:606: ResourceWarning: unclosed <ssl.SSLSocket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 36135)>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/local/lib/python3.13/unittest/case.py:606: ResourceWarning: unclosed <ssl.SSLSocket fd=4, family=2, type=1, proto=0, laddr=('127.0.0.1', 40163)>
+  if method() is not None:
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_copies_that_already_disagree_are_left_alone (test_spool_conflict.SpoolConflict.test_copies_that_already_disagree_are_left_alone) ... ok
+test_one_real_file_is_one_copy (test_spool_conflict.SpoolConflict.test_one_real_file_is_one_copy) ... ok
+test_recovery_from_the_surviving_copy_refills_a_replaced_device (test_spool_conflict.SpoolConflict.test_recovery_from_the_surviving_copy_refills_a_replaced_device) ... ok
+test_same_id_same_body_is_kept_different_body_is_a_conflict (test_spool_conflict.SpoolConflict.test_same_id_same_body_is_kept_different_body_is_a_conflict) ... ok
+test_unreadable_spools_are_an_error_not_zero_waiting (test_spool_conflict.SpoolConflict.test_unreadable_spools_are_an_error_not_zero_waiting) ... ok
+test_both_copies_lost_is_an_error_not_a_silent_success (test_spool_mirror.SpoolMirror.test_both_copies_lost_is_an_error_not_a_silent_success) ... ok
+test_mirror_write_failure_is_reported (test_spool_mirror.SpoolMirror.test_mirror_write_failure_is_reported) ... ok
+test_old_single_spool_still_reads (test_spool_mirror.SpoolMirror.test_old_single_spool_still_reads) ... ok
+test_primary_lost_before_send_and_backup (test_spool_mirror.SpoolMirror.test_primary_lost_before_send_and_backup) ... ok
+test_replay_after_partial_send_creates_no_duplicates (test_spool_mirror.SpoolMirror.test_replay_after_partial_send_creates_no_duplicates) ... ok
+test_loss_on_usb_is_reported (test_usb_spool.UsbSpool.test_loss_on_usb_is_reported) ... ok
+test_refuses_one_disk (test_usb_spool.UsbSpool.test_refuses_one_disk) ... ok
+test_rehearsal_passes (test_usb_spool.UsbSpool.test_rehearsal_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 64 tests in 34.541s
+
+OK

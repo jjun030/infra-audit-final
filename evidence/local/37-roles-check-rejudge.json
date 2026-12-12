@@ -1,0 +1,44 @@
+{
+ "what": "the 2026-12-07 school check record judged again with the exact-status judge (roles_vpc.evaluate), then with one change each; the school file is read only and unchanged",
+ "source": "evidence/school/vpc-roles/20261207T085104Z-check.json",
+ "source_sha256": "3a45713101bb25876d6b3b3b103ad8388f30e0559152131ab62a80f918d89324",
+ "test_events_from": "the saved counts (written 2, on both stores 2, in backup copy 2); that run saved no ID list",
+ "cases": {
+  "one 500 (store/upstream_write/events)": {
+   "result": "FAIL",
+   "problems": [
+    "store/upstream_write/events: 500, expected 201"
+   ]
+  },
+  "one combination left out (replica/backup/backup-ack)": {
+   "result": "FAIL",
+   "problems": [
+    "missing replica/backup/backup-ack"
+   ]
+  },
+  "last combination replaced by a repeat of the first": {
+   "result": "FAIL",
+   "problems": [
+    "repeated replica/backup/events",
+    "missing store/write/backup-ack"
+   ]
+  },
+  "collector token accepted on /backup-ack (409, the old shared setup)": {
+   "result": "FAIL",
+   "problems": [
+    "store/upstream_write/backup-ack: 409, expected 403",
+    "replica/upstream_write/backup-ack: 409, expected 403"
+   ]
+  },
+  "test event not on the replica": {
+   "result": "FAIL",
+   "problems": [
+    "test event role-check-20261207t085104z-store-upstream-write not on replica"
+   ]
+  },
+  "school record 20261207T085104Z as saved": {
+   "result": "PASS",
+   "problems": []
+  }
+ }
+}

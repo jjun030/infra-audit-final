@@ -1,0 +1,20 @@
+auditlab | 17_08_collector_1_files | started 2026-11-22 10:45:35Z
+> python.exe -I node_extra.py files collector-1
+[auditlab-collector-1]
+$ ls -l /opt/infra-audit
+  total 12
+  -rw-r--r-- 1 root root 2092 Nov 22 10:25 dashboard.html
+  -rw-r--r-- 1 root root 8163 Nov 22 10:25 service.py
+$ ls -l /etc/infra-audit
+  total 16
+  -rw-r--r-- 1 root root 594 Nov 22 10:25 ca.pem
+  -rw------- 1 root root 539 Nov 22 10:27 config.json
+  -rw------- 1 root root 246 Nov 22 10:25 tls.key
+  -rw-r--r-- 1 root root 634 Nov 22 10:25 tls.pem
+$ cloud-init status
+  status: done
+$ uname -sr
+  Linux 6.8.0-71-generic
+$ python3 --version
+  Python 3.12.3
+exit 0 | ended 2026-11-22 10:45:37Z

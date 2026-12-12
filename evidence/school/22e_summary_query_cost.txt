@@ -1,0 +1,9 @@
+auditlab | 22e_summary_query_cost | started 2026-11-22 11:34:11Z
+> python.exe -I summary_cost.py
+journal rows 76264
+rows= 76264 summary_query_median_ms=11.20 one_cpu_ceiling_reads_per_s=89
+rows= 35000 summary_query_median_ms=5.74 one_cpu_ceiling_reads_per_s=174
+rows= 10000 summary_query_median_ms=2.19 one_cpu_ceiling_reads_per_s=456
+rows=  1000 summary_query_median_ms=0.22 one_cpu_ceiling_reads_per_s=4468
+plan ['SCAN events']
+exit 0 | ended 2026-11-22 11:34:14Z

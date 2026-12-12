@@ -1,0 +1,21 @@
+auditlab | 68_final_state | started 2026-11-22 19:39:53Z
+> python.exe -I final_state.py
+[auditlab-store] service.py same as submission
+  infra-audit                  active
+  auditlab-health.timer        active
+  rows 234724 ok
+  last readiness check Result=success
+[auditlab-collector-1] service.py same as submission
+  infra-audit                  active
+  auditlab-health.timer        active
+  auditlab-backup.timer        active
+  rows 234724 ok
+  last readiness check Result=success
+[auditlab-collector-2] service.py same as submission
+  infra-audit                  active
+  infra-audit-store            active
+  auditlab-health.timer        active
+  rows 234724 ok
+  last readiness check Result=success
+problems 0
+exit 0 | ended 2026-11-22 19:40:03Z

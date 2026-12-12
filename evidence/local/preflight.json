@@ -1,0 +1,16 @@
+{
+  "started_utc": "2026-11-20T17:00:21.793904+00:00",
+  "tools": {
+    "terraform": true,
+    "ssh": true,
+    "tflint": true,
+    "trivy": false,
+    "checkov": false
+  },
+  "cloudstack_env_pair_present": false,
+  "ssh_verification": "requires an approved new guest and operator credential",
+  "openvpn_adapter_hint": true,
+  "openvpn_connected": "unverified",
+  "school_api_tcp_443": false,
+  "ended_utc": "2026-11-20T17:00:22.612548+00:00"
+}

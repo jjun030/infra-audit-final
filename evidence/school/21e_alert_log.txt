@@ -1,0 +1,14 @@
+auditlab | 21e_alert_log | started 2026-11-22 11:17:10Z
+> python.exe -I alert_log.py
+[auditlab-store] alerts=1
+  2026-11-22T11:04:15+00:00 auditlab-store python3[15234]: ALERT auditlab role=store ConnectionRefusedError
+[auditlab-collector-2] alerts=1
+  2026-11-22T11:04:15+00:00 auditlab-collector-2 python3[7467]: ALERT auditlab role=collector HTTP 503
+[auditlab-collector-1] alerts=6
+  2026-11-22T11:03:16+00:00 auditlab-collector-1 python3[17874]: ALERT auditlab role=collector HTTP 503
+  2026-11-22T11:04:16+00:00 auditlab-collector-1 python3[18128]: ALERT auditlab role=collector HTTP 503
+  2026-11-22T11:05:35+00:00 auditlab-collector-1 python3[18517]: ALERT auditlab role=collector TimeoutError
+  2026-11-22T11:06:20+00:00 auditlab-collector-1 python3[19003]: ALERT auditlab role=collector TimeoutError
+  2026-11-22T11:07:35+00:00 auditlab-collector-1 python3[19631]: ALERT auditlab role=collector TimeoutError
+  2026-11-22T11:09:33+00:00 auditlab-collector-1 python3[20994]: ALERT auditlab role=collector HTTP 503
+exit 0 | ended 2026-11-22 11:17:12Z

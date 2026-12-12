@@ -1,0 +1,9 @@
+auditlab | 55_capacity_ceiling_and_repeats | started 2026-11-22 19:03:23Z
+> python.exe school-capacity.py --config client.json --step 540x60 --step 240x60 --step 240x60
+20261122T190324132783Z-capacity-two-way-540rps-60s {'peak_rps': 634, 'avg_rps': 486.36, 'p95_ms': 633.42, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 88.8} SLO misses: ['p95 > 2000 ms', 'under 95% of the offered rate']
+offered 540/s, served 486.4/s, p95 from schedule 6169 ms, errors 0.00%, generator delay p95 5850 ms
+20261122T190439850482Z-capacity-two-way-240rps-60s {'peak_rps': 265, 'avg_rps': 239.73, 'p95_ms': 83.92, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 58.4} SLO misses: none
+offered 240/s, served 239.7/s, p95 from schedule 93 ms, errors 0.00%, generator delay p95 15 ms
+20261122T190548208343Z-capacity-two-way-240rps-60s {'peak_rps': 248, 'avg_rps': 239.77, 'p95_ms': 78.52, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 52.7} SLO misses: none
+offered 240/s, served 239.8/s, p95 from schedule 88 ms, errors 0.00%, generator delay p95 15 ms
+exit 0 | ended 2026-11-22 19:06:57Z

@@ -1,0 +1,34 @@
+{
+  "run_id": "20261122T115240180798Z-internal-small-totals-c2-surge-r2",
+  "name": "internal-small-totals-c2-surge-r2",
+  "environment": "school-internal",
+  "collectors": 2,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "generator_processes": 4,
+  "peak_rps": 598,
+  "avg_rps": 498.94270656138997,
+  "load_s": 9.588275240999792,
+  "p95_ms": 354.55826399993384,
+  "p95_write_ms": 1077.0486880001044,
+  "p95_read_ms": 35.00447400028861,
+  "error_percent": 0.3333333333333333,
+  "error_causes": {
+    "TimeoutError|TimeoutError": 16
+  },
+  "cache_hit_percent": 0.0,
+  "replayed": 16,
+  "missing_after_replay": 0,
+  "missing_before_replay": 16,
+  "duplicate_rows": 0,
+  "acked_missing": 0,
+  "client_cpu_percent": 22.197365150385284,
+  "node_cpu_seconds": {
+    "store": 8.34,
+    "collector-1": 7.02,
+    "collector-2": 7.29
+  },
+  "node_cpu_window_s": 13.504900399999315,
+  "slo_misses": []
+}

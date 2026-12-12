@@ -1,0 +1,34 @@
+{
+  "run_id": "20261122T112619842386Z-internal-small-c1-surge-r4",
+  "name": "internal-small-c1-surge-r4",
+  "environment": "school-internal",
+  "collectors": 1,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "generator_processes": 4,
+  "peak_rps": 173,
+  "avg_rps": 148.0530096905224,
+  "load_s": 32.40731147599996,
+  "p95_ms": 386.26818900002036,
+  "p95_write_ms": 312.77939899996454,
+  "p95_read_ms": 391.33260599999176,
+  "error_percent": 0.041666666666666664,
+  "error_causes": {
+    "TimeoutError": 2
+  },
+  "cache_hit_percent": 0.0,
+  "replayed": 2,
+  "missing_after_replay": 0,
+  "missing_before_replay": 2,
+  "duplicate_rows": 0,
+  "acked_missing": 0,
+  "client_cpu_percent": 8.728754902714753,
+  "node_cpu_seconds": {
+    "store": 32.47,
+    "collector-1": 14.3,
+    "collector-2": 0.76
+  },
+  "node_cpu_window_s": 36.76869110000007,
+  "slo_misses": []
+}

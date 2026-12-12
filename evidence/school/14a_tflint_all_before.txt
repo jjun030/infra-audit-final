@@ -1,0 +1,10 @@
+auditlab | 14a_tflint_all_before | started 2026-11-22 10:29:18Z
+> tflint.exe --chdir=terraform/school --no-color --format=compact
+5 issue(s) found:
+
+terraform\school\variables.tf:1:1: Notice - `api_key` variable has no description (terraform_documented_variables)
+terraform\school\variables.tf:5:1: Notice - `secret_key` variable has no description (terraform_documented_variables)
+terraform\school\variables.tf:21:1: Notice - `ssh_public_key` variable has no description (terraform_documented_variables)
+terraform\school\variables.tf:28:1: Notice - `prefix` variable has no description (terraform_documented_variables)
+terraform\school\variables.tf:36:1: Notice - `collector_count` variable has no description (terraform_documented_variables)
+exit 2 | ended 2026-11-22 10:29:19Z

@@ -1,0 +1,84 @@
+{
+ "measured_utc": "20261211T053541Z",
+ "kind": "rehearsal on one device",
+ "count": 60,
+ "platform": "linux",
+ "devices": {
+  "pc": {
+   "volume_id": 39
+  },
+  "usb": {
+   "volume_id": 39
+  },
+  "same_volume": true,
+  "same_physical_disk": false
+ },
+ "while_collectors_down": {
+  "enqueue": {
+   "kept copies=2": 60
+  },
+  "send_attempt_failed": 60,
+  "held": {
+   "pc": 60,
+   "usb": 60
+  }
+ },
+ "usb_only_replay": {
+  "cli_exit": 0,
+  "cli": {
+   "kept": null,
+   "delivered": 60,
+   "pending": 0,
+   "awaiting_backup_or_retry": 0,
+   "conflicts": 0,
+   "unreadable_spools": 1,
+   "same_file": false,
+   "accepted_by": {
+    "1": 60
+   }
+  },
+  "seconds": 0.225,
+  "pc_path_reachable_during_replay": false,
+  "usb_left_after": 0,
+  "stored": 60,
+  "missing": 0,
+  "duplicates": 0,
+  "unexpected": 0,
+  "missing_ids": []
+ },
+ "pc_copy_returned": {
+  "pc_rows_when_returned": 60,
+  "cli_exit": 0,
+  "cli": {
+   "kept": null,
+   "delivered": 60,
+   "pending": 0,
+   "awaiting_backup_or_retry": 0,
+   "conflicts": 0,
+   "unreadable_spools": 0,
+   "same_file": false,
+   "accepted_by": {
+    "1": 60
+   }
+  },
+  "seconds": 0.242,
+  "stored": 60,
+  "store_rows_added": 0,
+  "spools_left": {
+   "pc": 0,
+   "usb": 0
+  }
+ },
+ "baseline_unchanged": true,
+ "result": "PASS",
+ "scope": {
+  "tested": "the PC copy of the spool could not be opened (folder renamed) while both collectors had been down; the USB copy alone was replayed by the real sender CLI to a local store",
+  "not_tested": [
+   "a real disk failure or a PC that does not boot",
+   "pulling the USB stick out while writing",
+   "power loss",
+   "the school VMs or the school network",
+   "the agent on a second machine"
+  ]
+ }
+}

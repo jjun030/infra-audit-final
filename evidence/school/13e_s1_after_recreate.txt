@@ -1,0 +1,4 @@
+auditlab | 13e_s1_after_recreate | started 2026-11-22 10:26:56Z
+> python.exe school-experiment.py s1 --config client.json
+20261122T102658611068Z-s1-c2 {'peak_rps': 15, 'avg_rps': 10.0, 'p95_ms': 1097.79, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 33.0, 'first_success_after_stop_s': 0.24, 'outage_to_replay_complete_s': 20.69} SLO misses: none
+exit 0 | ended 2026-11-22 10:27:28Z

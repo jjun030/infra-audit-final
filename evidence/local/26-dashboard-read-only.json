@@ -1,0 +1,22 @@
+{
+ "scope": "local loopback, code of 2026-12-06",
+ "before_views": {
+  "events": 0,
+  "heartbeat": null
+ },
+ "after_5_views": {
+  "events": 0
+ },
+ "observation_while_viewing": [
+  "unknown",
+  "unknown",
+  "unknown",
+  "unknown",
+  "unknown"
+ ],
+ "after_agent_heartbeat": {
+  "events": 1,
+  "heartbeat_set": true,
+  "observation": "active"
+ }
+}

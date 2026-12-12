@@ -1,0 +1,6 @@
+auditlab | 22a_loadgen_prepare | started 2026-11-22 11:18:38Z
+> python.exe school-internal-load.py prepare --config client.json
+allowed loadgen -> 8443 on collector-1
+allowed loadgen -> 8443 on collector-2
+loadgen ready
+exit 0 | ended 2026-11-22 11:19:05Z

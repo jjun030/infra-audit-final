@@ -1,0 +1,5 @@
+auditlab | 100_vpc_capacity | started 2026-11-23 08:00:37Z
+> python.exe school-capacity.py --config client.json --label vpc --step 240x60
+20261123T080038602551Z-capacity-vpc-240rps-60s {'peak_rps': 427, 'avg_rps': 239.75, 'p95_ms': 437.09, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 74.4} SLO misses: none
+offered 240/s, served 239.7/s, p95 from schedule 683 ms, errors 0.00%, generator delay p95 35 ms
+exit 0 | ended 2026-11-23 08:01:50Z

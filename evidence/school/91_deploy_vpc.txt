@@ -1,0 +1,11 @@
+auditlab | 91_deploy_vpc | started 2026-11-23 07:38:50Z
+> python.exe -I deploy_vpc.py --restore final-events-20261123120309.db
+store: restored final-events-20261123120309.db (235424 rows) in 16.4 s
+auditlab-vpc-store: installed and healthy
+auditlab-vpc-replica: installed and healthy
+auditlab-vpc-collector-1: installed and healthy
+auditlab-vpc-collector-2: installed and healthy
+auditlab-vpc-backup: ['Failed to start auditlab-backup.service - auditlab off-VM journal backup.']
+collector-1 via port forwarding {'post_201': True, 'repeat_is_duplicate': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+collector-2 via port forwarding {'post_201': True, 'repeat_is_duplicate': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+exit 0 | ended 2026-11-23 07:40:21Z

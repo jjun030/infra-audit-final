@@ -1,0 +1,21 @@
+auditlab | 29c_final_checks | started 2026-11-22 12:22:58Z
+> python.exe -I code_checks.py
+$ terraform version  -> exit 0
+  Terraform v1.9.8
+  on windows_amd64
+  + provider registry.terraform.io/cloudstack/cloudstack v0.5.0
+$ terraform fmt -check  -> exit 0
+$ terraform validate  -> exit 0
+  Success! The configuration is valid.
+$ tflint --version  -> exit 0
+  TFLint version 0.55.1
+  + ruleset.terraform (0.10.0-bundled)
+$ tflint  -> exit 0
+$ python tools/check-plan-policy.py  -> exit 0
+  EVIDENCE policy_fixture_creation=1
+  EVIDENCE policy_fixture_replacement=1
+  EVIDENCE policy_fixture_foreign_network=1
+  EVIDENCE policy_fixture_existing_resource=1
+$ terraform plan -detailed-exitcode  -> exit 0
+  No changes. Your infrastructure matches the configuration.
+exit 0 | ended 2026-11-22 12:23:05Z

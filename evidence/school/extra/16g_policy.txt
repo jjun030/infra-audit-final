@@ -1,0 +1,7 @@
+auditlab | 16g_policy | started 2026-11-22 10:44:44Z
+> python.exe tools/check-plan-policy.py
+EVIDENCE policy_fixture_creation=1
+EVIDENCE policy_fixture_replacement=1
+EVIDENCE policy_fixture_foreign_network=1
+EVIDENCE policy_fixture_existing_resource=1
+exit 0 | ended 2026-11-22 10:44:46Z

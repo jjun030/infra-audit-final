@@ -1,0 +1,43 @@
+{
+  "run_id": "20261122T094809739956Z-s1-c1",
+  "name": "s1-c1",
+  "environment": "school",
+  "collectors": 1,
+  "requests": 240,
+  "writes": 240,
+  "workers": 8,
+  "offered_rps": 10,
+  "peak_rps": 31,
+  "avg_rps": 6.87622095898409,
+  "p95_ms": 1011.6871999998693,
+  "p95_write_ms": 1011.6871999998693,
+  "p95_read_ms": null,
+  "error_percent": 31.25,
+  "error_causes": {
+    "RemoteDisconnected": 1,
+    "TimeoutError": 74
+  },
+  "retries": 0,
+  "cache_hit_percent": null,
+  "duplicate_responses": 0,
+  "missing_before_replay": 74,
+  "missing_after_replay": 0,
+  "acked_missing": 0,
+  "unexpected": 0,
+  "duplicate_rows": 0,
+  "replayed": 75,
+  "spool_pending": 0,
+  "client_cpu_percent": 28.2,
+  "fault_errors": [],
+  "node_cpu_percent": {
+    "store": 3.5786905246035006,
+    "collector-1": 5.237515225334954
+  },
+  "first_success_after_stop_s": 9.88694149999992,
+  "outage_to_replay_complete_s": 25.68523819999973,
+  "restart_to_replay_complete_s": 16.085879400000522,
+  "slo_misses": [
+    "first success > 2 s",
+    "availability < 99%"
+  ]
+}

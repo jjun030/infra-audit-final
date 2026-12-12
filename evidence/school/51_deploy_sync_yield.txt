@@ -1,0 +1,8 @@
+auditlab | 51_deploy_sync_yield | started 2026-11-22 18:46:29Z
+> python.exe -I deploy_app.py
+service.py sha256 d8d134a212dc6827
+auditlab-store infra-audit: same hash, healthy
+auditlab-collector-2 infra-audit-store: same hash, healthy
+auditlab-collector-2 infra-audit: same hash, healthy
+auditlab-collector-1 infra-audit: same hash, healthy
+exit 0 | ended 2026-11-22 18:46:36Z

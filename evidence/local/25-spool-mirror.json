@@ -1,0 +1,40 @@
+{
+ "scope": "local, synthetic events, two folders in one temporary directory standing in for two devices (directory-isolation mock, not two physical devices); code of 2026-12-07 (enqueue result gained a status key)",
+ "results": {
+  "both_copies_lost": "SpoolError raised on enqueue and on start (not protected, not reported as kept)",
+  "mirror_write_fails": {
+   "enqueue_result": {
+    "status": "partial",
+    "copies": 1,
+    "required": 2,
+    "kept": false
+   },
+   "cli_exit_code": 3,
+   "cli_kept": {
+    "status": "partial",
+    "copies": 1,
+    "required": 2,
+    "kept": false
+   }
+  },
+  "old_single_spool": "read and drained unchanged; a mirror added later receives the 6 waiting events",
+  "primary_lost_before_send": {
+   "expected": 40,
+   "stored": 40,
+   "missing": 0,
+   "duplicates": 0,
+   "enqueue_result": {
+    "status": "kept",
+    "copies": 2,
+    "required": 2,
+    "kept": true
+   }
+  },
+  "half_sent_then_primary_lost": {
+   "expected": 40,
+   "sent_before_loss": 20,
+   "stored": 40,
+   "duplicates": 0
+  }
+ }
+}

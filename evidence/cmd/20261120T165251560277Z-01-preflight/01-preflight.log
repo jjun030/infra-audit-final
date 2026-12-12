@@ -1,0 +1,12 @@
+DKU | Infrastructure Design and Deployment
+Stage: 01-preflight
+Started UTC: 2026-11-20T16:52:52.1222011Z
+Executable: python
+EVIDENCE tool_terraform=0
+EVIDENCE tool_ssh=1
+EVIDENCE tool_tflint=0
+EVIDENCE tool_trivy=0
+EVIDENCE tool_checkov=0
+Other output lines omitted from submission: 0
+Command exit: 0
+Ended UTC: 2026-11-20T16:52:53.2399313Z

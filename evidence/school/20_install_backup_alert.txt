@@ -1,0 +1,13 @@
+auditlab | 20_install_backup_alert | started 2026-11-22 11:01:04Z
+> python.exe -I install_ops.py
+installed store timers ['health']
+installed collector-2 timers ['health', 'backup']
+installed collector-1 timers ['health']
+[auditlab-store]
+  auditlab-health.service exit=0 OK auditlab role=store HTTP 200
+[auditlab-collector-2]
+  auditlab-health.service exit=0 OK auditlab role=collector HTTP 200
+  auditlab-backup.service exit=0 backup ok file=events-20261122T110130398294Z.db through=37624
+[auditlab-collector-1]
+  auditlab-health.service exit=0 OK auditlab role=collector HTTP 200
+exit 0 | ended 2026-11-22 11:01:31Z

@@ -1,0 +1,6 @@
+auditlab | 62_network_capability | started 2026-11-22 19:23:55Z
+> python.exe -I network_capability.py
+zones [{'name': 'DKU', 'networktype': 'Advanced', 'securitygroupsenabled': False}]
+network used by this lab [{'type': 'Shared', 'services': ['Dhcp', 'Dns', 'UserData']}]
+security group and ACL commands ['authorizeSecurityGroupEgress', 'authorizeSecurityGroupIngress', 'createFirewallRule', 'createNetworkACL', 'createNetworkACLList', 'createSecurityGroup']
+exit 0 | ended 2026-11-22 19:23:57Z

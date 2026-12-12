@@ -1,0 +1,53 @@
+{
+  "run_id": "20261122T182611957406Z-failover-all-off-retain-r2",
+  "name": "failover-all-off-retain-r2",
+  "environment": "school",
+  "collectors": 2,
+  "requests": 1400,
+  "writes": 1400,
+  "workers": 40,
+  "offered_rps": 10,
+  "generator_processes": 1,
+  "peak_rps": 18,
+  "avg_rps": 3.2865124387351132,
+  "p95_ms": 2084.919399996579,
+  "p95_write_ms": 2084.919399996579,
+  "p95_read_ms": null,
+  "error_percent": 67.14285714285714,
+  "error_causes": {
+    "TimeoutError|TimeoutError": 891,
+    "TimeoutError|HTTP503": 27,
+    "HTTP503|TimeoutError": 20,
+    "HTTP503|HTTP503": 2
+  },
+  "retries": 948,
+  "cache_hit_percent": null,
+  "duplicate_responses": 0,
+  "missing_before_replay": 940,
+  "missing_after_replay": 0,
+  "acked_missing": 0,
+  "unexpected": 0,
+  "duplicate_rows": 0,
+  "replayed": 1400,
+  "spool_pending": 0,
+  "client_cpu_percent": 50.9,
+  "fault_errors": [],
+  "node_cpu_percent": {},
+  "first_success_after_stop_s": 93.08443329999864,
+  "outage_to_replay_complete_s": 231.21097420000297,
+  "restart_to_replay_complete_s": 196.21532280000247,
+  "retain_until_second_copy": true,
+  "slo_misses": [
+    "first success > 2 s",
+    "availability < 99%"
+  ],
+  "fault": "all-off",
+  "firewall_changed": false,
+  "stores_differ_by": 0,
+  "missing": {
+    "primary": 0,
+    "replica": 0,
+    "backup": 0
+  },
+  "longest_gap_between_successes_s": 95.44648559999769
+}

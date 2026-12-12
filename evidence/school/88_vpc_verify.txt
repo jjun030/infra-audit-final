@@ -1,0 +1,10 @@
+auditlab | 88_vpc_verify | started 2026-11-23 03:57:51Z
+> python.exe -I tf_vpc.py verify
+auditlab-vpc-backup Running in cloud
+auditlab-vpc-collector-1 Running in cloud
+auditlab-vpc-collector-2 Running in cloud
+auditlab-vpc-replica Running in cloud
+auditlab-vpc-store Running in cloud
+VMs before 8, after 11, earlier VMs unchanged True
+resources in state 16
+exit 0 | ended 2026-11-23 03:57:52Z

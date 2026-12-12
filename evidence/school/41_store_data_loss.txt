@@ -1,0 +1,6 @@
+auditlab | 41_store_data_loss | started 2026-11-22 18:10:17Z
+> python.exe school-failover.py store-loss --config client.json
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T181020123168Z-failover-store-loss-r1 {'peak_rps': 13, 'avg_rps': 10.01, 'p95_ms': 238.43, 'error_percent': 0.0, 'missing_before_replay': 7, 'missing_after_replay': 7, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 28.7, 'first_success_after_stop_s': 0.14, 'outage_to_replay_complete_s': 63.1} SLO misses: ['missing or duplicate events', 'copies did not converge']
+detail {'primary': 7, 'replica': 7, 'backup': 7}
+exit 0 | ended 2026-11-22 18:12:55Z

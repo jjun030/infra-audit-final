@@ -1,0 +1,6 @@
+auditlab | 45_all_three_poweroff_r2 | started 2026-11-22 18:26:08Z
+> python.exe school-failover.py all-off --config client.json --round 2
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T182611957406Z-failover-all-off-retain-r2 {'peak_rps': 18, 'avg_rps': 3.29, 'p95_ms': 2084.92, 'error_percent': 67.14, 'missing_before_replay': 940, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 50.9, 'first_success_after_stop_s': 93.08, 'outage_to_replay_complete_s': 231.21} SLO misses: ['first success > 2 s', 'availability < 99%']
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-22 18:31:15Z

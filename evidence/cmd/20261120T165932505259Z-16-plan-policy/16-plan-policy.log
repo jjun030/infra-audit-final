@@ -1,0 +1,11 @@
+DKU | Infrastructure Design and Deployment
+Stage: 16-plan-policy
+Started UTC: 2026-11-20T16:59:33.1731327Z
+Executable: python
+EVIDENCE policy_fixture_creation=1
+EVIDENCE policy_fixture_replacement=1
+EVIDENCE policy_fixture_foreign_network=1
+EVIDENCE policy_fixture_existing_resource=1
+Other output lines omitted from submission: 0
+Command exit: 0
+Ended UTC: 2026-11-20T16:59:35.3991668Z

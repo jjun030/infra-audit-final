@@ -1,0 +1,17 @@
+auditlab | 30_deploy_replication | started 2026-11-22 13:58:19Z
+> python.exe -I deploy_resilience.py
+primary safety copy: integrity ok rows 154701
+store: restarted with replication
+replica: 154701 of 154701 rows after 18.8 s (upper bound, polled)
+collector-1: restarted with two stores
+collector-2: restarted with two stores
+collector-1: ALERT backup source unreachable: TimeoutError
+collector-1: backup ok rows_received=154701 through=154701 seconds=24.751
+collector-1: full copy ok file=full-20261122T135917646633Z.db bytes=38682624 seconds=0.845
+collector-2: old backup timer off, its existing copies kept
+auditlab-store infra-audit: active
+auditlab-collector-1 infra-audit: active
+auditlab-collector-2 infra-audit: active
+auditlab-collector-2 infra-audit-store: active
+auditlab-collector-1 auditlab-backup.timer: active
+exit 0 | ended 2026-11-22 13:59:22Z

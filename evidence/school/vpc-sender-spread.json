@@ -1,0 +1,19 @@
+{
+  "collectors": [
+    "collector-1",
+    "collector-2"
+  ],
+  "result": {
+    "events": 20,
+    "delivered": 20,
+    "failed_processes": 1,
+    "median_process_ms": 768.05,
+    "accepted_by_endpoint": {
+      "1": 10,
+      "2": 10
+    }
+  },
+  "missing": 0,
+  "duplicates": 0,
+  "measured_at": "2026-12-01T06:48:09.130+00:00"
+}

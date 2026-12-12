@@ -1,0 +1,10 @@
+[
+  {
+    "step": "store_started",
+    "utc": "2026-11-20T16:55:30.380+00:00"
+  },
+  {
+    "step": "agent_fixture_checked_and_persisted",
+    "utc": "2026-11-20T16:55:35.019+00:00"
+  }
+]

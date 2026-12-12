@@ -1,0 +1,41 @@
+auditlab | 26d_final_status | started 2026-11-22 12:11:12Z
+> python.exe -I service_status.py
+[auditlab-store]
+$ systemctl is-active infra-audit
+  active
+$ systemctl show infra-audit
+  ExecMainStartTimestamp=Sun 2026-11-22 12:10:39 UTC
+  DynamicUser=yes
+  SubState=running
+$ ufw status
+  22/tcp ALLOW x.x.x.x
+  9443/tcp ALLOW <collector-1>
+  9443/tcp ALLOW <collector-2>
+  9443/tcp ALLOW x.x.x.x
+$ curl --cacert ca.pem https://<store>:9443/health
+  {"process":"up"}
+[auditlab-collector-2]
+$ systemctl is-active infra-audit
+  active
+$ systemctl show infra-audit
+  ExecMainStartTimestamp=Sun 2026-11-22 12:09:26 UTC
+  DynamicUser=yes
+  SubState=running
+$ ufw status
+  22/tcp ALLOW x.x.x.x
+  8443/tcp ALLOW x.x.x.x
+$ curl --cacert ca.pem https://<collector-2>:8443/health
+  {"process":"up"}
+[auditlab-collector-1]
+$ systemctl is-active infra-audit
+  active
+$ systemctl show infra-audit
+  ExecMainStartTimestamp=Sun 2026-11-22 12:09:25 UTC
+  DynamicUser=yes
+  SubState=running
+$ ufw status
+  22/tcp ALLOW x.x.x.x
+  8443/tcp ALLOW x.x.x.x
+$ curl --cacert ca.pem https://<collector-1>:8443/health
+  {"process":"up"}
+exit 0 | ended 2026-11-22 12:11:18Z

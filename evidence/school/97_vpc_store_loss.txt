@@ -1,0 +1,6 @@
+auditlab | 97_vpc_store_loss | started 2026-11-23 07:49:40Z
+> python.exe school-failover.py store-loss --config client.json --round 1
+targets ['auditlab-vpc-backup', 'auditlab-vpc-collector-1', 'auditlab-vpc-collector-2', 'auditlab-vpc-replica', 'auditlab-vpc-store'] paths {'store->replica': True, 'collector-1->replica': True, 'replica->primary': True}
+20261123T074944848338Z-failover-store-loss-retain-r1 {'peak_rps': 12, 'avg_rps': 10.0, 'p95_ms': 223.9, 'error_percent': 0.0, 'missing_before_replay': 2, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 59.5, 'first_success_after_stop_s': 0.16, 'outage_to_replay_complete_s': 71.59} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-23 07:51:27Z

@@ -1,0 +1,18 @@
+10:21:54Z auditlab | terraform apply destroy | approved: delete 3, change 0
+10:21:55Z target delete: auditlab-collector-1 (cloudstack_instance.node["collector-1"])
+10:21:55Z target delete: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+10:21:55Z target delete: auditlab-store (cloudstack_instance.node["store"])
+10:21:56Z pre-check passed; other VMs 6
+10:21:56Z > terraform apply destroy.tfplan
+10:21:58Z cloudstack_instance.node["collector-2"]: Destroying... [id=fa874a67-6035-4dd4-bb3d-d0a51ed16e3a]
+10:21:58Z cloudstack_instance.node["store"]: Destroying... [id=69a82d38-76fd-41c0-85c3-222accb18c0d]
+10:21:58Z cloudstack_instance.node["collector-1"]: Destroying... [id=4242087b-9652-438e-a4ef-54c571fd2754]
+10:22:13Z cloudstack_instance.node["collector-2"]: Destruction complete after 15s
+10:22:13Z cloudstack_instance.node["store"]: Destruction complete after 15s
+10:22:13Z cloudstack_instance.node["collector-1"]: Destruction complete after 15s
+10:22:13Z Apply complete! Resources: 0 added, 0 changed, 3 destroyed.
+10:22:13Z apply exit: 0
+10:22:13Z cloud: auditlab-collector-1 count=0
+10:22:13Z cloud: auditlab-collector-2 count=0
+10:22:13Z cloud: auditlab-store count=0
+10:22:13Z other VMs unchanged: True (6); total 9 -> 6

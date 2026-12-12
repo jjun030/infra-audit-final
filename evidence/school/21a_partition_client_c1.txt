@@ -1,0 +1,5 @@
+auditlab | 21a_partition_client_c1 | started 2026-11-22 11:05:18Z
+> python.exe school-faults.py partition-client --use 1 --round 1 --config client.json
+20261122T110519482924Z-fault-partition-client-c1-r1 {'peak_rps': 11, 'avg_rps': 6.23, 'p95_ms': 1007.15, 'error_percent': 37.67, 'missing_before_replay': 113, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 41.0, 'first_success_after_stop_s': 11.37, 'outage_to_replay_complete_s': 37.1} SLO misses: ['first success > 2 s', 'availability < 99%']
+longest gap between successes 11.4 s; fault errors none ; causes {'TimeoutError': 113}
+exit 0 | ended 2026-11-22 11:06:02Z

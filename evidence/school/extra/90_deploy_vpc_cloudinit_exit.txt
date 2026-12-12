@@ -1,0 +1,9 @@
+auditlab | 90_deploy_vpc | started 2026-11-23 07:38:26Z
+> python.exe -I deploy_vpc.py --restore final-events-20261123120309.db
+Traceback (most recent call last):
+  File "C:\Users\[USER]\AppData\Local\DKU-InfraAudit\work\deploy_vpc.py", line 88, in <module>
+    nodes.ssh(role, "cloud-init", "status", "--wait", timeout=900, first=True)
+  File "C:\Users\[USER]\AppData\Local\DKU-InfraAudit\work\nodes.py", line 81, in ssh
+    raise RuntimeError(f"{role}: exit {result.returncode}: " + mask(result.stderr.decode("utf-8", "replace"))[-800:])
+RuntimeError: store: exit 1:
+exit 1 | ended 2026-11-23 07:38:31Z

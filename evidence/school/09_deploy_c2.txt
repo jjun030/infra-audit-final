@@ -1,0 +1,8 @@
+auditlab | 09_deploy_c2 | started 2026-11-22 09:57:03Z
+> python.exe -I deploy.py
+installed store
+installed collector-2
+installed collector-1
+collector-1 {'health': True, 'post_201': True, 'repeat_is_duplicate': True, 'summary_counts_event': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+collector-2 {'health': True, 'post_201': True, 'repeat_is_duplicate': True, 'summary_counts_event': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+exit 0 | ended 2026-11-22 09:57:26Z

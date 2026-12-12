@@ -1,0 +1,4 @@
+auditlab | 16e_tf_output | started 2026-11-22 10:44:32Z
+> terraform.exe -chdir=terraform/school output -no-color
+node_addresses = <sensitive>
+exit 0 | ended 2026-11-22 10:44:33Z

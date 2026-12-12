@@ -1,0 +1,25 @@
+{
+  "run_id": "20261122T184116502856Z-failover-both-loss-backup-ack-r1",
+  "name": "failover-both-loss-backup-ack-r1",
+  "spool_released_by": "backup",
+  "environment": "school",
+  "fault": "both-loss",
+  "firewall_changed": false,
+  "sent": 155,
+  "restore_bytes": 11261625,
+  "restore_encoding": "gzip-1",
+  "rpo_s": 19.990752099998645,
+  "rto_s": 13.052319700000226,
+  "missing_before_replay": 55,
+  "missing_after_replay": 1,
+  "missing_by_phase": {
+    "in_backup": 0,
+    "after_backup": 1,
+    "during_outage": 0
+  },
+  "stores_differ_by": 0,
+  "duplicate_rows": 0,
+  "slo_misses": [
+    "missing or duplicate events"
+  ]
+}

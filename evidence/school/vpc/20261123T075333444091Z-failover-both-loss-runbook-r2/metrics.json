@@ -1,0 +1,25 @@
+{
+  "run_id": "20261123T075333444091Z-failover-both-loss-runbook-r2",
+  "name": "failover-both-loss-runbook-r2",
+  "spool_released_by": "backup",
+  "environment": "school",
+  "fault": "both-loss",
+  "firewall_changed": false,
+  "sent": 155,
+  "restore_encoding": "gzip-1 streamed",
+  "rpo_s": 14.564517899998464,
+  "rto_s": 12.21388600001228,
+  "readable_s": 10.16821410000557,
+  "missing_before_replay": 55,
+  "missing_after_replay": 0,
+  "missing_by_phase": {
+    "in_backup": 0,
+    "after_backup": 0,
+    "during_outage": 0
+  },
+  "stores_differ_by": 0,
+  "duplicate_rows": 0,
+  "restored_to_replayed_s": 2.0456719000067096,
+  "spool_pending": 0,
+  "slo_misses": []
+}

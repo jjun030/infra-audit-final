@@ -1,0 +1,17 @@
+|지표|r1|r2|r3|중앙값|
+|---|---|---|---|---|
+|requests|72000|72000|72000|72000|
+|writes|18000|18000|18000|18000|
+|realized_rps|239.9|239.7|239.9|239.9|
+|max_1s_success_rps|349|406|402|402|
+|p95_from_schedule_ms|265.47|764.48|897.73|764.48|
+|p95_from_start_ms|256.11|593.08|573.36|573.36|
+|p95_start_delay_ms|15.57|69.04|251.03|69.04|
+|first_attempt_failed|109|39|63|63|
+|failed_after_other_collector|17|0|5|5|
+|missing_before_replay|5|0|0|0|
+|missing_after_replay|0|0|0|0|
+|duplicate_rows|0|0|0|0|
+|client_cpu_pct|75.2|70.9|76.8|75.2|
+|cache_hit_pct|0.0|0.0|0.0|0.0|
+|판정(4기준)|통과|통과|통과|-|

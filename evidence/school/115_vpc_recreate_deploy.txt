@@ -1,0 +1,16 @@
+auditlab | 115_vpc_recreate_deploy | started 2026-12-01 09:27:29Z
+> python.exe -I deploy_vpc.py --restore vpc-final-events-20261201174706.db
+auditlab-vpc-backup: mtu 1450
+auditlab-vpc-collector-1: mtu 1450
+auditlab-vpc-collector-2: mtu 1450
+auditlab-vpc-replica: mtu 1450
+auditlab-vpc-store: mtu 1450
+store: restored vpc-final-events-20261201174706.db (243031 rows) in 27.9 s
+auditlab-vpc-store: installed and healthy
+auditlab-vpc-replica: installed and healthy
+auditlab-vpc-collector-1: installed and healthy
+auditlab-vpc-collector-2: installed and healthy
+auditlab-vpc-backup: ['auditlab-backup.service: Consumed 9.584s CPU time.']
+collector-1 via port forwarding {'post_201': True, 'repeat_is_duplicate': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+collector-2 via port forwarding {'post_201': True, 'repeat_is_duplicate': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}
+exit 0 | ended 2026-12-01 09:29:40Z

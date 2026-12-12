@@ -1,0 +1,7 @@
+auditlab | 17_16_store_db | started 2026-11-22 10:46:21Z
+> python.exe -I node_extra.py db store
+[auditlab-store]
+$ sudo python3 -c import sqlite3; db=sqlite3.connect('file:/var/lib/infra-audit/events.db?mode=ro',uri=True); print('rows, distinct ids =', db.execute('
+  rows, distinct ids = (34864, 34864)
+  journal_mode = wal
+exit 0 | ended 2026-11-22 10:46:23Z

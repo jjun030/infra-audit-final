@@ -1,0 +1,7 @@
+학교 앱 배포 검증 (2026-11-22)
+09:47:19Z 1차 실패: 저장소가 재시작된 직후 검사해 post/duplicate/summary 3항목 실패. 수집기→저장소 연결 자체는 정상.
+조치: 저장소를 먼저 설치하고, /health와 저장소를 거치는 /summary가 모두 200일 때까지 대기.
+09:47:57Z 2차 종료 코드=0
+installed store
+installed collector-1
+collector-1 {'health': True, 'post_201': True, 'repeat_is_duplicate': True, 'summary_counts_event': True, 'read_token_cannot_write': True, 'write_token_cannot_read': True}

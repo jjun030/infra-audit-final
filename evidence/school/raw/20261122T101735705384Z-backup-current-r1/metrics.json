@@ -1,0 +1,24 @@
+{
+  "run_id": "20261122T101735705384Z-backup-current-r1",
+  "name": "backup-current-r1",
+  "environment": "school",
+  "retain_acked_until_backup": false,
+  "sent": 80,
+  "acked_before_restore": 60,
+  "rpo_s": 7.130169500000193,
+  "rto_s": 10.288605800000369,
+  "acked_missing_before_replay": 20,
+  "acked_missing_after_replay": 20,
+  "missing_before_replay": 40,
+  "missing_after_replay": 20,
+  "duplicate_rows": 0,
+  "replayed": 20,
+  "missing_by_phase": {
+    "before_backup": 0,
+    "after_backup": 20,
+    "during_outage": 0
+  },
+  "slo_misses": [
+    "missing or duplicate events"
+  ]
+}

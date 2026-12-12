@@ -1,0 +1,9 @@
+{
+  "agent": {
+    "action": "read_fixture",
+    "at": "2026-11-20T16:58:42.238+00:00",
+    "id": "294594f5d8da419a9b9e80e0caa4847d",
+    "result": "ok",
+    "session": "codex-8b400ef13d035346ed13cd49"
+  }
+}

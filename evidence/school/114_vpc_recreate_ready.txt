@@ -1,0 +1,14 @@
+auditlab | 114_vpc_recreate_ready | started 2026-12-01 09:23:03Z
+> python.exe -I wait_vpc_ready.py
+SSH open on all five after 0 s
+18:23:20 {'backup': 'running', 'collector-1': 'running', 'collector-2': 'running', 'replica': 'running', 'store': 'running'}
+18:23:45 {'backup': 'running', 'collector-1': 'running', 'collector-2': 'running', 'replica': 'running', 'store': 'running'}
+18:24:12 {'backup': 'running', 'collector-1': 'error', 'collector-2': 'error', 'replica': 'running', 'store': 'running'}
+18:24:38 {'backup': 'error', 'collector-1': 'error', 'collector-2': 'error', 'replica': 'error', 'store': 'error'}
+auditlab-vpc-backup: cloud-init error, Status: active, package refresh stopped: True
+auditlab-vpc-collector-1: cloud-init error, Status: active, package refresh stopped: True
+auditlab-vpc-collector-2: cloud-init error, Status: active, package refresh stopped: True
+auditlab-vpc-replica: cloud-init error, Status: active, package refresh stopped: True
+auditlab-vpc-store: cloud-init error, Status: active, package refresh stopped: True
+ready after 96 s
+exit 0 | ended 2026-12-01 09:24:40Z

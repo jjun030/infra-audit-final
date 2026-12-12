@@ -1,0 +1,10 @@
+auditlab | 52_restore_from_backup_final | started 2026-11-22 18:46:42Z
+> python.exe school-failover.py both-loss --config client.json --round 2 --repeats 3
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T184644372667Z-failover-both-loss-backup-ack-r2 {'rpo_s': 22.83, 'rto_s': 12.12, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261122T184910570001Z-failover-both-loss-backup-ack-r3 {'rpo_s': 20.76, 'rto_s': 10.45, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261122T185041352209Z-failover-both-loss-backup-ack-r4 {'rpo_s': 19.61, 'rto_s': 11.64, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+exit 0 | ended 2026-11-22 18:52:43Z

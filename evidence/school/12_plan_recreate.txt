@@ -1,0 +1,14 @@
+10:22:50Z auditlab | terraform plan recreate | approved: create 3, change 0
+10:22:50Z school.tfvars: collector_count = 2
+10:22:53Z # cloudstack_instance.node["collector-1"] will be created
+10:22:53Z # cloudstack_instance.node["collector-2"] will be created
+10:22:53Z # cloudstack_instance.node["store"] will be created
+10:22:53Z Plan: 3 to add, 0 to change, 0 to destroy.
+10:22:54Z target create: auditlab-collector-1 (cloudstack_instance.node["collector-1"])
+10:22:54Z target create: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+10:22:54Z target create: auditlab-store (cloudstack_instance.node["store"])
+10:22:54Z EVIDENCE managed_creates=3
+10:22:54Z EVIDENCE policy_scope_no_updates_or_deletes=1
+10:22:54Z EVIDENCE policy_approved_zone_network=1
+10:22:56Z plan sha256 2003d962d949d3cf485e2a54323959f38e47244fd7e0cdfbab4bc7eebc165f8d
+10:22:56Z NOT APPLIED

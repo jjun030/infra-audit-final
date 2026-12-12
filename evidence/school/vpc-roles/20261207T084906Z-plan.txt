@@ -1,0 +1,17 @@
+repository (app files): auditlab-tests-1207; work: C:\Users\[USER]\AppData\Local\DKU-InfraAudit\work; state: C:\Users\[USER]\Desktop\대학교\3학년 2학기\인프라설계및구축\infra-audit\terraform\vpc\terraform.tfstate
+plan 20261207T084906Z: tokens on this PC ['read', 'upstream_read', 'upstream_write', 'write']; to add ['replication', 'backup']
+  auditlab-vpc-store: config.json on VM matches work/pki-vpc/store.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-replica: config.json on VM matches work/pki-vpc/replica.json: True
+    config keys: add ['backup_token', 'replication_token'], remove -, change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    then: systemctl restart infra-audit, wait for /health
+  auditlab-vpc-backup: config.json on VM matches work/pki-vpc/backup.json: True
+    config keys: add ['backup_token'], remove ['upstream_read', 'upstream_write'], change - (values not shown)
+    /opt/infra-audit/service.py: replace with this repository version
+    /opt/infra-audit/backup.py: replace with this repository version
+    then: one backup run, timer back on
+  collector-1, collector-2: not touched (they use upstream_read/upstream_write, which keep working)
+  not touched anywhere: certificates, ufw, Terraform, journals, VM count

@@ -1,0 +1,14 @@
+auditlab | 37_terraform_no_changes_probe | started 2026-11-22 14:14:19Z
+> python.exe -I cloud_vms.py
+CloudStack listVirtualMachines
+  auditlab-collector-1     Running    Small    created 2026-11-22T19:23:07+0900
+  auditlab-collector-2     Running    Small    created 2026-11-22T19:23:07+0900
+  auditlab-store           Running    Small    created 2026-11-22T19:23:07+0900
+  node-a                   Running    Small    created 2026-11-09T20:14:07+0900
+  node-b                   Running    Small    created 2026-11-09T20:14:41+0900
+  node-c                   Running    Small    created 2026-11-09T20:42:15+0900
+  steppingstone            Running    Medium   created 2026-11-07T23:45:59+0900
+  yeogwa-company           Running    Small    created 2026-11-09T21:59:33+0900
+  yeogwa-gw                Running    Medium   created 2026-11-06T17:04:38+0900
+total 9, auditlab 3
+exit 0 | ended 2026-11-22 14:14:20Z

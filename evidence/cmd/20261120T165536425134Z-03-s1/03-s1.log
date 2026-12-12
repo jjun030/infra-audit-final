@@ -1,0 +1,15 @@
+DKU | Infrastructure Design and Deployment
+Stage: 03-s1
+Started UTC: 2026-11-20T16:55:37.0806614Z
+Executable: python
+EVIDENCE single_peak_rps=0.000
+EVIDENCE single_p95_ms=1063.490
+EVIDENCE single_error_percent=100.000
+EVIDENCE single_missing_after_replay=0.000
+EVIDENCE failover_peak_rps=4.000
+EVIDENCE failover_p95_ms=1316.959
+EVIDENCE failover_error_percent=0.000
+EVIDENCE failover_missing_after_replay=0.000
+Other output lines omitted from submission: 0
+Command exit: 0
+Ended UTC: 2026-11-20T16:56:01.6566699Z

@@ -1,0 +1,12 @@
+10:21:11Z auditlab | terraform plan destroy | approved: delete 3, change 0
+10:21:11Z school.tfvars: collector_count = 2
+10:21:13Z # cloudstack_instance.node["collector-1"] will be destroyed
+10:21:13Z # cloudstack_instance.node["collector-2"] will be destroyed
+10:21:13Z # cloudstack_instance.node["store"] will be destroyed
+10:21:13Z Plan: 0 to add, 0 to change, 3 to destroy.
+10:21:14Z target delete: auditlab-collector-1 (cloudstack_instance.node["collector-1"])
+10:21:14Z target delete: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+10:21:14Z target delete: auditlab-store (cloudstack_instance.node["store"])
+10:21:14Z plan-policy forbids deletes by design; gated by exact-target check and owner approval
+10:21:15Z plan sha256 780eea8f0dcbb60439f861dce4f34c73676fa928b07d9000d9770172541eda29
+10:21:15Z NOT APPLIED

@@ -1,0 +1,36 @@
+auditlab | 71_segmentation_capability | started 2026-11-22 19:48:53Z
+> python.exe -I segmentation_capability.py
+commands offered
+   createNetwork: True
+   createVPC: True
+   createNetworkACL: True
+   createNetworkACLList: True
+   associateIpAddress: True
+   createPortForwardingRule: True
+   createFirewallRule: True
+   createEgressFirewallRule: True
+   addNicToVirtualMachine: True
+isolated network offerings
+   DefaultIsolatedNetworkOfferingWithSourceNatService vpc=False services=['Dhcp', 'Dns', 'Firewall', 'Lb', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+   DefaultIsolatedNetworkOfferingForVpcNetworks vpc=True services=['Dhcp', 'Dns', 'Lb', 'NetworkACL', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+   DefaultIsolatedNetworkOfferingForVpcNetworksNoLB vpc=True services=['Dhcp', 'Dns', 'NetworkACL', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+   DefaultIsolatedNetworkOfferingForVpcNetworksWithInternalLB vpc=True services=['Dhcp', 'Dns', 'Lb', 'NetworkACL', 'SourceNat', 'UserData']
+   DefaultNetworkOfferingforKubernetesService vpc=False services=['Dhcp', 'Dns', 'Firewall', 'Lb', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+vpc offerings
+   Default VPC offering services=['Dhcp', 'Dns', 'Lb', 'NetworkACL', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+   Default VPC  offering with Netscaler services=['Dhcp', 'Dns', 'Lb', 'NetworkACL', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+   Redundant VPC offering services=['Dhcp', 'Dns', 'Lb', 'NetworkACL', 'PortForwarding', 'SourceNat', 'StaticNat', 'UserData', 'Vpn']
+limits
+   public ip: 8
+   vpc: 2
+   cpu: 16
+   memory MiB: 32768
+   instances: 16
+   networks: 4
+in use, counts only
+   networks visible 2 types ['Isolated', 'Shared']
+vpcs
+   count 0
+public addresses
+   allocated 2 source-nat 1
+exit 0 | ended 2026-11-22 19:48:56Z

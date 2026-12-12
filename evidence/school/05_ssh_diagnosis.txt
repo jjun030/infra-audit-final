@@ -1,0 +1,28 @@
+2026-11-22 학교 첫 배포 후 SSH 차단 진단 (주소는 가림)
+
+대상: auditlab-store, auditlab-collector-1 (apply 완료 09:16:14 UTC)
+
+관찰
+- collector-1 첫 SSH 1회 성공: cloud-init status=done, errors 없음. 이후 새 연결은 TCP 22 시간 초과.
+- store: TCP 22가 90초 동안 시간 초과. 이후 재시도 3회도 시간 초과.
+- 두 VM 모두 ICMP 응답(TTL 63), TCP 22/8443 시간 초과, CloudStack 보안 그룹 0개.
+- PC가 VM으로 보내는 패킷의 로컬 출발 주소는 admin_cidr(10.8.x.x)와 일치.
+- 경로 기록 ping: VPN 서버가 Shared Network 쪽 주소(10.0.x.x) 1개로 내보냄. 네트워크 게이트웨이와는 다른 주소.
+
+판단
+- VPN 서버의 출발지 NAT 때문에 VM의 ufw에는 10.8.x.x가 아닌 10.0.x.x가 보이는 것으로 판단한다.
+- cloud-init이 ufw를 켜기 전에 맺은 연결만 성공한 관찰과 일치한다.
+- VM 안의 SSH_CLIENT나 ufw 로그는 접속이 막혀 확인하지 못했다. 교체 후 확정이 필요하다.
+
+조치안 (미적용)
+- admin_cidr를 NAT 출구 주소/32로 바꾸고 두 VM을 교체한다.
+- user_data 제자리 변경은 이미 실행된 cloud-init runcmd를 다시 실행하지 않으므로 수정이 되지 않는다.
+- plan: 04_plan_c1_fix_NOT_APPLIED.txt (2 add, 0 change, 2 destroy)
+
+한계
+- NAT 뒤에서는 같은 VPN 서버를 쓰는 다른 사용자도 같은 주소로 보인다.
+- 따라서 /32 규칙은 개인 단위 접근 제어가 아니며, SSH 키, TLS, 역할 토큰이 실제 인증 경계다.
+
+교체 후 확정 (09:47 UTC, VM 안의 SSH_CLIENT 대조)
+- collector-1: guest-visible SSH client equals recorded VPN egress = True
+- store: guest-visible SSH client equals recorded VPN egress = True

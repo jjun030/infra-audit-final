@@ -1,0 +1,17 @@
+auditlab | 16f_tf_plan_no_changes | started 2026-11-22 10:44:37Z
+> terraform.exe -chdir=terraform/school plan -input=false -no-color secret.tfvars school.tfvars
+data.cloudstack_service_offering.small: Reading...
+data.cloudstack_zone.course: Reading...
+data.cloudstack_template.ubuntu: Reading...
+data.cloudstack_zone.course: Read complete after 0s [id=7b9de49f-6879-4b4e-8c0c-13f7ff0a86d4]
+data.cloudstack_service_offering.small: Read complete after 0s [id=aef579fb-925b-4ef3-afa4-1aa72a3903ba]
+data.cloudstack_template.ubuntu: Read complete after 0s [id=5e526193-3f7d-4929-bf6b-bc3360f2a3d8]
+cloudstack_instance.node["store"]: Refreshing state... [id=da8c236a-6099-49a4-8d69-0b317f044417]
+cloudstack_instance.node["collector-1"]: Refreshing state... [id=c19fab7e-d6db-4ba2-800b-b09ea43e23d1]
+cloudstack_instance.node["collector-2"]: Refreshing state... [id=6dd526f1-668b-4eda-a873-1e5b95836fc4]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+exit 0 | ended 2026-11-22 10:44:39Z

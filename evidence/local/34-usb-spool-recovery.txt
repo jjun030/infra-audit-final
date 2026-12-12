@@ -1,0 +1,11 @@
+usb spool recovery test 20261207T083534Z (PC disk + USB device)
+PC  spool: %USERPROFILE%\AppData\Local\DKU-InfraAudit\usb-test-20261207T083534Z\spool  {"volume_id": 1349572022814145467, "root": "C:\\", "drive_type": "fixed", "label": "", "filesystem": "NTFS", "size_gb": 493.7, "disk_number": 0, "partition": 3, "bus": "NVMe", "removable_media": false, "product": "SN730 SDBQNTY-512G-1004"}
+USB spool: D:\auditlab-usb-test-20261207T083534Z  {"volume_id": 348803870, "root": "D:\\", "drive_type": "removable", "label": "", "filesystem": "exFAT", "size_gb": 127.9, "disk_number": 1, "partition": 1, "bus": "USB", "removable_media": true, "vendor": "iXpand", "product": "Flash Drive"}
+store baseline: 20 events
+collectors down: enqueue {'kept copies=2': 200}, send failed 200/200, held {'pc': 200, 'usb': 200}
+PC spool folder renamed to spool.moved-aside; original path exists: False
+USB-only replay: CLI exit 0 in 15.797s, {"kept": null, "delivered": 200, "pending": 0, "awaiting_backup_or_retry": 0, "conflicts": 0, "unreadable_spools": 1, "same_file": false, "accepted_by": {"1": 200}}
+  sent 200, stored 200, missing 0, duplicates 0, unexpected 0; PC path recreated during replay: False
+PC copy returned with 200 events: CLI exit 0, store rows added 0
+store baseline unchanged: True (20 events)
+RESULT PASS

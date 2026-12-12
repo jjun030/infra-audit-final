@@ -1,0 +1,9 @@
+{
+  "backup": {
+    "rpo_s": 0.6844833000213839,
+    "rto_s": 4.29084159998456,
+    "acknowledged_missing": 2,
+    "outage_replayed": 1,
+    "deduplicated": 1
+  }
+}

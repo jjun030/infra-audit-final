@@ -1,0 +1,466 @@
+{
+ "measured_utc": "20261207T085104Z",
+ "where": "school VPC: probe on auditlab-vpc-collector-1, backup run on auditlab-vpc-backup",
+ "tokens": "names only; values never printed or stored",
+ "matrix": [
+  {
+   "store": "replica",
+   "token": "backup",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "backup",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "backup",
+   "route": "changes",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "backup",
+   "route": "backup-ack",
+   "status": 409,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "read",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "read",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "read",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "read",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "replication",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "replication",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "replication",
+   "route": "changes",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "replication",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_read",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_read",
+   "route": "summary",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_read",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_read",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_write",
+   "route": "events",
+   "status": 201,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_write",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_write",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "upstream_write",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "write",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "write",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "write",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "replica",
+   "token": "write",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "backup",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "backup",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "backup",
+   "route": "changes",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "backup",
+   "route": "backup-ack",
+   "status": 409,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "read",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "read",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "read",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "read",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "replication",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "replication",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "replication",
+   "route": "changes",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "replication",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_read",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_read",
+   "route": "summary",
+   "status": 200,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_read",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_read",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_write",
+   "route": "events",
+   "status": 201,
+   "allowed": true,
+   "expected": "allow",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_write",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_write",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "upstream_write",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "write",
+   "route": "events",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "write",
+   "route": "summary",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "write",
+   "route": "changes",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  },
+  {
+   "store": "store",
+   "token": "write",
+   "route": "backup-ack",
+   "status": 403,
+   "allowed": false,
+   "expected": "deny",
+   "ok": true
+  }
+ ],
+ "mismatches": 0,
+ "collector_token_backup_ack": [
+  403,
+  403
+ ],
+ "backup_run": {
+  "exit": 0,
+  "log_has_403": false,
+  "per_store": {
+   "store": {
+    "mark_before": 243273,
+    "mark_after": 243275,
+    "probe_rows_on_this_store": 2,
+    "confirmed_through_probe": true
+   },
+   "replica": {
+    "mark_before": 243273,
+    "mark_after": 243275,
+    "probe_rows_on_this_store": 2,
+    "confirmed_through_probe": true
+   }
+  },
+  "check_events_written": 2,
+  "in_backup_copy": 2,
+  "on_both_stores": 2
+ },
+ "result": "PASS"
+}

@@ -1,0 +1,41 @@
+auditlab | 09x2_detail_collector_1 | started 2026-11-22 10:01:17Z
+> python.exe -I node_detail.py collector-1
+$ hostname
+  auditlab-collector-1
+$ nproc
+  1
+$ free -m
+                 total        used        free      shared  buff/cache   available
+  Mem:            1967         303        1161           1         658        1663
+  Swap:              0           0           0
+$ df -h /
+  Filesystem      Size  Used Avail Use% Mounted on
+  /dev/vda1        19G  1.9G   17G  11% /
+$ systemctl status infra-audit --no-pager -n 3
+  �� infra-audit.service - Audit collector or journal
+       Loaded: loaded (/etc/systemd/system/infra-audit.service; enabled; preset: enabled)
+       Active: active (running) since Sun 2026-11-22 09:57:24 UTC; 3min 55s ago
+     Main PID: 40151 (python3)
+        Tasks: 1 (limit: 2317)
+       Memory: 10.8M (peak: 11.1M)
+          CPU: 161ms
+       CGroup: /system.slice/infra-audit.service
+               ����40151 /usr/bin/python3 /opt/infra-audit/service.py /run/credentials/infra-audit.service/config.json
+  Nov 22 09:57:24 auditlab-collector-1 systemd[1]: Started infra-audit.service - Audit collector or journal.
+$ ss -ltn
+  State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+  LISTEN 0      4096         x.x.x.x:22        x.x.x.x:*
+  LISTEN 0      128      <collector-1>:8443      x.x.x.x:*
+  LISTEN 0      4096   x.x.x.x%lo:53        x.x.x.x:*
+  LISTEN 0      4096      x.x.x.x:53        x.x.x.x:*
+  LISTEN 0      4096            [::]:22           [::]:*
+$ sudo ufw status verbose
+  Status: active
+  Logging: on (low)
+  Default: deny (incoming), allow (outgoing), disabled (routed)
+  New profiles: skip
+  To                         Action      From
+  --                         ------      ----
+  22/tcp                     ALLOW IN    x.x.x.x
+  8443/tcp                   ALLOW IN    x.x.x.x
+exit 0 | ended 2026-11-22 10:01:21Z

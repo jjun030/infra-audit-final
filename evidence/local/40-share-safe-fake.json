@@ -1,0 +1,56 @@
+{
+ "tool": "tools/share_safe.py",
+ "test": "tests/test_share_safe.py",
+ "fake_values": 7,
+ "note": "all values fake; outputs checked for each fake value",
+ "results": {
+  "capture_stage_refuses": true,
+  "mixed_masked": {
+   "exact: api_key": 2,
+   "exact: private .ssh/auditlab_ed25519": 1,
+   "exact: ssh public body (vpc)": 1,
+   "exact: token pki-vpc/backup": 1,
+   "exact: token pki-vpc/write": 1,
+   "exact: vpn egress (vpc)": 1,
+   "shape: 86-char key shape": 1,
+   "shape: assignment": 1,
+   "shape: private key block": 1,
+   "shape: url secret": 2
+  },
+  "normal_input_unchanged": true,
+  "pattern_only_masked": {
+   "shape: 86-char key shape": 1,
+   "shape: IPv4 address": 1,
+   "shape: assignment": 1,
+   "shape: bearer token": 1,
+   "shape: long token": 1,
+   "shape: private key block": 1,
+   "shape: ssh public body": 1,
+   "shape: url secret": 2
+  },
+  "existing_logs_unchanged": {
+   "files": 245,
+   "changed": 0
+  },
+  "refused_commands": {
+   "refused": 8,
+   "allowed": 5
+  },
+  "rendered_capture_ocr_clean": true,
+  "root_option": true,
+  "run_mode": {
+   "exit_passed_through": true,
+   "share_file_clean": true,
+   "raw_log_flagged": true
+  },
+  "status_allowlist": {
+   "kept": [
+    "checks",
+    "name",
+    "note",
+    "status"
+   ],
+   "dropped_fields": 2
+  }
+ }
+}

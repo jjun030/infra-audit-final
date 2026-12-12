@@ -1,0 +1,36 @@
+{
+  "run_id": "20261122T114250622221Z-internal-medium-scan-c2-surge-cache-r3",
+  "name": "internal-medium-scan-c2-surge-cache-r3",
+  "environment": "school-internal",
+  "collectors": 2,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "generator_processes": 4,
+  "peak_rps": 576,
+  "avg_rps": 401.90579767018556,
+  "load_s": 11.791320323000036,
+  "p95_ms": 650.382196999999,
+  "p95_write_ms": 2008.7725820001197,
+  "p95_read_ms": 8.007424999959767,
+  "error_percent": 1.2708333333333333,
+  "error_causes": {
+    "TimeoutError|TimeoutError": 61
+  },
+  "cache_hit_percent": 98.5,
+  "replayed": 61,
+  "missing_after_replay": 0,
+  "missing_before_replay": 61,
+  "duplicate_rows": 0,
+  "acked_missing": 0,
+  "client_cpu_percent": 17.040082219938334,
+  "node_cpu_seconds": {
+    "store": 4.87,
+    "collector-1": 4.22,
+    "collector-2": 5.12
+  },
+  "node_cpu_window_s": 16.46181919999981,
+  "slo_misses": [
+    "errors > 1%"
+  ]
+}

@@ -1,0 +1,57 @@
+repository (app files): auditlab-tests-1207; work: C:\Users\[USER]\AppData\Local\DKU-InfraAudit\work; state: C:\Users\[USER]\Desktop\대학교\3학년 2학기\인프라설계및구축\infra-audit\terraform\vpc\terraform.tfstate
+check 20261207T085104Z: from auditlab-vpc-collector-1 to both stores, 6 tokens x 4 routes (tokens not shown)
+  replica backup         events     -> 403  expect deny 
+  replica backup         summary    -> 403  expect deny 
+  replica backup         changes    -> 200  expect allow
+  replica backup         backup-ack -> 409  expect allow
+  replica read           events     -> 403  expect deny 
+  replica read           summary    -> 403  expect deny 
+  replica read           changes    -> 403  expect deny 
+  replica read           backup-ack -> 403  expect deny 
+  replica replication    events     -> 403  expect deny 
+  replica replication    summary    -> 403  expect deny 
+  replica replication    changes    -> 200  expect allow
+  replica replication    backup-ack -> 403  expect deny 
+  replica upstream_read  events     -> 403  expect deny 
+  replica upstream_read  summary    -> 200  expect allow
+  replica upstream_read  changes    -> 403  expect deny 
+  replica upstream_read  backup-ack -> 403  expect deny 
+  replica upstream_write events     -> 201  expect allow
+  replica upstream_write summary    -> 403  expect deny 
+  replica upstream_write changes    -> 403  expect deny 
+  replica upstream_write backup-ack -> 403  expect deny 
+  replica write          events     -> 403  expect deny 
+  replica write          summary    -> 403  expect deny 
+  replica write          changes    -> 403  expect deny 
+  replica write          backup-ack -> 403  expect deny 
+  store   backup         events     -> 403  expect deny 
+  store   backup         summary    -> 403  expect deny 
+  store   backup         changes    -> 200  expect allow
+  store   backup         backup-ack -> 409  expect allow
+  store   read           events     -> 403  expect deny 
+  store   read           summary    -> 403  expect deny 
+  store   read           changes    -> 403  expect deny 
+  store   read           backup-ack -> 403  expect deny 
+  store   replication    events     -> 403  expect deny 
+  store   replication    summary    -> 403  expect deny 
+  store   replication    changes    -> 200  expect allow
+  store   replication    backup-ack -> 403  expect deny 
+  store   upstream_read  events     -> 403  expect deny 
+  store   upstream_read  summary    -> 200  expect allow
+  store   upstream_read  changes    -> 403  expect deny 
+  store   upstream_read  backup-ack -> 403  expect deny 
+  store   upstream_write events     -> 201  expect allow
+  store   upstream_write summary    -> 403  expect deny 
+  store   upstream_write changes    -> 403  expect deny 
+  store   upstream_write backup-ack -> 403  expect deny 
+  store   write          events     -> 403  expect deny 
+  store   write          summary    -> 403  expect deny 
+  store   write          changes    -> 403  expect deny 
+  store   write          backup-ack -> 403  expect deny 
+matrix: 48 calls, mismatches 0
+collector record token on /backup-ack: [403, 403] (expect 403)
+check events on store 2, on replica 2 before the backup run
+backup run on store: watermark 243273 -> 243275, covers this check's newest row: True
+backup run on replica: watermark 243273 -> 243275, covers this check's newest row: True
+backup service exit 0; '403' in its log: False; check events in the backup copy 2/2; on both stores (replication) 2/2
+RESULT PASS

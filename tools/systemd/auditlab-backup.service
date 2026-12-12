@@ -1,0 +1,14 @@
+[Unit]
+Description=auditlab off-VM journal backup
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+LoadCredential=config.json:/etc/infra-audit/config.json
+StateDirectory=auditlab-backup
+TimeoutStartSec=90
+ExecStart=/usr/bin/python3 -B /opt/infra-audit/backup.py %d/config.json /var/lib/auditlab-backup

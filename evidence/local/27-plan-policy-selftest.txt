@@ -1,0 +1,24 @@
+# plan-policy-vpc.py on a synthetic plan shaped like 87 (network side existing, 3 VMs + 2 port forwards to create)
+# local only, 2026-12-06; the school plan in evidence/school/87 is kept as it was; regenerated 2026-12-07 (now ends with the verdict line)
+EVIDENCE fixture[compliant] as intended
+EVIDENCE fixture[compliant, partly existing] as intended
+EVIDENCE fixture[open SSH ingress] as intended
+EVIDENCE fixture[open SSH ingress on an existing rule] as intended
+EVIDENCE fixture[port forward to the store] as intended
+EVIDENCE fixture[foreign VM name] as intended
+EVIDENCE fixture[plan deletes a VM] as intended
+EVIDENCE create cloudstack_instance=3
+EVIDENCE create cloudstack_port_forward=2
+EVIDENCE existing cloudstack_instance=2
+EVIDENCE existing cloudstack_ipaddress=2
+EVIDENCE existing cloudstack_network=2
+EVIDENCE existing cloudstack_network_acl=2
+EVIDENCE existing cloudstack_network_acl_rule=2
+EVIDENCE existing cloudstack_vpc=1
+EVIDENCE policy_scope=1
+EVIDENCE policy_size=1
+EVIDENCE policy_ingress=1
+EVIDENCE policy_forwards=1
+EVIDENCE policy_fixtures_as_intended=1
+EVIDENCE verdict=pass
+exit=0

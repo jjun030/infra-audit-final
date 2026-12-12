@@ -1,0 +1,38 @@
+{
+  "run_id": "20261122T120632771251Z-cmp-c1-surge-r5",
+  "name": "cmp-c1-surge-r5",
+  "environment": "school",
+  "collectors": 1,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "offered_rps": null,
+  "generator_processes": 4,
+  "peak_rps": 406,
+  "avg_rps": 367.33257929548887,
+  "p95_ms": 177.9210000004241,
+  "p95_write_ms": 492.67280000094615,
+  "p95_read_ms": 111.11410000012256,
+  "error_percent": 0.4791666666666667,
+  "error_causes": {
+    "TimeoutError": 23
+  },
+  "retries": 0,
+  "cache_hit_percent": 0.0,
+  "duplicate_responses": 0,
+  "missing_before_replay": 1,
+  "missing_after_replay": 0,
+  "acked_missing": 0,
+  "unexpected": 0,
+  "duplicate_rows": 0,
+  "replayed": 23,
+  "spool_pending": 0,
+  "client_cpu_percent": 63.3,
+  "fault_errors": [],
+  "node_cpu_percent": {
+    "store": 55.13626834381551,
+    "collector-1": 86.8673050615595,
+    "collector-2": 4.784053156146184
+  },
+  "slo_misses": []
+}

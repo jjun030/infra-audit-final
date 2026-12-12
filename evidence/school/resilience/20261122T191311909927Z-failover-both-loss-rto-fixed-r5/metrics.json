@@ -1,0 +1,28 @@
+{
+  "run_id": "20261122T191311909927Z-failover-both-loss-rto-fixed-r5",
+  "name": "failover-both-loss-rto-fixed-r5",
+  "spool_released_by": "backup",
+  "environment": "school",
+  "fault": "both-loss",
+  "firewall_changed": false,
+  "sent": 155,
+  "restore_bytes": 15144843,
+  "restore_encoding": "gzip-1",
+  "rpo_s": 19.829179599997588,
+  "rto_s": 19.16416630000458,
+  "readable_s": 13.933723300004203,
+  "missing_before_replay": 55,
+  "missing_after_replay": 0,
+  "missing_by_phase": {
+    "in_backup": 0,
+    "after_backup": 0,
+    "during_outage": 0
+  },
+  "stores_differ_by": 0,
+  "duplicate_rows": 0,
+  "restored_to_replayed_s": 5.230443000000378,
+  "spool_pending": 0,
+  "slo_misses": [
+    "RTO > 15 s"
+  ]
+}

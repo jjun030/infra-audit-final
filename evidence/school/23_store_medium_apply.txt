@@ -1,0 +1,13 @@
+auditlab | 23_store_medium_apply | started 2026-11-22 11:37:06Z
+> python.exe -I tf_followup.py store-medium
+11:37:06Z auditlab | store-medium | expected: update 1 = auditlab-store
+11:37:07Z # cloudstack_instance.node["store"] will be updated in-place
+11:37:07Z Plan: 0 to add, 1 to change, 0 to destroy.
+11:37:08Z only attribute changed: service_offering
+11:37:09Z pre-check passed: target auditlab-store; other VMs 9
+11:37:37Z cloudstack_instance.node["store"]: Modifying... [id=da8c236a-6099-49a4-8d69-0b317f044417]
+11:37:37Z cloudstack_instance.node["store"]: Modifications complete after 28s [id=da8c236a-6099-49a4-8d69-0b317f044417]
+11:37:37Z Apply complete! Resources: 0 added, 1 changed, 0 destroyed.
+11:37:38Z cloud: auditlab-store Running cpu=2 memory=4096
+11:37:38Z other VMs unchanged: True (9); total 10; cpu 16/16
+exit 0 | ended 2026-11-22 11:37:38Z

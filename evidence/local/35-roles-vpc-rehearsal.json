@@ -1,0 +1,77 @@
+{
+ "what": "tools/school/roles_vpc.py rehearsed locally: fake tokens, loopback TLS, ssh replaced by local folders",
+ "not_a_school_measurement": true,
+ "results": {
+  "apply_rollback": {
+   "changed_vms": [
+    "store",
+    "replica",
+    "backup"
+   ],
+   "collectors_touched": 0,
+   "after_rollback_identical_files": 7,
+   "token_values_in_output": 0
+  },
+  "check_shared_tokens": {
+   "result": "FAIL",
+   "problems": 15,
+   "collector_token_backup_ack": [
+    409,
+    409
+   ],
+   "backup_run_exit": 1
+  },
+  "check_split_roles": {
+   "result": "PASS",
+   "calls": 48,
+   "problems": [],
+   "test_events": {
+    "role-check-20261207t100646z-store-upstream-write": {
+     "store": true,
+     "replica": true,
+     "backup": true
+    },
+    "role-check-20261207t100646z-replica-upstream-write": {
+     "store": true,
+     "replica": true,
+     "backup": true
+    }
+   },
+   "collector_token_backup_ack": [
+    403,
+    403
+   ],
+   "backup_token_bogus_claim": [
+    409,
+    409
+   ],
+   "backup_run": {
+    "exit": 0,
+    "log_has_403": false,
+    "per_store": {
+     "store": {
+      "mark_before": 0,
+      "mark_after": 2,
+      "probe_rows_on_this_store": 2,
+      "confirmed_through_probe": true
+     },
+     "replica": {
+      "mark_before": 0,
+      "mark_after": 2,
+      "probe_rows_on_this_store": 2,
+      "confirmed_through_probe": true
+     }
+    }
+   }
+  },
+  "plan": {
+   "remote_commands": [
+    "sha256sum"
+   ],
+   "drift_detected": [
+    "replica"
+   ],
+   "token_values_in_output": 0
+  }
+ }
+}

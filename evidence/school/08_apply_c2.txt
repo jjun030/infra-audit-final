@@ -1,0 +1,10 @@
+09:55:18Z auditlab | terraform apply c2 | approved: create 1, change 0
+09:55:19Z target create: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+09:55:20Z pre-check passed; other VMs 8
+09:55:20Z > terraform apply c2.tfplan
+09:55:22Z cloudstack_instance.node["collector-2"]: Creating...
+09:55:43Z cloudstack_instance.node["collector-2"]: Creation complete after 22s [id=fa874a67-6035-4dd4-bb3d-d0a51ed16e3a]
+09:55:44Z Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
+09:55:44Z apply exit: 0
+09:55:44Z cloud: auditlab-collector-2 count=1
+09:55:44Z other VMs unchanged: True (8); total 8 -> 9

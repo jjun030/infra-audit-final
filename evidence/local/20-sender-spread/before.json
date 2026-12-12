@@ -1,0 +1,26 @@
+{
+  "sender": "C:\\Users\\[USER]\\Desktop\\대학교\\3학년 2학기\\인프라설계및구축\\infra-audit\\.work\\sender-before\\sender.py",
+  "healthy": {
+    "events": 20,
+    "delivered": 20,
+    "failed_processes": 0,
+    "median_process_ms": 650.5999999999999,
+    "received_by_endpoint": {
+      "1": 20,
+      "2": 0
+    }
+  },
+  "first_down": {
+    "events": 20,
+    "delivered": 20,
+    "failed_processes": 0,
+    "median_process_ms": 1532.55,
+    "received_by_endpoint": {
+      "1": 0,
+      "2": 20
+    },
+    "missing": 0,
+    "duplicates": 0
+  },
+  "measured_at": "2026-12-01T06:32:57.344+00:00"
+}

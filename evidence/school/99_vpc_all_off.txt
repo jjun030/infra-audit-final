@@ -1,0 +1,6 @@
+auditlab | 99_vpc_all_off | started 2026-11-23 07:56:52Z
+> python.exe school-failover.py all-off --config client.json --round 1
+targets ['auditlab-vpc-backup', 'auditlab-vpc-collector-1', 'auditlab-vpc-collector-2', 'auditlab-vpc-replica', 'auditlab-vpc-store'] paths {'store->replica': True, 'collector-1->replica': True, 'replica->primary': True}
+20261123T075656218283Z-failover-all-off-retain-r1 {'peak_rps': 17, 'avg_rps': 5.71, 'p95_ms': 2083.91, 'error_percent': 42.93, 'missing_before_replay': 601, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 47.8, 'first_success_after_stop_s': 58.88, 'outage_to_replay_complete_s': 158.94} SLO misses: ['first success > 2 s', 'availability < 99%']
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-23 08:00:11Z

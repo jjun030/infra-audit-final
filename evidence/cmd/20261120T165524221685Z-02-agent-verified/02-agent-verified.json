@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:55:25.7246324Z",
+  "Ended": "2026-11-20T16:55:35.1259363Z",
+  "Command": "python",
+  "Label": "02-agent-verified",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

@@ -1,0 +1,7 @@
+auditlab | 32_capacity_pilot | started 2026-11-22 14:07:37Z
+> python.exe school-capacity.py --config client.json --label pilot-oneway --step 120x30 --step 240x60
+20261122T140738709041Z-capacity-pilot-oneway-120rps-30s {'peak_rps': 123, 'avg_rps': 119.78, 'p95_ms': 85.94, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 36.0} SLO misses: none
+offered 120/s, served 119.8/s, p95 from schedule 97 ms, errors 0.00%, generator delay p95 15 ms
+20261122T140817779481Z-capacity-pilot-oneway-240rps-60s {'peak_rps': 299, 'avg_rps': 239.75, 'p95_ms': 253.22, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 69.3} SLO misses: none
+offered 240/s, served 239.7/s, p95 from schedule 262 ms, errors 0.00%, generator delay p95 15 ms
+exit 0 | ended 2026-11-22 14:09:26Z

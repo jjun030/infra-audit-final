@@ -1,0 +1,31 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # cloudstack_instance.node["collector-2"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-collector-2"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = (known after apply)
+      + name             = "auditlab-collector-2"
+      + network_id       = "****"
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+Plan: 1 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  ~ node_addresses = (sensitive value)

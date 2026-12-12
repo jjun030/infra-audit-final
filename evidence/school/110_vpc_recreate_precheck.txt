@@ -1,0 +1,31 @@
+auditlab | 110_vpc_recreate_precheck | started 2026-12-01 08:47:04Z
+> python.exe -I vpc_recreate_precheck.py
+## targets before (CloudStack)
+VMs 11, auditlab-vpc 5: auditlab-vpc-backup, auditlab-vpc-collector-1, auditlab-vpc-collector-2, auditlab-vpc-replica, auditlab-vpc-store; other VMs 6 (not targets)
+## journal copy on this PC: vpc-final-events-20261201174706.db, integrity ok, rows 243031, 60874752 bytes, 11.0 s, sha256 0d949f13b13b9c52
+  raw: recorded ids 34860, absent from the copy 0
+  followup: recorded ids 93040, absent from the copy 0
+  resilience: recorded ids 80712, absent from the copy 0
+  vpc: recorded ids 7345, absent from the copy 0
+  hands-on: recorded ids 240, absent from the copy 0
+## loopback restore: rebuilt 243031, missing 0, unexpected 0
+## destroy plan (shown, not saved, not applied): exit 0
+  # cloudstack_instance.node["backup"] will be destroyed
+  # cloudstack_instance.node["collector-1"] will be destroyed
+  # cloudstack_instance.node["collector-2"] will be destroyed
+  # cloudstack_instance.node["replica"] will be destroyed
+  # cloudstack_instance.node["store"] will be destroyed
+  # cloudstack_ipaddress.tier["app"] will be destroyed
+  # cloudstack_ipaddress.tier["data"] will be destroyed
+  # cloudstack_network.tier["app"] will be destroyed
+  # cloudstack_network.tier["data"] will be destroyed
+  # cloudstack_network_acl.tier["app"] will be destroyed
+  # cloudstack_network_acl.tier["data"] will be destroyed
+  # cloudstack_network_acl_rule.app will be destroyed
+  # cloudstack_network_acl_rule.data will be destroyed
+  # cloudstack_port_forward.app will be destroyed
+  # cloudstack_port_forward.data will be destroyed
+  # cloudstack_vpc.lab will be destroyed
+  Plan: 0 to add, 0 to change, 16 to destroy.
+NOTHING WAS DELETED OR CREATED
+exit 0 | ended 2026-12-01 08:48:07Z

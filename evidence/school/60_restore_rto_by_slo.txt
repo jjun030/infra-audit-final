@@ -1,0 +1,10 @@
+auditlab | 60_restore_rto_by_slo | started 2026-11-22 19:13:08Z
+> python.exe school-failover.py both-loss --config client.json --round 5 --repeats 3
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T191311909927Z-failover-both-loss-rto-fixed-r5 {'rpo_s': 19.83, 'rto_s': 19.16, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: ['RTO > 15 s']
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261122T191457091732Z-failover-both-loss-rto-fixed-r6 {'rpo_s': 20.03, 'rto_s': 20.62, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: ['RTO > 15 s']
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261122T191643456003Z-failover-both-loss-rto-fixed-r7 {'rpo_s': 19.74, 'rto_s': 18.68, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: ['RTO > 15 s']
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+exit 0 | ended 2026-11-22 19:18:43Z

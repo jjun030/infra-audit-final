@@ -1,0 +1,5 @@
+auditlab | 29a_durability_r5 | started 2026-11-22 12:20:33Z
+> python.exe school-durability.py --round 5 --config client.json
+20261122T122034568609Z-app-durability-r5 {'rpo_s': 14.72, 'rto_s': 22.47, 'acked_missing_before_replay': 20, 'acked_missing_after_replay': 0, 'missing_before_replay': 40, 'missing_after_replay': 0, 'duplicate_rows': 0} SLO misses: ['RTO > 15 s']
+{'acked': 60, 'spool_before_next_backup': 80, 'spool_after_next_backup': 0}
+exit 0 | ended 2026-11-22 12:22:03Z

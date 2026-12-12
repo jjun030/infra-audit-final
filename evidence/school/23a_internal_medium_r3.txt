@@ -1,0 +1,11 @@
+auditlab | 23a_internal_medium_r3 | started 2026-11-22 11:41:23Z
+> python.exe school-internal-load.py run --store Medium --round 3 --config client.json
+20261122T114125526686Z-internal-medium-scan-c1-surge-r3 {'peak_rps': 239, 'avg_rps': 182.03, 'p95_ms': 313.48, 'error_percent': 0.04, 'missing_after_replay': 0, 'missing_before_replay': 2, 'duplicate_rows': 0, 'client_cpu_percent': 10.05} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '52.7/26.4', 'collector-1': '13.9/26.4', 'collector-2': '0.8/26.4'}
+20261122T114159039295Z-internal-medium-scan-c2-surge-r3 {'peak_rps': 231, 'avg_rps': 174.33, 'p95_ms': 317.89, 'error_percent': 0.08, 'missing_after_replay': 0, 'missing_before_replay': 4, 'duplicate_rows': 0, 'client_cpu_percent': 9.94} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '54.7/27.5', 'collector-1': '8.8/27.5', 'collector-2': '9.6/27.5'}
+20261122T114233846679Z-internal-medium-scan-c1-surge-cache-r3 {'peak_rps': 624, 'avg_rps': 547.47, 'p95_ms': 354.91, 'error_percent': 2.4, 'missing_after_replay': 0, 'missing_before_replay': 115, 'duplicate_rows': 0, 'client_cpu_percent': 22.3} SLO misses: ['errors > 1%']
+   node CPU busy seconds / load seconds {'store': '3.8/8.6', 'collector-1': '8.0/8.6', 'collector-2': '0.4/8.6'}
+20261122T114250622221Z-internal-medium-scan-c2-surge-cache-r3 {'peak_rps': 576, 'avg_rps': 401.91, 'p95_ms': 650.38, 'error_percent': 1.27, 'missing_after_replay': 0, 'missing_before_replay': 61, 'duplicate_rows': 0, 'client_cpu_percent': 17.04} SLO misses: ['errors > 1%']
+   node CPU busy seconds / load seconds {'store': '4.9/11.8', 'collector-1': '4.2/11.8', 'collector-2': '5.1/11.8'}
+exit 0 | ended 2026-11-22 11:43:09Z

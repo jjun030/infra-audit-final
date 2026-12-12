@@ -1,0 +1,94 @@
+{
+  "scope": "linux-loopback",
+  "run": "return-fa32228aa5b32f3e",
+  "passed": true,
+  "timeline": [
+    {
+      "stage": "prepare",
+      "utc": "2026-12-11T18:23:57.636+00:00"
+    },
+    {
+      "stage": "checking_initial_routes",
+      "utc": "2026-12-11T18:23:57.636+00:00"
+    },
+    {
+      "stage": "checking_initial_school_data",
+      "utc": "2026-12-11T18:23:57.849+00:00"
+    },
+    {
+      "stage": "school_baseline",
+      "utc": "2026-12-11T18:24:00.462+00:00"
+    },
+    {
+      "stage": "school_unreachable",
+      "utc": "2026-12-11T18:24:00.467+00:00"
+    },
+    {
+      "stage": "five_on_mac",
+      "utc": "2026-12-11T18:24:00.966+00:00"
+    },
+    {
+      "stage": "routes_restored",
+      "utc": "2026-12-11T18:24:01.177+00:00"
+    },
+    {
+      "stage": "school_merge_and_dashboard",
+      "utc": "2026-12-11T18:24:04.089+00:00"
+    },
+    {
+      "stage": "complete",
+      "utc": "2026-12-11T18:24:07.016+00:00"
+    }
+  ],
+  "client_entry": "app/sender.py",
+  "dashboard_scope": "existing global counter; exact session IDs verified separately",
+  "event_session": "return-fa32228aa5b32f3e",
+  "source": "new sender writes",
+  "stage": "complete",
+  "school_ids_before": [],
+  "dashboard_before": 1,
+  "down_before": [
+    false,
+    false
+  ],
+  "ids": [
+    "jy-1a5fb84fdaf2d02f328d5840",
+    "jy-2ec081ad9e04aa3739bf7ee4",
+    "jy-41dc0c8f00fe8b4b13d7c9bb",
+    "jy-8ca930335e5b8cea891a9c3e",
+    "jy-59d431a3c08dd77d0ed65a9e"
+  ],
+  "mac_ids_before_reconnect": [
+    "jy-1a5fb84fdaf2d02f328d5840",
+    "jy-2ec081ad9e04aa3739bf7ee4",
+    "jy-41dc0c8f00fe8b4b13d7c9bb",
+    "jy-59d431a3c08dd77d0ed65a9e",
+    "jy-8ca930335e5b8cea891a9c3e"
+  ],
+  "down_after_mac_read": [
+    false,
+    false
+  ],
+  "foreground_pending_after_ack": 0,
+  "school_ids_after_return": [
+    "jy-1a5fb84fdaf2d02f328d5840",
+    "jy-2ec081ad9e04aa3739bf7ee4",
+    "jy-41dc0c8f00fe8b4b13d7c9bb",
+    "jy-59d431a3c08dd77d0ed65a9e",
+    "jy-8ca930335e5b8cea891a9c3e"
+  ],
+  "dashboard_after": 6,
+  "school_ids_after_repeat": [
+    "jy-1a5fb84fdaf2d02f328d5840",
+    "jy-2ec081ad9e04aa3739bf7ee4",
+    "jy-41dc0c8f00fe8b4b13d7c9bb",
+    "jy-59d431a3c08dd77d0ed65a9e",
+    "jy-8ca930335e5b8cea891a9c3e"
+  ],
+  "dashboard_after_repeat": 6,
+  "dashboard_delta": 5,
+  "replay_delta": 0,
+  "missing_ids": 0,
+  "duplicate_ids": 0,
+  "dashboard_method": "existing dashboard JavaScript in a local DOM harness"
+}

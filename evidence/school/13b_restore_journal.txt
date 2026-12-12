@@ -1,0 +1,9 @@
+auditlab | 13b_restore_journal | started 2026-11-22 10:26:08Z
+> python.exe -I restore_journal.py
+restore seconds 5.47
+backup ids 34623 restored rows 34623 missing 0 duplicates 0
+agent task read_fixture result ok session claude-a7bdca123d6c6a056e412611
+agent event via collector-1 HTTP 201
+summary via collector-2 HTTP 200
+agent event id bd433477ae3c490baebc47cd7e203a91 stored True
+exit 0 | ended 2026-11-22 10:26:15Z

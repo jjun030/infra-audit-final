@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T17:00:20.5065674Z",
+  "Ended": "2026-11-20T17:00:22.6480222Z",
+  "Command": "python",
+  "Label": "17-preflight-final",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

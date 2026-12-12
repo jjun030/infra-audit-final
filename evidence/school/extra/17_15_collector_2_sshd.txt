@@ -1,0 +1,8 @@
+auditlab | 17_15_collector_2_sshd | started 2026-11-22 10:46:16Z
+> python.exe -I node_extra.py sshd collector-2
+[auditlab-collector-2]
+$ sudo sh -c sshd -T | grep -E '^(passwordauthentication|permitrootlogin|pubkeyauthentication) '
+  permitrootlogin without-password
+  pubkeyauthentication yes
+  passwordauthentication no
+exit 0 | ended 2026-11-22 10:46:17Z

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>인프라설계및구축 · 에이전트 감사 로그</title>
+<style>
+:root{--ink:#162e32;--muted:#53696a;--line:#d6e1dc;--bg:#f3f6f2;--paper:#fff;--teal:#006d59;--mint:#c6f2a0;--nav:#102e2d;--blue:#426a9a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif}
+button,input,select{font:inherit}button,a,input,select,summary{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ae801c}button{cursor:pointer}a{color:var(--teal)}button:disabled{opacity:.52;cursor:wait}
+.shell{min-height:100vh;display:grid;grid-template-columns:218px minmax(0,1fr)}.rail{background:var(--nav);color:#e3f0e9;display:flex;flex-direction:column;padding:36px 15px 24px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:8px;letter-spacing:-.8px;font-weight:700;font-size:18px;line-height:1.25;margin:1px 5px 50px;font-family:inherit;white-space:nowrap}.logo{display:inline-block;width:29px;height:31px;background:repeating-linear-gradient(110deg,transparent 0 3px,#c6f2a0 3px 7px,transparent 7px 11px);clip-path:polygon(41% 0,70% 0,100% 100%,71% 100%,61% 68%,37% 68%,24% 100%,0 100%)}
+.navlabel,.eyebrow{font:700 10px/1.3 "IBM Plex Mono",Consolas,monospace;letter-spacing:1.5px;text-transform:uppercase}.navlabel{color:#b0c9bd;margin:0 14px 12px}
+.menu{display:grid;gap:5px}.nav{border:0;background:transparent;color:#d4e4db;text-align:left;padding:11px 14px;display:flex;align-items:center;gap:11px;font-size:14px;border-radius:7px;font-weight:600;white-space:nowrap}.nav:hover{background:#244844}.nav[aria-current=page]{background:#c6f2a0;color:#153931}.ico{width:18px;height:18px;display:inline-grid;place-items:center;font:20px/1 Arial,sans-serif}.railfoot{margin-top:auto;border-top:1px solid #36514c;padding:16px 7px 0;font-size:12px;color:#bed2c6}.railfoot strong{display:block;color:#e1eee6;margin-bottom:3px}
+.page{min-width:0}.top{height:64px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,58px);background:#fbfcfa;gap:12px;font-size:13px;color:var(--muted)}.top b{color:var(--ink);margin-left:8px}.mode{display:flex;align-items:center;gap:7px;white-space:nowrap}.dot{height:8px;width:8px;background:#81918b;border-radius:50%;display:inline-block}.dot.live{background:#008c64}.content{max-width:1410px;margin:auto;padding:32px clamp(19px,4vw,58px) 50px}.heading{display:flex;align-items:end;justify-content:space-between;gap:14px;margin:0 0 22px}.eyebrow{color:var(--teal);display:block;margin-bottom:6px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,3.1vw,45px);line-height:1.17;letter-spacing:-2.2px}h2{font-size:20px;letter-spacing:-.8px;line-height:1.35}h3{font-size:16px;letter-spacing:-.45px}.sub{color:var(--muted);font-size:13px}.small{font-size:12px;color:var(--muted)}.mono,code,.number,td.num{font-family:"IBM Plex Mono",Consolas,"SFMono-Regular",monospace;font-variant-numeric:tabular-nums}
+.hero{position:relative;border-radius:16px;overflow:hidden;background:linear-gradient(118deg,#143e39,#175344);color:#f5fff8;display:grid;grid-template-columns:minmax(200px,.94fr) minmax(250px,1.06fr);align-items:center;min-height:180px;padding:24px 30px;gap:18px;margin-bottom:17px}.hero .eyebrow{color:#c6f2a0}.hero h2{font-size:clamp(24px,2.45vw,36px);letter-spacing:-1.6px}.hero p{font-size:13px;color:#d6e8de;margin-top:7px}.hero .textbtn{color:#d1f7ae;margin-top:11px}
+.path{min-height:114px;display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr;align-items:center;justify-content:center;background-image:radial-gradient(#52806a 1px,transparent 1px);background-size:13px 13px;border:1px solid #49745d;border-radius:12px;padding:13px 11px}.pathnode{min-width:0;text-align:center;background:#1d4c41;color:#fbffef;border:1px solid #679578;border-radius:7px;padding:9px 2px;line-height:1.3;font-size:13px;font-weight:650}.pathnode span{display:block;color:#bcdec7;font:10px/1.4 Consolas,monospace;margin-top:4px}.pathnode.done{background:#c6f2a0;color:#1b3e2d}.pathnode.done span{color:#365a38}.arrow{text-align:center;color:#d4edae;font:19px Arial}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:19px}.card,.panel{border:1px solid var(--line);border-radius:12px;background:var(--paper)}.card{padding:17px 20px}.label{font-size:12px;color:#536660;font-weight:650}.number{font-size:clamp(26px,2.7vw,38px);letter-spacing:-1.7px;font-weight:650;line-height:1.28;margin:5px 0 3px}.unit{font-family:inherit;font-size:14px;letter-spacing:0;margin-left:4px;color:var(--muted);font-weight:500}.pill{display:inline-flex;gap:4px;align-items:center;background:#e8f4e6;color:#2b644b;border-radius:5px;padding:3px 7px;font-size:11px;white-space:nowrap;font-weight:650}.split{display:grid;grid-template-columns:1.12fr 1fr;gap:16px}.panel{padding:21px 23px;min-width:0;margin-bottom:16px}.panelhead{display:flex;gap:8px;justify-content:space-between;align-items:start;margin-bottom:17px}.textbtn{border:0;background:none;padding:0;color:var(--teal);font-weight:650;font-size:13px;text-align:left}.textbtn:hover{text-decoration:underline}
+.btn{border:1px solid #c6d5ce;color:#214739;background:#fff;padding:8px 13px;border-radius:7px;font-weight:650;font-size:13px;line-height:1.5}.btn:hover{background:#eff6ee}.btn.primary{border-color:var(--teal);background:var(--teal);color:white}.btn.primary:hover{background:#005342}.controls{display:flex;align-items:end;gap:9px;flex-wrap:wrap}.controls label,.field{display:grid;gap:5px;font-size:12px;color:var(--muted);font-weight:650}input,select{border:1px solid #b8c9c0;border-radius:6px;padding:7px 9px;color:var(--ink);background:white;min-width:0}input[type=range]{accent-color:var(--teal)}input[type=password]{max-width:175px}
+.history{display:grid;gap:0}.histrow{width:100%;border:0;border-bottom:1px solid #e7ece7;padding:11px 0;text-align:left;display:grid;grid-template-columns:69px 1fr auto;align-items:center;gap:6px;background:none;color:inherit}.histrow:last-child{border-bottom:0}.histrow:hover{color:var(--teal)}.histrow time,.histrow .end{font:12px Consolas,monospace;color:#4b6960}.histrow strong{font-size:13px}.spark{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:2px 6px 0;margin:14px 0 8px}.barset{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:end;min-height:97px;border-bottom:1px solid #a2bbae}.barset b{font:600 12px Consolas,monospace}.bar{background:#78ac8c;border-radius:3px 3px 0 0;width:52%;margin-top:4px}.barset:last-child .bar{background:#17634e}.axis{display:flex;justify-content:space-around;font-size:11px;color:var(--muted)}.block[hidden],[hidden]{display:none!important}.rule{height:1px;background:var(--line);margin:17px 0}.results{display:flex;align-items:center;flex-wrap:wrap;gap:11px 24px;padding-top:13px}.results span{font-size:12px;color:var(--muted)}.results b{color:var(--ink);font-family:Consolas,monospace}.notice{border-left:3px solid #76a789;background:#eef5ee;padding:10px 13px;font-size:13px;margin:12px 0;color:#335548}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.formbox{max-width:760px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}td,th{padding:10px 9px;border-bottom:1px solid #e1e8e2;white-space:nowrap}th{color:#546760;font-weight:600;font-size:12px;background:#f3f7f3}td:first-child,th:first-child{padding-left:12px}figure{margin:0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.choice{border:1px solid var(--line);background:white;padding:7px 12px;color:var(--muted);border-radius:18px;font-size:13px}.choice[aria-pressed=true]{color:#174b38;background:#e0f2d7;border-color:#8ab59b}.scenario{display:grid;grid-template-columns:minmax(0,1fr) 265px;gap:20px}.timeline{padding:0;margin:10px 0;list-style:none}.timeline li{position:relative;padding:5px 0 10px 17px;border-left:1px solid #a4c8ab;margin-left:4px;font-size:13px}.timeline li:before{content:"";position:absolute;top:12px;left:-4px;width:7px;height:7px;border-radius:50%;background:#327e5d}.timeline time{margin-right:10px;color:var(--muted);font-family:Consolas,monospace}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:8px}.metric{background:#f1f6ef;padding:10px 12px;border-radius:7px;min-width:0}.metric small{display:block;color:var(--muted)}.metric b{font-size:19px}.receipt{padding:12px 14px;background:#e9f2e7;border-radius:6px;overflow-wrap:anywhere}.cost{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cost>div{padding:15px;border-radius:8px;background:#eff6ed}.cost strong{display:block;font:650 28px Consolas,monospace}.bottom{color:var(--muted);font-size:11px;padding-top:4px}.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.inlinecode{background:#edf2ec;padding:2px 6px;border-radius:4px}.tablewrap tr.sel{background:#ecf5ea}summary{cursor:pointer;font-size:13px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.6 Consolas,monospace;background:#eff4ed;border-radius:7px;padding:12px}.tagline{font-size:13px;color:var(--muted);margin:7px 0 16px}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+@media(min-width:1450px){.hero{min-height:210px}.content{padding-top:42px}}
+@media(max-width:1100px){.brand{font-size:16px;margin-inline:2px;gap:5px}.brand .logo{width:22px;height:24px;flex:none}.shell{grid-template-columns:175px minmax(0,1fr)}.rail{padding-left:9px;padding-right:9px}.content{padding:24px}.hero{padding:20px;grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr 1fr}.panel{padding:16px}.path{grid-template-columns:1fr 17px 1fr 17px 1fr}}
+@media(max-width:800px){.shell{display:block}.rail{height:auto;position:static;padding:12px 16px;gap:12px}.brand{font-size:20px;margin:0}.logo{height:23px;width:22px}.navlabel,.railfoot{display:none}.menu{display:flex;gap:2px;overflow:auto}.nav{padding:7px 9px;font-size:12px}.nav .ico{display:none}.top{height:42px;padding:0 17px}.content{padding:20px 16px}.hero{grid-template-columns:1fr 1fr}.split,.scenario{grid-template-columns:1fr}.heading{margin-bottom:16px}.cards{gap:8px}.card{padding:12px}.pathnode{font-size:11px}}
+@media(max-width:570px){.hero{grid-template-columns:1fr;gap:12px}.path{min-height:68px}.cards{grid-template-columns:1fr 1fr}.cards .card:last-child{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.number{font-size:25px}.fields{grid-template-columns:1fr}.heading{align-items:start;flex-direction:column}.cost{grid-template-columns:1fr 1fr}.top{font-size:12px}.split{gap:0}.panel{padding:16px}.nav{font-size:12px;padding:6px 8px}.tablewrap{max-width:100%}}
+.hero-run{margin:12px 0 0 14px;border:1px solid #6a9882;border-radius:6px;background:#285a48;color:#edffe6;font-size:13px;font-weight:650;padding:5px 10px}.hero-run:hover{background:#37694f}.notice[data-state=error]{background:#fcf1ea;border-color:#bd6239;color:#713818}.notice[data-state=running]{background:#edf4fa;border-color:#3982a0;color:#285572}.top{font-variant-numeric:tabular-nums}.trace-note{margin-top:6px}button:disabled{cursor:default}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media(max-width:570px){.hero-run{margin-left:10px}.top{padding:0 14px}.card .small{font-size:11px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.number{overflow-wrap:anywhere}}
+</style>
+</head>
+<body>
+<div class="shell"><aside class="rail"><div class="brand" lang="ko" aria-label="인프라설계및구축"><i class="logo" aria-hidden="true"></i>인프라설계및구축</div>
+<nav class="menu" aria-label="운영 콘솔">
+<button class="nav" data-go="overview" aria-current="page"><i class="ico" aria-hidden="true">▦</i>운영 개요</button>
+<button class="nav" data-go="events"><i class="ico" aria-hidden="true">⇥</i>이벤트 전송</button>
+<button class="nav" data-go="experiments"><i class="ico" aria-hidden="true">⌁</i>장애 실험실</button>
+<button class="nav" data-go="trace"><i class="ico" aria-hidden="true">⇄</i>복구 추적</button>
+<button class="nav" data-go="measure"><i class="ico" aria-hidden="true">▥</i>성능·비용</button>
+</nav><div class="railfoot"><strong>Solid Cloud VPC</strong>학교 구성 · 수집기 2 · 저장소 2 · 백업 1</div></aside>
+<div class="page"><header class="top"><span>감사 로그 인프라　/ <b id="crumb">운영 개요</b></span><span class="mode"><i class="dot" id="mode-dot"></i><span id="mode">측정 기록</span></span></header>
+<main class="content"><div class="heading"><div><span class="eyebrow" id="kicker">Operations overview</span><h1 id="title">운영 개요</h1></div><button class="btn" id="show-live">현재 집계 조회 ↗</button></div>
+<section id="live" class="panel" hidden><div class="panelhead"><div><h2>현재 저장소 조회</h2><p class="sub" id="live-help">조회 전용 토큰으로 현재 집계를 읽습니다.</p></div><button class="textbtn" id="close-live">닫기</button></div>
+<form id="live-form" class="controls"><label id="read-label">조회 전용 토큰<input id="token" type="password" autocomplete="off"></label><button class="btn primary" type="submit">현재 값 조회</button></form>
+<div class="results" aria-live="polite"><span>저장 이벤트 <b id="count">—</b></span><span>보안 경보 <b id="alerts">—</b></span><span>에이전트 하트비트 <b id="state">조회 전</b></span><span id="stamp"></span></div></section>
+<section class="block" id="overview"><div class="hero"><div><span class="eyebrow">Failover / 2026.12.12</span><h2>끊긴 로그가 학교로 돌아오기까지</h2><p>VPN 단절 중 받은 로그가 학교 저장소로 돌아온 회차</p><button class="textbtn" data-go="trace">5개 이벤트 추적하기　→</button> <button class="hero-run" data-go="experiments">실험 실행하기 →</button></div><div class="path" aria-label="Windows 송신기에서 맥으로 우회한 뒤 학교 저장소로 자동 복귀"><div class="pathnode">Windows<span>SENDER</span></div><div class="arrow">→</div><div class="pathnode">MacBook<span>STANDBY</span></div><div class="arrow">→</div><div class="pathnode done">학교 DB<span>5 / 5</span></div></div></div>
+<div class="cards"><article class="card"><div class="label">학교 저장 이벤트 · 실측</div><div class="number">297,283</div><div class="small">12.12 03:50 KST · 복구 후 실측</div></article><article class="card"><div class="label">VPN 복구 후 반영</div><div class="number">5<span class="unit">/ 5건</span></div><div class="small">송신 ID와 학교 DB 대조</div></article><article class="card"><div class="label">재전송 후 중복</div><div class="number">0<span class="unit">건</span></div><span class="pill">동일 ID 재전송 확인</span></article></div>
+<div class="split"><article class="panel"><div class="panelhead"><div><span class="eyebrow">Recovery timeline</span><h2>VPN 전환 기록</h2></div><button class="textbtn" data-go="trace">상세 보기 →</button></div><div class="history" id="short-history"></div></article>
+<article class="panel"><div class="panelhead"><div><span class="eyebrow">School load test</span><h2>부하 시험 p95</h2></div><span class="pill">240 RPS</span></div><div class="small">5분 × 3회 · 요청 예정 시각 기준 (ms)</div><div class="spark" id="spark"></div><div class="axis"><span>1회</span><span>2회</span><span>3회</span></div><div class="rule"></div><button class="textbtn" data-go="measure">요청 대기시간과 비용 비교 →</button></article></div></section>
+<section class="block" id="events" hidden><div class="panel formbox"><div class="panelhead"><div><span class="eyebrow">Write event</span><h2>감사 이벤트 보내기</h2></div><span class="pill" id="target">연결 확인 중</span></div><p class="tagline">작업과 결과를 고르면 가명 세션·ID·시각을 붙여 저장합니다. 같은 ID를 다시 보내 중복 처리도 확인할 수 있습니다.</p>
+<form id="event-form"><div class="fields"><label class="field">작업<select id="event-action"><option value="test">시험 쓰기</option><option value="heartbeat">에이전트 하트비트</option><option value="policy_check">정책 검사</option><option value="read_fixture">테스트 파일 읽기</option></select></label><label class="field">결과<select id="event-result"><option value="ok">성공</option><option value="denied">정책 거부</option><option value="failed">실패</option></select></label></div>
+<label class="field" id="write-label">쓰기 전용 토큰<input id="write-token" type="password" autocomplete="off"></label><div class="rule"></div><div class="toolbar"><button class="btn primary" type="submit" id="send-button" disabled>이벤트 1건 저장</button><button class="btn" type="button" id="resend" disabled>같은 ID 재전송</button></div></form>
+<p id="event-note" class="notice" aria-live="polite">승인 응답을 받으면 이곳에 ID와 결과를 표시합니다.</p><div id="event-list" class="tablewrap"></div></div></section>
+<section class="block" id="experiments" hidden><div class="tabs" id="experiment-tabs"></div><div class="scenario"><article class="panel"><span class="eyebrow">Isolated experiment</span><h2 id="scenario-title"></h2><p id="scenario-desc" class="tagline"></p><div class="toolbar"><button class="btn primary" id="run-job" disabled>격리 환경에서 실행</button><button class="btn" id="export-job" hidden>결과 JSON 저장</button></div><div id="job-status" class="notice" aria-live="polite"></div><div class="metrics" id="job-metrics"></div><ul class="timeline" id="job-timeline"></ul><details id="job-detail" hidden><summary>시험 이벤트 ID 보기</summary><pre id="job-ids"></pre></details></article>
+<aside class="panel"><span class="eyebrow">School evidence</span><h2>관련 실측</h2><p id="scenario-proof" class="tagline"></p><button class="textbtn" id="proof-go">실측 데이터 보기 →</button></aside></div>
+<details class="panel"><summary>Windows와 맥에서 학교 VPN 전환 시험 실행하기</summary><p class="tagline">같은 Wi-Fi에서 맥 서버를 시작하고 새 페어링 파일을 USB로 옮깁니다. Windows에서는 VPN을 연결·해제하며 시험합니다. 결과 ZIP에 학교 ID 대조와 대시보드 캡처가 저장됩니다.</p><pre>macOS　 bash tools/return-test/mac.sh
+Windows　.\tools\return-test\windows.cmd</pre></details></section>
+<section class="block" id="trace" hidden><article class="panel"><div class="panelhead"><div><span class="eyebrow">Verified recovery</span><h2>기록이 어디에 남았는가</h2></div><span class="pill">학교·가정 실측</span></div><p class="tagline">2026.12.12 KST · Windows 학교 VPN 단절과 복구. 시점을 선택하면 그때 확인한 저장 위치와 ID를 볼 수 있습니다.</p><div id="steps" class="tabs"></div><div id="trace-detail" class="notice" aria-live="polite"></div><p class="small trace-note">각 열은 해당 시점에 확보한 ID 목록입니다. 아직 조회하지 않은 단계는 —로 표시합니다.</p><div class="tablewrap"><table><thead><tr><th>송신 이벤트 ID</th><th>맥 DB</th><th>학교 DB</th><th>재전송 후 학교 DB</th></tr></thead><tbody id="trace-ids"></tbody></table></div><div class="rule"></div><div class="toolbar"><button class="btn" id="export-trace">실측 JSON 저장</button><span id="trace-session" class="small mono"></span></div></article></section>
+<section class="block" id="measure" hidden><div class="tabs" id="measure-tabs"></div><article class="panel" id="measurement"></article><article class="panel"><div class="panelhead"><div><span class="eyebrow">Capacity planning</span><h2>사용자 수에 따른 월 비용</h2></div><span class="pill">예산 추정 · USD</span></div><label class="field">개발자 수 <output id="user-value">10명</output><input type="range" id="users" min="10" max="100" step="1" value="10"></label><div class="cost"><div><span class="small">월 합계</span><strong id="monthly"></strong></div><div><span class="small">사용자당 월 비용</span><strong id="per-user"></strong></div></div><p id="cost-basis" class="small"></p></article></section>
+<footer class="bottom">인프라설계및구축　·　에이전트 감사 로그 인프라</footer></main></div></div>
+<script>
+document.querySelector('form').onsubmit=async function(e){
+  e.preventDefault();
+  const q=s=>document.querySelector(s);
+  try {
+    const r=await fetch('/summary',{headers:{Authorization:'Bearer '+q('#token').value}});
+    if(!r.ok)throw Error(r.status);
+    const s=await r.json();
+    if(!Number.isSafeInteger(s.events)||!Number.isSafeInteger(s.alerts))throw Error('schema');
+    q('#count').textContent=String(s.events);q('#alerts').textContent=String(s.alerts);
+    q('#state').textContent=s.observation==='active'?'최근 신호 수신':'최근 신호 없음';
+    q('#stamp').textContent='집계 시각 '+s.sampled_at;
+  }catch(err){
+    q('#count').textContent=q('#alerts').textContent='—';q('#state').textContent='조회 실패';
+    q('#stamp').textContent='연결과 조회 권한을 확인하세요.';
+  }
+};
+</script>
+<script type="application/json" id="evidence">{"returnTest":{"scope":"windows-vpn-and-mac","run":"return-8ee7cfcc97efd819","passed":true,"timeline":[{"stage":"prepare","utc":"2026-12-11T18:48:01.945+00:00"},{"stage":"checking_initial_routes","utc":"2026-12-11T18:48:17.517+00:00"},{"stage":"checking_initial_school_data","utc":"2026-12-11T18:48:44.379+00:00"},{"stage":"school_baseline","utc":"2026-12-11T18:48:52.721+00:00"},{"stage":"school_unreachable","utc":"2026-12-11T18:49:16.041+00:00"},{"stage":"five_on_mac","utc":"2026-12-11T18:49:34.968+00:00"},{"stage":"routes_restored","utc":"2026-12-11T18:50:35.444+00:00"},{"stage":"school_merge_and_dashboard","utc":"2026-12-11T18:50:40.135+00:00"},{"stage":"complete","utc":"2026-12-11T18:50:45.405+00:00"}],"client_entry":"app/sender.py","dashboard_scope":"existing global counter; exact session IDs verified separately","event_session":"return-8ee7cfcc97efd819","source":"new sender writes","stage":"complete","school_ids_before":[],"dashboard_before":297278,"down_before":[false,false],"ids":["jy-a281d2afac583a7040caef9e","jy-6772dd9eef0478e079294554","jy-a3433c7e0cb4da9d33c8baf8","jy-ef21eba60856524c8fc39211","jy-963e3827aaaa174002126730"],"mac_ids_before_reconnect":["jy-6772dd9eef0478e079294554","jy-963e3827aaaa174002126730","jy-a281d2afac583a7040caef9e","jy-a3433c7e0cb4da9d33c8baf8","jy-ef21eba60856524c8fc39211"],"down_after_mac_read":[false,false],"foreground_pending_after_ack":0,"school_ids_after_return":["jy-6772dd9eef0478e079294554","jy-963e3827aaaa174002126730","jy-a281d2afac583a7040caef9e","jy-a3433c7e0cb4da9d33c8baf8","jy-ef21eba60856524c8fc39211"],"dashboard_after":297283,"school_ids_after_repeat":["jy-6772dd9eef0478e079294554","jy-963e3827aaaa174002126730","jy-a281d2afac583a7040caef9e","jy-a3433c7e0cb4da9d33c8baf8","jy-ef21eba60856524c8fc39211"],"dashboard_after_repeat":297283,"dashboard_delta":5,"replay_delta":0,"missing_ids":0,"duplicate_ids":0,"dashboard_method":"existing dashboard in Edge"},"load":[{"p95_from_schedule_ms":"265.47","p95_from_start_ms":"256.11","realized_rps":"239.9","failed_after_other_collector":"17","missing_after_replay":"0"},{"p95_from_schedule_ms":"764.48","p95_from_start_ms":"593.08","realized_rps":"239.7","failed_after_other_collector":"0","missing_after_replay":"0"},{"p95_from_schedule_ms":"897.73","p95_from_start_ms":"573.36","realized_rps":"239.9","failed_after_other_collector":"5","missing_after_replay":"0"}],"outages":[{"run":"20261123T074606520128Z-s1-c2","stopped_utc":"2026-11-23T07:46:14.709+00:00","restart_request_utc":"2026-11-23T07:46:23.877+00:00","started_in_window":92,"acked_in_window":85,"per_collector":{"collector-2":85},"also_in_final_store":85,"final_missing":0,"final_duplicate_rows":0},{"run":"20261123T074648283705Z-s1-c2","stopped_utc":"2026-11-23T07:46:56.447+00:00","restart_request_utc":"2026-11-23T07:47:05.607+00:00","started_in_window":92,"acked_in_window":86,"per_collector":{"collector-2":86},"also_in_final_store":86,"final_missing":0,"final_duplicate_rows":0},{"run":"20261123T074729976539Z-failover-store-off-retain-r1","stopped_utc":"2026-11-23T07:47:44.346+00:00","restart_request_utc":"2026-11-23T07:48:10.190+00:00","started_in_window":259,"acked_in_window":258,"per_collector":{"collector-1":129,"collector-2":129},"also_in_final_store":258,"final_missing":0,"final_duplicate_rows":0}],"backup":[["1회","18.41초","8.27초","10.60초","55→0건"],["2회","14.56초","10.17초","12.21초","55→0건"],["3회","15.31초","10.92초","13.13초","55→0건"]]}</script>
+<script>
+(() => {
+  'use strict';
+  const el = id => document.getElementById(id);
+  const data = JSON.parse(el('evidence').textContent);
+  const trace = data.returnTest;
+  const fmt = n => Number(n).toLocaleString('ko-KR');
+  const kst = time => new Date(time).toLocaleTimeString('en-GB', {timeZone:'Asia/Seoul', hour12:false});
+  const pages = {overview:'운영 개요', events:'이벤트 전송', experiments:'장애 실험실', trace:'복구 추적', measure:'성능·비용'};
+  const captions = {overview:'Operations', events:'Event journal', experiments:'Scenario runner', trace:'Recovery trace', measure:'Measurements'};
+  const scenarios = {
+    failover:['수집기 전환','수집기 A를 정지한 동안 B로 새 이벤트 5건을 전송합니다. A가 복구되기 전의 승인과 저장 ID, 재가동 후 A의 쓰기를 확인합니다.','학교에서 수집기 한 대를 정지한 두 회차의 장애 중 승인 건수는 85건과 86건이었습니다.','outages'],
+    store:['저장소 전환','주 저장소를 정지하고 수집기를 통해 복제 저장소로 씁니다. 주 저장소를 재가동한 뒤 두 저장소의 ID가 일치하는지 검사합니다.','학교에서는 주 저장소 정지 중 쓰기 258건이 복구 요청 전에 승인됐습니다.','outages'],
+    backup:['백업 복원','전용 SQLite 저장소의 백업을 만든 뒤 데이터를 지우고 백업을 복원합니다. 송신기 스풀로 누락분을 재전송하고 RPO·RTO를 잽니다.','학교 최종 VPC의 복원 RTO는 세 회차에서 10.60초, 12.21초, 13.13초였습니다.','backup'],
+    return:['보조 경로 복귀','주 경로 두 곳을 정지하고 보조 저장소에 5건을 보냅니다. 복구 후 자동 복사와 같은 ID 재전송을 차례로 검증합니다.','가정의 맥북에서 보관한 ID 5개가 학교에 한 번씩 저장됐습니다.','trace'],
+    surge:['10배 부하','1초에 24건, 다음 구간에 240건을 예약합니다. 조회와 쓰기 비율은 3:1입니다. 전송 대기를 포함한 p95와 오류, 저장 ID를 비교합니다.','학교에서는 240 RPS를 5분씩 3회 측정했습니다.','load'],
+    security:['권한·정책','읽기·쓰기 토큰의 허용 범위와 제출한 Terraform plan 정책의 허용·거부 예제를 검사합니다.','학교 접근 제어 표와 로컬 plan 정책 검증은 최종 보고서 9장에서 확인할 수 있습니다.','security']
+  };
+  const stages = [
+    ['school_baseline','정상 경로','학교 저장소 기준 집계를 읽었습니다.',fmt(trace.dashboard_before)+'건'],
+    ['school_unreachable','VPN 단절','Windows 송신기에서 학교 수집기 두 곳에 연결할 수 없었습니다.','0 / 2 경로'],
+    ['five_on_mac','맥북 승인','학교 경로가 끊긴 동안 새 이벤트를 승인한 맥북의 SQLite에서 ID를 확인했습니다.',trace.mac_ids_before_reconnect.length+'건'],
+    ['routes_restored','VPN 복구','학교 두 경로가 복구됐습니다. 송신기의 복귀 작업이 학교 반영을 이어갑니다.','경로 복구'],
+    ['school_merge_and_dashboard','학교 반영','학교 저장소에서 동일한 ID를 조회하고 대시보드 증가량을 대조했습니다.','+'+trace.dashboard_delta+'건'],
+    ['complete','재전송 검산','같은 다섯 건을 다시 보낸 후 학교 집계와 ID 목록을 재확인했습니다.','+'+trace.replay_delta+'건']
+  ];
+  let activeScenario='failover', activeMeasure='load', activeStep=4, config=null, busy=false, lastEvent=null;
+  let currentJob=null, polling=false, launching=false, connected=false;
+  const jobs=new Map(), receipts=[];
+  function node(tag, value, cls){
+    const n=document.createElement(tag);
+    if(value!==undefined) n.textContent=String(value);
+    if(cls) n.className=cls;
+    return n;
+  }
+  function tab(container, choices, selected, pick) {
+    const buttons=Object.entries(choices).map(([key,label])=>{
+      const b=node('button',label,'choice'); b.type='button';
+      b.setAttribute('aria-pressed',String(key===selected)); b.onclick=()=>pick(key); return b;
+    });
+    container.replaceChildren(...buttons);
+  }
+  function table(headers, rows) {
+    const t=node('table'), head=t.createTHead(), hr=head.insertRow(), body=t.createTBody();
+    for(const label of headers){const h=node('th',label);h.scope='col';hr.append(h);}
+    rows.forEach(values=>{const r=body.insertRow(); values.forEach(v=>r.insertCell().textContent=v);});
+    return t;
+  }
+  function download(name,obj) {
+    const url=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));
+    const a=node('a'); a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+  }
+  function navigate(key, update=true) {
+    if(!Object.hasOwn(pages,key)) key='overview';
+    for(const p of Object.keys(pages)) el(p).hidden=p!==key;
+    for(const b of document.querySelectorAll('nav [data-go]')){
+      if(b.dataset.go===key) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+    }
+    el('crumb').textContent=el('title').textContent=pages[key]; el('kicker').textContent=captions[key];
+    if(update && location.hash!=='#'+key) location.hash=key;
+    window.scrollTo(0,0);
+  }
+  document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>navigate(b.dataset.go));
+  window.addEventListener('hashchange',()=>navigate(location.hash.slice(1),false));
+  const stamps=Object.fromEntries(trace.timeline.map(x=>[x.stage,kst(x.utc)]));
+  for(const i of [1,2,4,5]){
+    const [stage,label,,value]=stages[i], row=node('button',undefined,'histrow');
+    row.append(node('time',stamps[stage]),node('strong',label),node('span',value,'end'));
+    row.onclick=()=>{drawTrace(i);navigate('trace');}; el('short-history').append(row);
+  }
+  for(const run of data.load){
+    const bar=node('div',undefined,'barset'), fill=node('div',undefined,'bar');
+    fill.style.height=(76*run.p95_from_schedule_ms/1000)+'px';
+    bar.append(node('b',run.p95_from_schedule_ms),fill);el('spark').append(bar);
+  }
+  function drawTrace(i) {
+    activeStep=i;
+    tab(el('steps'),Object.fromEntries(stages.map((s,k)=>[k,s[1]])),String(i),k=>drawTrace(Number(k)));
+    const [stage,,message,value]=stages[i];
+    el('trace-detail').textContent=stamps[stage]+' KST · '+message+'　'+value;
+    const mark=(list,id,enabled)=>enabled?(list.includes(id)?'확인':'없음'):'—';
+    const rows=trace.ids.map(id=>{
+      const r=node('tr');
+      for(const t of [id,mark(trace.mac_ids_before_reconnect,id,i>=2),mark(trace.school_ids_after_return,id,i>=4),mark(trace.school_ids_after_repeat,id,i>=5)]) r.append(node('td',t));
+      return r;
+    });
+    el('trace-ids').replaceChildren(...rows);el('trace-session').textContent=trace.event_session;
+  }
+  el('export-trace').onclick=()=>download('home-return.json',trace);
+  function drawMeasurements(key) {
+    activeMeasure=key;
+    tab(el('measure-tabs'),{load:'학교 부하',outages:'장애 중 승인',backup:'백업 복구',security:'권한 점검'},key,drawMeasurements);
+    const target=el('measurement'), wrap=node('div',undefined,'tablewrap');
+    const sets={
+      load:['학교 5분 부하 시험','240 RPS · 회차당 72,000건. 예정 시각 기준 p95에는 부하기에서 전송을 기다린 시간이 포함됩니다.',
+        ['회차','실현 RPS','예정 기준 p95','전송 기준 p95','재시도 후 실패','최종 누락'],
+        data.load.map((r,i)=>[i+1, r.realized_rps,r.p95_from_schedule_ms+' ms',r.p95_from_start_ms+' ms',r.failed_after_other_collector+'건',r.missing_after_replay+'건'])],
+      outages:['장애가 지속되는 동안의 쓰기','정지 완료 후 시작해 복구 요청 전에 승인된 쓰기와 최종 저장 ID를 대조했습니다.',
+        ['장애','시작','복구 전 승인','최종 저장과 일치','최종 중복'],
+        data.outages.map((r,i)=>[i<2?'수집기 · '+(i+1)+'회':'주 저장소',r.started_in_window,r.acked_in_window,r.also_in_final_store,r.final_duplicate_rows])],
+      backup:['학교 저장소 복원','최종 VPC 두 저장소 유실 실험입니다. RTO는 조회 가능 시점과 스풀 재전송 완료까지 포함합니다.',
+        ['회차','RPO','조회 가능','RTO','누락 변화'],data.backup],
+      security:['역할별 접근 범위','최종 VPC의 운영자·수집기·저장소 경계. 실험실에서 읽기·쓰기 토큰을 바꿔 결과를 확인할 수 있습니다.',
+        ['주체','서비스 경로','기대 결과'],[['쓰기 토큰','이벤트 저장','허용'],['쓰기 토큰','집계 조회','거부'],['조회 토큰','집계 조회','허용'],['조회 토큰','이벤트 저장','거부']]]
+    };
+    const [title,description,headers,rows]=sets[key];wrap.append(table(headers,rows));
+    target.replaceChildren(node('h2',title),node('p',description,'tagline'),wrap);
+  }
+  function cost() {
+    const people=Number(el('users').value), gb=1.3+(people-10)*(12.9-1.3)/90, cents=(6000+Math.round(gb*5+1e-8));
+    el('user-value').textContent=people+'명';el('monthly').textContent='$'+(cents/100).toFixed(2);
+    el('per-user').textContent='$'+((cents/100)/people).toFixed(2);
+    el('cost-basis').textContent='VM 5대 × 월 $12 + 스냅샷 '+gb.toFixed(1)+' GB × $0.05. 보고서의 10명·100명 보관량 사이를 선형 추정했습니다.';
+  }
+  el('users').oninput=cost;
+  function showLive(){el('live').hidden=false;if(config) el('live-form').requestSubmit();else el('token').focus();}
+  el('show-live').onclick=showLive;el('close-live').onclick=()=>{el('live').hidden=true;el('show-live').focus();};
+  async function api(path,opts={}){
+    const response=await fetch(path,{...opts,cache:'no-store'});const json=await response.json();
+    if(!response.ok) throw Error(json.error||('HTTP '+response.status));
+    return json;
+  }
+  function jsonOptions(body,token) {
+    const headers={'Content-Type':'application/json'};
+    if(config) headers['X-Console-Token']=config.token;
+    else if(token) headers.Authorization='Bearer '+token;
+    return {method:'POST',headers,body:JSON.stringify(body)};
+  }
+  const session='console-'+(globalThis.crypto?.randomUUID?.() || String(Date.now()));
+  async function sendEvent(repeat) {
+    if(busy || !connected || (repeat && !lastEvent))return;
+    const token=el('write-token').value;
+    if(!config && !token){el('write-token').focus();el('event-note').textContent='쓰기 전용 토큰을 입력하세요.';return;}
+    const unique=()=>Array.from(crypto.getRandomValues(new Uint8Array(12)),v=>v.toString(16).padStart(2,'0')).join('');
+    const item=repeat?lastEvent:{id:'ui-'+unique(),session,action:el('event-action').value,result:el('event-result').value,at:new Date().toISOString().replace('Z','+00:00')};
+    lastEvent=item;busy=true;el('send-button').disabled=el('resend').disabled=true;
+    try{
+      const result=await api('/events',jsonOptions(item,token));
+      if(result.id!==item.id || (!result.accepted && !result.duplicate)) throw Error('ID 대조 실패');
+      const label=result.duplicate?'중복 확인':'저장 승인';
+      el('event-note').textContent=label+' · '+item.id;
+      receipts.unshift([kst(new Date()),item.action,item.result,label,item.id]);
+      receipts.splice(12);
+      el('event-list').replaceChildren(table(['시간 (KST)','작업','결과','응답','ID'],receipts));
+      if(!el('live').hidden) el('live-form').requestSubmit();
+    }catch(e){el('event-note').textContent='저장 확인 실패 · '+e.message+' · 같은 ID로 다시 시도할 수 있습니다.';}
+    finally{busy=false;el('send-button').disabled=false;el('resend').disabled=false;}
+  }
+  el('event-form').onsubmit=e=>{e.preventDefault();sendEvent(false);};el('resend').onclick=()=>sendEvent(true);
+  function drawScenario(key) {
+    activeScenario=key;
+    tab(el('experiment-tabs'),Object.fromEntries(Object.entries(scenarios).map(([k,row])=>[k,row[0]])),key,drawScenario);
+    const [title,desc,proof,dest]=scenarios[key];
+    el('scenario-title').textContent=title;el('scenario-desc').textContent=desc;el('scenario-proof').textContent=proof;
+    el('proof-go').onclick=()=>{if(dest==='trace') navigate('trace');else{drawMeasurements(dest);navigate('measure');}};
+    drawJob();
+  }
+  function drawJob(){
+    const job=jobs.get(activeScenario), running=currentJob?.state==='running';
+    el('run-job').disabled=!config || launching || running;
+    el('job-status').textContent=!config?'실험을 실행하려면 압축을 푼 폴더에서 Windows는 CONSOLE.cmd, 맥은 bash CONSOLE.command를 여세요.':
+      !job?(running?'다른 실험 실행 중 · '+scenarios[currentJob.scenario][0]:'준비됨 · 이 컴퓨터의 임시 수집기와 저장소를 사용합니다.'):
+      job.state==='running'?'실행 중 · '+scenarios[job.scenario][0]:job.state==='error'?'실행 실패 · '+job.error:
+      (job.passed?'통과':'목표 미달')+' · '+kst(job.finished)+' KST';
+    el('job-status').dataset.state=job?.state==='error'||job?.passed===false?'error':job?.state||'ready';
+    const firstLabels = {
+      failover:['장애 중 승인','첫 승인 (ms)','A 복구 확인'],
+      store:['장애 중 복제본 승인','복구 전 주 DB 반영','복구 후 새 ID'],
+      backup:['복원 직후 누락','RPO (초)','재전송 포함 RTO (초)'],
+      return:['보조 저장','자동 복귀','재전송 추가'],
+      surge:['기준 p95 (ms)','급증 p95 (ms)','급증 오류율 (%)','2초 SLO 충족'],
+      security:['토큰 없는 조회','쓰기 토큰으로 조회','조회 토큰으로 쓰기','조회 토큰으로 조회']
+    };
+    const metrics=job?.metrics||{};
+    const order=[...new Set([...firstLabels[activeScenario],...Object.keys(metrics)])];
+    const values=order.filter(label=>Object.hasOwn(metrics,label)).map(label=>[label,metrics[label]]).map(([label,value])=>{const n=node('div',undefined,'metric');n.append(node('small',label),node('b',value));return n;});
+    el('job-metrics').replaceChildren(...values);
+    const timeline=(job?.timeline||[]).map(row=>{const n=node('li');n.append(node('time',kst(row.at)),document.createTextNode(row.message));return n;});
+    el('job-timeline').replaceChildren(...timeline);
+    el('job-detail').hidden=!job?.ids?.length;el('job-ids').textContent=(job?.ids||[]).join('\n');
+    el('export-job').hidden=!job||job.state==='running';
+  }
+  function remember(job) {
+    if(job && Object.hasOwn(scenarios,job.scenario)){currentJob=job;jobs.set(job.scenario,job);}
+    drawJob();
+  }
+  async function poll() {
+    if(polling || !config)return;
+    polling=true;
+    try{
+      const job=await api('/console/job');remember(job);
+      if(job?.state==='running')setTimeout(poll,500);
+    }catch(e){
+      el('job-status').textContent='상태 조회 실패 · 2초 후 다시 확인합니다.';
+      if(currentJob?.state==='running') setTimeout(poll,2000);
+    }finally{polling=false;}
+  }
+  el('run-job').onclick=async()=>{
+    if(launching || currentJob?.state==='running' || !config)return;
+    launching=true;drawJob();
+    try{remember(await api('/console/jobs',jsonOptions({scenario:activeScenario})));await poll();}
+    catch(e){await poll();el('job-status').textContent='시작할 수 없습니다 · '+e.message;}
+    finally{launching=false;el('run-job').disabled=!config || currentJob?.state==='running';}
+  };
+  el('export-job').onclick=()=>{const job=jobs.get(activeScenario);if(job)download('인프라설계및구축-'+job.scenario+'-'+job.id+'.json',job);};
+  async function connect() {
+    const local=['127.0.0.1','localhost'].includes(location.hostname);
+    if(local && location.protocol==='http:'){
+      try{const info=await api('/console/info');if(['local','school'].includes(info.mode)&&typeof info.token==='string') config=info;}catch{}
+    }
+    const file=location.protocol==='file:';
+    const bridge=local&&location.protocol==='http:'&&!config;
+    connected=Boolean(config)||(!file&&!bridge);
+    el('mode').textContent=config?(config.mode==='school'?'학교 연결 모드':'로컬 콘솔'):file?'저장된 실측 기록':bridge?'조회 전용 연결':'수집기 연결';
+    el('mode-dot').classList.toggle('live',Boolean(config));
+    el('read-label').hidden=el('write-label').hidden=Boolean(config);
+    el('target').textContent=config?(config.mode==='school'?'학교 DB에 쓰기':'내 PC의 콘솔 DB'):connected?'수집기에 쓰기':'전송 기능 비활성';
+    el('live-help').textContent=config?(config.mode==='school'?'기존 VPN과 읽기 권한으로 학교 집계를 요청합니다.':'이 컴퓨터의 콘솔에 보낸 이벤트를 집계합니다.'):'조회 전용 토큰으로 현재 집계를 읽습니다.';
+    el('show-live').disabled=file;el('send-button').disabled=!connected;
+    if(!connected)el('event-note').textContent='전송하려면 프로젝트 폴더에서 CONSOLE.cmd 또는 bash CONSOLE.command를 실행하세요.';
+    if(config)await poll();else drawJob();
+  }
+  drawTrace(activeStep);drawMeasurements(activeMeasure);drawScenario(activeScenario);cost();
+  navigate(location.hash.slice(1),false);connect();
+})();
+
+</script></body></html>

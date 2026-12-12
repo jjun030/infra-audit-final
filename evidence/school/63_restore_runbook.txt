@@ -1,0 +1,6 @@
+auditlab | 63_restore_runbook | started 2026-11-22 19:25:12Z
+> python.exe school-failover.py both-loss --config client.json --round 8
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T192517917255Z-failover-both-loss-runbook-r8 {'rpo_s': 20.0, 'rto_s': 17.09, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: ['RTO > 15 s']
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+exit 0 | ended 2026-11-22 19:27:13Z

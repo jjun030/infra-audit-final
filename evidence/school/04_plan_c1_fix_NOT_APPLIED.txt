@@ -1,0 +1,35 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+-/+ destroy and then create replacement
+
+Terraform will perform the following actions:
+
+  # cloudstack_instance.node["collector-1"] will be replaced, as requested
+-/+ resource "cloudstack_instance" "node" {
+      + group            = (known after apply)
+      ~ id               = "c8c6986f-f3ff-4b44-8e54-47faaf838da5" -> (known after apply)
+      ~ ip_address       = "x.x.x.x" -> (known after apply)
+        name             = "auditlab-collector-1"
+      + project          = (known after apply)
+      ~ tags             = {} -> (known after apply)
+      ~ user_data        = "****"
+        # (9 unchanged attributes hidden)
+    }
+
+  # cloudstack_instance.node["store"] will be replaced, as requested
+-/+ resource "cloudstack_instance" "node" {
+      + group            = (known after apply)
+      ~ id               = "a35a3858-e233-4ba7-8af1-045c06ee0863" -> (known after apply)
+      ~ ip_address       = "x.x.x.x" -> (known after apply)
+        name             = "auditlab-store"
+      + project          = (known after apply)
+      ~ tags             = {} -> (known after apply)
+      ~ user_data        = "****"
+        # (9 unchanged attributes hidden)
+    }
+
+Plan: 2 to add, 0 to change, 2 to destroy.
+
+Changes to Outputs:
+  ~ node_addresses = (sensitive value)

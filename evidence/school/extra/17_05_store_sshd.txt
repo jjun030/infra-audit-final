@@ -1,0 +1,8 @@
+auditlab | 17_05_store_sshd | started 2026-11-22 10:45:20Z
+> python.exe -I node_extra.py sshd store
+[auditlab-store]
+$ sudo sh -c sshd -T | grep -E '^(passwordauthentication|permitrootlogin|pubkeyauthentication) '
+  permitrootlogin without-password
+  pubkeyauthentication yes
+  passwordauthentication no
+exit 0 | ended 2026-11-22 10:45:20Z

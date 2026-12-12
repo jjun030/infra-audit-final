@@ -1,0 +1,42 @@
+[
+  {
+    "run": "20261123T074606520128Z-s1-c2",
+    "stopped_utc": "2026-11-23T07:46:14.709+00:00",
+    "restart_request_utc": "2026-11-23T07:46:23.877+00:00",
+    "started_in_window": 92,
+    "acked_in_window": 85,
+    "per_collector": {
+      "collector-2": 85
+    },
+    "also_in_final_store": 85,
+    "final_missing": 0,
+    "final_duplicate_rows": 0
+  },
+  {
+    "run": "20261123T074648283705Z-s1-c2",
+    "stopped_utc": "2026-11-23T07:46:56.447+00:00",
+    "restart_request_utc": "2026-11-23T07:47:05.607+00:00",
+    "started_in_window": 92,
+    "acked_in_window": 86,
+    "per_collector": {
+      "collector-2": 86
+    },
+    "also_in_final_store": 86,
+    "final_missing": 0,
+    "final_duplicate_rows": 0
+  },
+  {
+    "run": "20261123T074729976539Z-failover-store-off-retain-r1",
+    "stopped_utc": "2026-11-23T07:47:44.346+00:00",
+    "restart_request_utc": "2026-11-23T07:48:10.190+00:00",
+    "started_in_window": 259,
+    "acked_in_window": 258,
+    "per_collector": {
+      "collector-1": 129,
+      "collector-2": 129
+    },
+    "also_in_final_store": 258,
+    "final_missing": 0,
+    "final_duplicate_rows": 0
+  }
+]

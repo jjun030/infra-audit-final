@@ -1,0 +1,11 @@
+auditlab | 25_loadgen_destroy | started 2026-11-22 12:08:22Z
+> python.exe -I tf_followup.py loadgen-destroy
+12:08:22Z auditlab | loadgen-destroy | expected: delete 1 = auditlab-loadgen
+12:08:24Z # cloudstack_instance.loadgen will be destroyed
+12:08:24Z Plan: 0 to add, 0 to change, 1 to destroy.
+12:08:26Z pre-check passed: target auditlab-loadgen; other VMs 9
+12:08:42Z cloudstack_instance.loadgen: Destroying... [id=7a1c140c-53fe-40ed-b6e9-dc6b434f3897]
+12:08:42Z cloudstack_instance.loadgen: Destruction complete after 16s
+12:08:42Z Apply complete! Resources: 0 added, 0 changed, 1 destroyed.
+12:08:42Z other VMs unchanged: True (9); total 9; cpu 11/16
+exit 0 | ended 2026-11-22 12:08:42Z

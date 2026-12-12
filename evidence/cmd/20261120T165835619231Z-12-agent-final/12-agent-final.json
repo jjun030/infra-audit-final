@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:58:36.9659733Z",
+  "Ended": "2026-11-20T16:58:43.1929108Z",
+  "Command": "python",
+  "Label": "12-agent-final",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

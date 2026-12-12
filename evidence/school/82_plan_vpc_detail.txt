@@ -1,0 +1,413 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # cloudstack_instance.node["backup"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-vpc-backup"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = "172.30.2.23"
+      + name             = "auditlab-vpc-backup"
+      + network_id       = (known after apply)
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+  # cloudstack_instance.node["collector-1"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-vpc-collector-1"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = "172.30.1.11"
+      + name             = "auditlab-vpc-collector-1"
+      + network_id       = (known after apply)
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+  # cloudstack_instance.node["collector-2"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-vpc-collector-2"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = "172.30.1.12"
+      + name             = "auditlab-vpc-collector-2"
+      + network_id       = (known after apply)
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+  # cloudstack_instance.node["replica"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-vpc-replica"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = "172.30.2.22"
+      + name             = "auditlab-vpc-replica"
+      + network_id       = (known after apply)
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+  # cloudstack_instance.node["store"] will be created
+  + resource "cloudstack_instance" "node" {
+      + display_name     = "auditlab-vpc-store"
+      + expunge          = true
+      + group            = (known after apply)
+      + id               = (known after apply)
+      + ip_address       = "172.30.2.21"
+      + name             = "auditlab-vpc-store"
+      + network_id       = (known after apply)
+      + project          = (known after apply)
+      + root_disk_size   = 20
+      + service_offering = "aef579fb-925b-4ef3-afa4-1aa72a3903ba"
+      + start_vm         = true
+      + tags             = (known after apply)
+      + template         = "5e526193-3f7d-4929-bf6b-bc3360f2a3d8"
+      + uefi             = false
+      + user_data        = "****"
+      + zone             = "DKU"
+    }
+
+  # cloudstack_ipaddress.tier["app"] will be created
+  + resource "cloudstack_ipaddress" "tier" {
+      + id            = (known after apply)
+      + ip_address    = (known after apply)
+      + is_portable   = false
+      + is_source_nat = (known after apply)
+      + project       = (known after apply)
+      + tags          = (known after apply)
+      + vpc_id        = (known after apply)
+      + zone          = "DKU"
+    }
+
+  # cloudstack_ipaddress.tier["data"] will be created
+  + resource "cloudstack_ipaddress" "tier" {
+      + id            = (known after apply)
+      + ip_address    = (known after apply)
+      + is_portable   = false
+      + is_source_nat = (known after apply)
+      + project       = (known after apply)
+      + tags          = (known after apply)
+      + vpc_id        = (known after apply)
+      + zone          = "DKU"
+    }
+
+  # cloudstack_network.tier["app"] will be created
+  + resource "cloudstack_network" "tier" {
+      + acl_id                = (known after apply)
+      + cidr                  = "172.30.1.0/24"
+      + display_text          = "auditlab-vpc-app"
+      + endip                 = (known after apply)
+      + gateway               = "172.30.1.1"
+      + id                    = (known after apply)
+      + name                  = "auditlab-vpc-app"
+      + network_domain        = (known after apply)
+      + network_offering      = "DefaultIsolatedNetworkOfferingForVpcNetworksNoLB"
+      + project               = (known after apply)
+      + source_nat_ip_address = (known after apply)
+      + source_nat_ip_id      = (known after apply)
+      + startip               = (known after apply)
+      + tags                  = (known after apply)
+      + vpc_id                = (known after apply)
+      + zone                  = "DKU"
+    }
+
+  # cloudstack_network.tier["data"] will be created
+  + resource "cloudstack_network" "tier" {
+      + acl_id                = (known after apply)
+      + cidr                  = "172.30.2.0/24"
+      + display_text          = "auditlab-vpc-data"
+      + endip                 = (known after apply)
+      + gateway               = "172.30.2.1"
+      + id                    = (known after apply)
+      + name                  = "auditlab-vpc-data"
+      + network_domain        = (known after apply)
+      + network_offering      = "DefaultIsolatedNetworkOfferingForVpcNetworksNoLB"
+      + project               = (known after apply)
+      + source_nat_ip_address = (known after apply)
+      + source_nat_ip_id      = (known after apply)
+      + startip               = (known after apply)
+      + tags                  = (known after apply)
+      + vpc_id                = (known after apply)
+      + zone                  = "DKU"
+    }
+
+  # cloudstack_network_acl.tier["app"] will be created
+  + resource "cloudstack_network_acl" "tier" {
+      + description = "app tier"
+      + id          = (known after apply)
+      + name        = "auditlab-vpc-app-acl"
+      + vpc_id      = (known after apply)
+    }
+
+  # cloudstack_network_acl.tier["data"] will be created
+  + resource "cloudstack_network_acl" "tier" {
+      + description = "data tier"
+      + id          = (known after apply)
+      + name        = "auditlab-vpc-data-acl"
+      + vpc_id      = (known after apply)
+    }
+
+  # cloudstack_network_acl_rule.app will be created
+  + resource "cloudstack_network_acl_rule" "app" {
+      + acl_id      = (known after apply)
+      + id          = (known after apply)
+      + managed     = false
+      + parallelism = 2
+
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "0.0.0.0/0",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "123",
+              + "53",
+            ]
+          + protocol     = "udp"
+          + traffic_type = "egress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "0.0.0.0/0",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "443",
+              + "80",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "egress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "****/32",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "22",
+              + "8443",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "ingress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "172.30.2.0/24",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "9443",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "egress"
+          + uuids        = (known after apply)
+        }
+    }
+
+  # cloudstack_network_acl_rule.data will be created
+  + resource "cloudstack_network_acl_rule" "data" {
+      + acl_id      = (known after apply)
+      + id          = (known after apply)
+      + managed     = false
+      + parallelism = 2
+
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "0.0.0.0/0",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "123",
+              + "53",
+            ]
+          + protocol     = "udp"
+          + traffic_type = "egress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "0.0.0.0/0",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "443",
+              + "80",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "egress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "****/32",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "22",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "ingress"
+          + uuids        = (known after apply)
+        }
+      + rule {
+          + action       = "allow"
+          + cidr_list    = [
+              + "172.30.1.0/24",
+            ]
+          + icmp_code    = (known after apply)
+          + icmp_type    = (known after apply)
+          + ports        = [
+              + "9443",
+            ]
+          + protocol     = "tcp"
+          + traffic_type = "ingress"
+          + uuids        = (known after apply)
+        }
+    }
+
+  # cloudstack_port_forward.app will be created
+  + resource "cloudstack_port_forward" "app" {
+      + id            = (known after apply)
+      + ip_address_id = (known after apply)
+      + managed       = false
+
+      + forward {
+          + private_port       = 22
+          + protocol           = "tcp"
+          + public_port        = 2201
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+      + forward {
+          + private_port       = 22
+          + protocol           = "tcp"
+          + public_port        = 2202
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+      + forward {
+          + private_port       = 8443
+          + protocol           = "tcp"
+          + public_port        = 8443
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+      + forward {
+          + private_port       = 8443
+          + protocol           = "tcp"
+          + public_port        = 8444
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # cloudstack_port_forward.data will be created
+  + resource "cloudstack_port_forward" "data" {
+      + id            = (known after apply)
+      + ip_address_id = (known after apply)
+      + managed       = false
+
+      + forward {
+          + private_port       = 22
+          + protocol           = "tcp"
+          + public_port        = 2203
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+      + forward {
+          + private_port       = 22
+          + protocol           = "tcp"
+          + public_port        = 2204
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+      + forward {
+          + private_port       = 22
+          + protocol           = "tcp"
+          + public_port        = 2205
+          + uuid               = (known after apply)
+          + virtual_machine_id = (known after apply)
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # cloudstack_vpc.lab will be created
+  + resource "cloudstack_vpc" "lab" {
+      + cidr           = "172.30.0.0/16"
+      + display_text   = "auditlab-vpc"
+      + id             = (known after apply)
+      + name           = "auditlab-vpc"
+      + network_domain = (known after apply)
+      + project        = (known after apply)
+      + source_nat_ip  = (known after apply)
+      + tags           = (known after apply)
+      + vpc_offering   = "Default VPC offering"
+      + zone           = "DKU"
+    }
+
+Plan: 16 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + node_addresses   = (sensitive value)
+  + public_addresses = (sensitive value)

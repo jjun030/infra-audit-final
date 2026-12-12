@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:56:29.6920126Z",
+  "Ended": "2026-11-20T16:56:48.3442295Z",
+  "Command": "python",
+  "Label": "05-backup",
+  "ExitCode": 1,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

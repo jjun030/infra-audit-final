@@ -1,0 +1,94 @@
+{
+  "scope": "windows-vpn-and-mac",
+  "run": "return-8ee7cfcc97efd819",
+  "passed": true,
+  "timeline": [
+    {
+      "stage": "prepare",
+      "utc": "2026-12-11T18:48:01.945+00:00"
+    },
+    {
+      "stage": "checking_initial_routes",
+      "utc": "2026-12-11T18:48:17.517+00:00"
+    },
+    {
+      "stage": "checking_initial_school_data",
+      "utc": "2026-12-11T18:48:44.379+00:00"
+    },
+    {
+      "stage": "school_baseline",
+      "utc": "2026-12-11T18:48:52.721+00:00"
+    },
+    {
+      "stage": "school_unreachable",
+      "utc": "2026-12-11T18:49:16.041+00:00"
+    },
+    {
+      "stage": "five_on_mac",
+      "utc": "2026-12-11T18:49:34.968+00:00"
+    },
+    {
+      "stage": "routes_restored",
+      "utc": "2026-12-11T18:50:35.444+00:00"
+    },
+    {
+      "stage": "school_merge_and_dashboard",
+      "utc": "2026-12-11T18:50:40.135+00:00"
+    },
+    {
+      "stage": "complete",
+      "utc": "2026-12-11T18:50:45.405+00:00"
+    }
+  ],
+  "client_entry": "app/sender.py",
+  "dashboard_scope": "existing global counter; exact session IDs verified separately",
+  "event_session": "return-8ee7cfcc97efd819",
+  "source": "new sender writes",
+  "stage": "complete",
+  "school_ids_before": [],
+  "dashboard_before": 297278,
+  "down_before": [
+    false,
+    false
+  ],
+  "ids": [
+    "jy-a281d2afac583a7040caef9e",
+    "jy-6772dd9eef0478e079294554",
+    "jy-a3433c7e0cb4da9d33c8baf8",
+    "jy-ef21eba60856524c8fc39211",
+    "jy-963e3827aaaa174002126730"
+  ],
+  "mac_ids_before_reconnect": [
+    "jy-6772dd9eef0478e079294554",
+    "jy-963e3827aaaa174002126730",
+    "jy-a281d2afac583a7040caef9e",
+    "jy-a3433c7e0cb4da9d33c8baf8",
+    "jy-ef21eba60856524c8fc39211"
+  ],
+  "down_after_mac_read": [
+    false,
+    false
+  ],
+  "foreground_pending_after_ack": 0,
+  "school_ids_after_return": [
+    "jy-6772dd9eef0478e079294554",
+    "jy-963e3827aaaa174002126730",
+    "jy-a281d2afac583a7040caef9e",
+    "jy-a3433c7e0cb4da9d33c8baf8",
+    "jy-ef21eba60856524c8fc39211"
+  ],
+  "dashboard_after": 297283,
+  "school_ids_after_repeat": [
+    "jy-6772dd9eef0478e079294554",
+    "jy-963e3827aaaa174002126730",
+    "jy-a281d2afac583a7040caef9e",
+    "jy-a3433c7e0cb4da9d33c8baf8",
+    "jy-ef21eba60856524c8fc39211"
+  ],
+  "dashboard_after_repeat": 297283,
+  "dashboard_delta": 5,
+  "replay_delta": 0,
+  "missing_ids": 0,
+  "duplicate_ids": 0,
+  "dashboard_method": "existing dashboard in Edge"
+}

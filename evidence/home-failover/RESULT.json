@@ -1,0 +1,94 @@
+{
+  "run": "lab-6421a27411acc4d2",
+  "scope": "laptop VPN disconnected; school VPC and a separate LAN PC; synthetic writes",
+  "passed": true,
+  "events": [
+    {
+      "id": "jy-55a3263d87e007183264e0d5",
+      "made": "2026-12-11T17:33:31.639+00:00",
+      "reply_at": "2026-12-11T17:33:33.809+00:00",
+      "attempts": 3,
+      "ack_lab": true
+    },
+    {
+      "id": "jy-487686505a83458a298bd667",
+      "made": "2026-12-11T17:33:33.809+00:00",
+      "reply_at": "2026-12-11T17:33:33.883+00:00",
+      "attempts": 1,
+      "ack_lab": true
+    },
+    {
+      "id": "jy-80964f8e41aa1e4e9df7dea9",
+      "made": "2026-12-11T17:33:33.883+00:00",
+      "reply_at": "2026-12-11T17:33:33.941+00:00",
+      "attempts": 1,
+      "ack_lab": true
+    },
+    {
+      "id": "jy-471ab9d1efec23aecf04fcff",
+      "made": "2026-12-11T17:33:33.941+00:00",
+      "reply_at": "2026-12-11T17:33:34.004+00:00",
+      "attempts": 1,
+      "ack_lab": true
+    },
+    {
+      "id": "jy-6f2c5729e06c4737a016e28d",
+      "made": "2026-12-11T17:33:34.004+00:00",
+      "reply_at": "2026-12-11T17:33:34.043+00:00",
+      "attempts": 1,
+      "ack_lab": true
+    }
+  ],
+  "checks": {
+    "connected_tcp_before": {
+      "utc": "2026-12-11T17:32:59.960+00:00",
+      "tcp": [
+        true,
+        true
+      ]
+    },
+    "baseline": {
+      "utc": "2026-12-11T17:33:00.045+00:00",
+      "id": "jy-9d9cfd6e62f6e9d812da32c5",
+      "ack": true
+    },
+    "down_before": {
+      "utc": "2026-12-11T17:33:31.560+00:00",
+      "tcp": [
+        false,
+        false
+      ]
+    },
+    "down_after_db_read": {
+      "utc": "2026-12-11T17:33:38.080+00:00",
+      "tcp": [
+        false,
+        false
+      ]
+    },
+    "connected_tcp_after": {
+      "utc": "2026-12-11T17:34:01.505+00:00",
+      "tcp": [
+        true,
+        true
+      ]
+    },
+    "recovery": {
+      "utc": "2026-12-11T17:34:01.568+00:00",
+      "id": "jy-82e81929961f44189c01f460",
+      "ack": true
+    }
+  },
+  "lab_db_before_reconnect": {
+    "ids": [
+      "jy-471ab9d1efec23aecf04fcff",
+      "jy-487686505a83458a298bd667",
+      "jy-55a3263d87e007183264e0d5",
+      "jy-6f2c5729e06c4737a016e28d",
+      "jy-80964f8e41aa1e4e9df7dea9"
+    ],
+    "read_at": "2026-12-11T17:33:34.078+00:00",
+    "run": "lab-6421a27411acc4d2",
+    "source": "research PC SQLite"
+  }
+}

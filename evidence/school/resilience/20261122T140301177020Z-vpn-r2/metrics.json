@@ -1,0 +1,28 @@
+{
+  "run_id": "20261122T140301177020Z-vpn-r2",
+  "name": "vpn-r2",
+  "environment": "school",
+  "fault": "vpn-path-simulated-in-client",
+  "firewall_changed": false,
+  "sent": 250,
+  "outage_s": 64.84440650000033,
+  "blocked_connection_attempts": 20,
+  "acked_during_outage": 0,
+  "peak_spool": 250,
+  "resend_failed": 0,
+  "reconnect_to_resent_s": 15.485221599999932,
+  "reconnect_to_spool_empty_s": 27.790561800000432,
+  "spool_pending": 0,
+  "missing": {
+    "primary": 0,
+    "replica": 0,
+    "backup": 0
+  },
+  "missing_after_replay": 0,
+  "duplicate_rows": {
+    "primary": 0,
+    "replica": 0,
+    "backup": 0
+  },
+  "slo_misses": []
+}

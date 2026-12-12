@@ -1,0 +1,42 @@
+[
+  {
+    "step": "store_started",
+    "utc": "2026-11-20T16:58:52.675+00:00"
+  },
+  {
+    "step": "single_collector_a_terminated",
+    "utc": "2026-11-20T16:58:56.371+00:00"
+  },
+  {
+    "step": "single_start",
+    "utc": "2026-11-20T16:58:56.396+00:00"
+  },
+  {
+    "step": "single_a_restarted_and_replayed",
+    "utc": "2026-11-20T16:59:13.459+00:00",
+    "replay_count": 24,
+    "replay_ms": 5176.464100019075
+  },
+  {
+    "step": "single_done",
+    "utc": "2026-11-20T16:59:13.737+00:00"
+  },
+  {
+    "step": "failover_collector_a_terminated",
+    "utc": "2026-11-20T16:59:21.469+00:00"
+  },
+  {
+    "step": "failover_start",
+    "utc": "2026-11-20T16:59:21.489+00:00"
+  },
+  {
+    "step": "failover_a_restarted_and_replayed",
+    "utc": "2026-11-20T16:59:29.638+00:00",
+    "replay_count": 0,
+    "replay_ms": 4.2212000116705894
+  },
+  {
+    "step": "failover_done",
+    "utc": "2026-11-20T16:59:29.649+00:00"
+  }
+]

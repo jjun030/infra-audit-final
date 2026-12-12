@@ -1,0 +1,24 @@
+{
+  "run_id": "20261122T183650121942Z-failover-both-loss-r1",
+  "name": "failover-both-loss-r1",
+  "environment": "school",
+  "fault": "both-loss",
+  "firewall_changed": false,
+  "sent": 155,
+  "restore_bytes": 42344448,
+  "rpo_s": 22.465899800001353,
+  "rto_s": 19.66644599999563,
+  "missing_before_replay": 55,
+  "missing_after_replay": 50,
+  "missing_by_phase": {
+    "in_backup": 0,
+    "after_backup": 50,
+    "during_outage": 0
+  },
+  "stores_differ_by": 0,
+  "duplicate_rows": 0,
+  "slo_misses": [
+    "RTO > 15 s",
+    "missing or duplicate events"
+  ]
+}

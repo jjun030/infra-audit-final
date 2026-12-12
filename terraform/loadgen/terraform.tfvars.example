@@ -1,0 +1,6 @@
+# Temporary load generator on the historical Shared Network. Keep API secrets outside the repo.
+shared_network_id = "replace-with-course-network-uuid"
+admin_cidr        = "192.0.2.10/32"
+ssh_public_key    = "replace-with-operator-public-key"
+prefix            = "auditlab"
+loadgen_offering  = "Large"

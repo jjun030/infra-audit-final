@@ -1,0 +1,9 @@
+[Unit]
+Description=auditlab readiness check every 15 s
+
+[Timer]
+OnCalendar=*:*:0/15
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,5 @@
+auditlab | 21b_poweroff_c1_r1 | started 2026-11-22 11:14:16Z
+> python.exe school-faults.py poweroff --use 1 --round 1 --config client.json
+20261122T111417192353Z-fault-poweroff-c1-r1 {'peak_rps': 10, 'avg_rps': 1.51, 'p95_ms': 1015.47, 'error_percent': 84.67, 'missing_before_replay': 508, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 27.3, 'first_success_after_stop_s': None, 'outage_to_replay_complete_s': 94.84} SLO misses: ['no success after stop', 'availability < 99%']
+longest gap between successes 0.13 s; fault errors none ; causes {'TimeoutError': 508}
+exit 0 | ended 2026-11-22 11:16:00Z

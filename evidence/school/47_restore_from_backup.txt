@@ -1,0 +1,6 @@
+auditlab | 47_restore_from_backup | started 2026-11-22 18:36:47Z
+> python.exe school-failover.py both-loss --config client.json
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T183650121942Z-failover-both-loss-r1 {'rpo_s': 22.47, 'rto_s': 19.67, 'missing_before_replay': 55, 'missing_after_replay': 50, 'duplicate_rows': 0} SLO misses: ['RTO > 15 s', 'missing or duplicate events']
+detail {'in_backup': 0, 'after_backup': 50, 'during_outage': 0}
+exit 0 | ended 2026-11-22 18:38:39Z

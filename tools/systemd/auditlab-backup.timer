@@ -1,0 +1,10 @@
+[Unit]
+Description=auditlab journal backup every 30 s
+
+[Timer]
+OnCalendar=*:*:0/30
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

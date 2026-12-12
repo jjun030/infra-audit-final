@@ -1,0 +1,11 @@
+auditlab | 22b_internal_small_r1 | started 2026-11-22 11:19:09Z
+> python.exe school-internal-load.py run --store Small --round 1 --config client.json
+20261122T111911731564Z-internal-small-c1-surge-r1 {'peak_rps': 223, 'avg_rps': 185.13, 'p95_ms': 313.09, 'error_percent': 0.46, 'missing_after_replay': 0, 'missing_before_replay': 22, 'duplicate_rows': 0, 'client_cpu_percent': 10.65} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '25.0/25.8', 'collector-1': '12.5/25.8', 'collector-2': '0.7/25.8'}
+20261122T111944293142Z-internal-small-c2-surge-r1 {'peak_rps': 215, 'avg_rps': 169.14, 'p95_ms': 330.66, 'error_percent': 0.0, 'missing_after_replay': 0, 'missing_before_replay': 0, 'duplicate_rows': 0, 'client_cpu_percent': 10.27} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '28.5/28.4', 'collector-1': '8.7/28.4', 'collector-2': '8.8/28.4'}
+20261122T112020108277Z-internal-small-c1-surge-cache-r1 {'peak_rps': 771, 'avg_rps': 395.17, 'p95_ms': 155.32, 'error_percent': 0.35, 'missing_after_replay': 0, 'missing_before_replay': 17, 'duplicate_rows': 0, 'client_cpu_percent': 16.95} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '3.8/12.1', 'collector-1': '8.0/12.1', 'collector-2': '0.6/12.1'}
+20261122T112038793874Z-internal-small-c2-surge-cache-r1 {'peak_rps': 1514, 'avg_rps': 457.3, 'p95_ms': 120.51, 'error_percent': 0.04, 'missing_after_replay': 0, 'missing_before_replay': 2, 'duplicate_rows': 0, 'client_cpu_percent': 20.04} SLO misses: none
+   node CPU busy seconds / load seconds {'store': '3.3/10.5', 'collector-1': '4.6/10.5', 'collector-2': '4.5/10.5'}
+exit 0 | ended 2026-11-22 11:20:56Z

@@ -1,0 +1,8 @@
+# deploy_vpc.py, local only (2026-12-06, Linux Python 3.13.18), no VM touched
+## 1) upgrade an old 4-token tokens.json
+new private CA in <temp copy>/tools/school/pki-vpc
+new tokens ['replication', 'backup'] in <temp copy>/tools/school/pki-vpc/tokens.json (values not shown)
+kept old values: True | names: ['backup', 'read', 'replication', 'upstream_read', 'upstream_write', 'write']
+## 2) loopback rehearsal with the per-role configs
+loopback rehearsal {'post_201': True, 'repeat_200': True, 'read_200': True, 'read_token_cannot_write': True, 'totals_token_cannot_read_journal': True, 'record_token_cannot_confirm_backup': True, 'replica_has_event': True}
+exit=0

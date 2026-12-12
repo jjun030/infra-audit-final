@@ -1,0 +1,5 @@
+auditlab | 10c3_backup_r3 | started 2026-11-22 10:19:27Z
+> python.exe school-experiment.py backup --round 3 --config client.json
+20261122T101930153140Z-backup-current-r3 {'rpo_s': 6.8, 'rto_s': 8.31, 'acked_missing_before_replay': 20, 'acked_missing_after_replay': 20, 'missing_before_replay': 40, 'missing_after_replay': 20, 'duplicate_rows': 0} SLO misses: ['missing or duplicate events']
+20261122T101952050403Z-backup-retain-r3 {'rpo_s': 7.44, 'rto_s': 11.6, 'acked_missing_before_replay': 20, 'acked_missing_after_replay': 0, 'missing_before_replay': 40, 'missing_after_replay': 0, 'duplicate_rows': 0} SLO misses: none
+exit 0 | ended 2026-11-22 10:20:21Z

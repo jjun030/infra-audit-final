@@ -1,0 +1,38 @@
+{
+  "run_id": "20261122T095018579633Z-s2-c1-surge-r1",
+  "name": "s2-c1-surge-r1",
+  "environment": "school",
+  "collectors": 1,
+  "requests": 4800,
+  "writes": 1200,
+  "workers": 40,
+  "offered_rps": null,
+  "peak_rps": 450,
+  "avg_rps": 359.79989019307095,
+  "p95_ms": 174.18089999955555,
+  "p95_write_ms": 1020.7100999996328,
+  "p95_read_ms": 108.28779999974358,
+  "error_percent": 1.3125,
+  "error_causes": {
+    "TimeoutError": 63
+  },
+  "retries": 0,
+  "cache_hit_percent": 0.0,
+  "duplicate_responses": 0,
+  "missing_before_replay": 0,
+  "missing_after_replay": 0,
+  "acked_missing": 0,
+  "unexpected": 0,
+  "duplicate_rows": 0,
+  "replayed": 63,
+  "spool_pending": 0,
+  "client_cpu_percent": 59.8,
+  "fault_errors": [],
+  "node_cpu_percent": {
+    "store": 63.80057803468209,
+    "collector-1": 85.39167254763585
+  },
+  "slo_misses": [
+    "errors > 1%"
+  ]
+}

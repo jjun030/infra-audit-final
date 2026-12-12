@@ -1,0 +1,10 @@
+11:17:16Z auditlab | loadgen-create | expected: create 1 = auditlab-loadgen
+11:17:22Z terraform init exit 0
+11:17:24Z # cloudstack_instance.loadgen will be created
+11:17:24Z Plan: 1 to add, 0 to change, 0 to destroy.
+11:17:26Z pre-check passed: target auditlab-loadgen; other VMs 9
+11:17:49Z cloudstack_instance.loadgen: Creating...
+11:17:49Z cloudstack_instance.loadgen: Creation complete after 21s [id=7a1c140c-53fe-40ed-b6e9-dc6b434f3897]
+11:17:49Z Apply complete! Resources: 1 added, 0 changed, 0 destroyed.
+11:17:49Z cloud: auditlab-loadgen Running cpu=4 memory=8192
+11:17:49Z other VMs unchanged: True (9); total 10; cpu 15/16

@@ -1,0 +1,113 @@
+{
+ "scope": "local loopback, fake tokens, code of 2026-12-06; not the school deployment",
+ "store_routes": {
+  "collector record (upstream_write)": {
+   "events": {
+    "allowed": true,
+    "status": 201
+   },
+   "summary": {
+    "allowed": false,
+    "status": 403
+   },
+   "changes": {
+    "allowed": false,
+    "status": 403
+   },
+   "backup-ack": {
+    "allowed": false,
+    "status": 403
+   }
+  },
+  "collector totals (upstream_read)": {
+   "events": {
+    "allowed": false,
+    "status": 403
+   },
+   "summary": {
+    "allowed": true,
+    "status": 200
+   },
+   "changes": {
+    "allowed": false,
+    "status": 403
+   },
+   "backup-ack": {
+    "allowed": false,
+    "status": 403
+   }
+  },
+  "replica (replication)": {
+   "events": {
+    "allowed": false,
+    "status": 403
+   },
+   "summary": {
+    "allowed": false,
+    "status": 403
+   },
+   "changes": {
+    "allowed": true,
+    "status": 200
+   },
+   "backup-ack": {
+    "allowed": false,
+    "status": 403
+   }
+  },
+  "backup (backup)": {
+   "events": {
+    "allowed": false,
+    "status": 403
+   },
+   "summary": {
+    "allowed": false,
+    "status": 403
+   },
+   "changes": {
+    "allowed": true,
+    "status": 200
+   },
+   "backup-ack": {
+    "allowed": true,
+    "status": 200
+   }
+  },
+  "agent write (write, collector only)": {
+   "events": {
+    "allowed": false,
+    "status": 403
+   },
+   "summary": {
+    "allowed": false,
+    "status": 403
+   },
+   "changes": {
+    "allowed": false,
+    "status": 403
+   },
+   "backup-ack": {
+    "allowed": false,
+    "status": 403
+   }
+  },
+  "dashboard read (read, collector only)": {
+   "events": {
+    "allowed": false,
+    "status": 403
+   },
+   "summary": {
+    "allowed": false,
+    "status": 403
+   },
+   "changes": {
+    "allowed": false,
+    "status": 403
+   },
+   "backup-ack": {
+    "allowed": false,
+    "status": 403
+   }
+  }
+ }
+}

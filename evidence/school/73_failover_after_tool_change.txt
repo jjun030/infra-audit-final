@@ -1,0 +1,6 @@
+auditlab | 73_failover_after_tool_change | started 2026-11-22 19:56:16Z
+> python.exe school-failover.py store-off --config client.json --round 5
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T195620262702Z-failover-store-off-retain-r5 {'peak_rps': 17, 'avg_rps': 9.93, 'p95_ms': 759.83, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 34.3, 'first_success_after_stop_s': 0.11, 'outage_to_replay_complete_s': 82.1} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-22 19:58:19Z

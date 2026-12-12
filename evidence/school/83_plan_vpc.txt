@@ -1,0 +1,34 @@
+auditlab | 83_plan_vpc | started 2026-11-23 02:03:04Z
+> python.exe -I tf_vpc.py plan
+# cloudstack_instance.node["backup"] will be created
+# cloudstack_instance.node["collector-1"] will be created
+# cloudstack_instance.node["collector-2"] will be created
+# cloudstack_instance.node["replica"] will be created
+# cloudstack_instance.node["store"] will be created
+# cloudstack_ipaddress.tier["app"] will be created
+# cloudstack_ipaddress.tier["data"] will be created
+# cloudstack_network.tier["app"] will be created
+# cloudstack_network.tier["data"] will be created
+# cloudstack_network_acl.tier["app"] will be created
+# cloudstack_network_acl.tier["data"] will be created
+# cloudstack_network_acl_rule.app will be created
+# cloudstack_network_acl_rule.data will be created
+# cloudstack_port_forward.app will be created
+# cloudstack_port_forward.data will be created
+# cloudstack_vpc.lab will be created
+Plan: 16 to add, 0 to change, 0 to destroy.
+EVIDENCE create cloudstack_instance=5
+EVIDENCE create cloudstack_ipaddress=2
+EVIDENCE create cloudstack_network=2
+EVIDENCE create cloudstack_network_acl=2
+EVIDENCE create cloudstack_network_acl_rule=2
+EVIDENCE create cloudstack_port_forward=2
+EVIDENCE create cloudstack_vpc=1
+EVIDENCE policy_scope=1
+EVIDENCE policy_size=1
+EVIDENCE policy_ingress=1
+EVIDENCE policy_forwards=1
+EVIDENCE policy_fixture_open_ingress_refused=1
+names: auditlab-vpc, auditlab-vpc-app, auditlab-vpc-app-acl, auditlab-vpc-backup, auditlab-vpc-collector-1, auditlab-vpc-collector-2, auditlab-vpc-data, auditlab-vpc-data-acl, auditlab-vpc-replica, auditlab-vpc-store
+plan sha256 050189d1a542b756501c30f4c5a273a8cc5a5fa62c07edde9e49b34ea339e600 | NOT APPLIED
+exit 0 | ended 2026-11-23 02:03:11Z

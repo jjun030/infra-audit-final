@@ -1,0 +1,8 @@
+auditlab | 43_store_data_loss_retain_r2_r3 | started 2026-11-22 18:16:22Z
+> python.exe school-failover.py store-loss --config client.json --round 2 --repeats 2
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T181625474697Z-failover-store-loss-retain-r2 {'peak_rps': 12, 'avg_rps': 9.99, 'p95_ms': 240.14, 'error_percent': 0.14, 'missing_before_replay': 9, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 49.7, 'first_success_after_stop_s': 0.14, 'outage_to_replay_complete_s': 104.56} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+20261122T181832875783Z-failover-store-loss-retain-r3 {'peak_rps': 13, 'avg_rps': 10.0, 'p95_ms': 219.93, 'error_percent': 0.0, 'missing_before_replay': 9, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 60.7, 'first_success_after_stop_s': 0.07, 'outage_to_replay_complete_s': 103.14} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-22 18:20:32Z

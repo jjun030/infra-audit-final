@@ -1,0 +1,10 @@
+auditlab | 98_vpc_restore | started 2026-11-23 07:51:34Z
+> python.exe school-failover.py both-loss --config client.json --round 1 --repeats 3
+targets ['auditlab-vpc-backup', 'auditlab-vpc-collector-1', 'auditlab-vpc-collector-2', 'auditlab-vpc-replica', 'auditlab-vpc-store'] paths {'store->replica': True, 'collector-1->replica': True, 'replica->primary': True}
+20261123T075137428692Z-failover-both-loss-runbook-r1 {'rpo_s': 18.41, 'rto_s': 10.6, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261123T075333444091Z-failover-both-loss-runbook-r2 {'rpo_s': 14.56, 'rto_s': 12.21, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+20261123T075458307454Z-failover-both-loss-runbook-r3 {'rpo_s': 15.31, 'rto_s': 13.13, 'missing_before_replay': 55, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0} SLO misses: none
+detail {'in_backup': 0, 'after_backup': 0, 'during_outage': 0}
+exit 0 | ended 2026-11-23 07:56:34Z

@@ -1,0 +1,21 @@
+auditlab | 10a2_s1_c2_r2 | started 2026-11-22 10:02:11Z
+> python.exe school-experiment.py s1 --config client.json
+Traceback (most recent call last):
+  File "C:\Users\****\Downloads\infra-audit\tools\school-experiment.py", line 523, in <module>
+    main()
+  File "C:\Users\****\Downloads\infra-audit\tools\school-experiment.py", line 489, in main
+    save(base, run(target, f"s1-c{count}", events, 8, reads=False, rate=rate,
+  File "C:\Users\****\Downloads\infra-audit\tools\school-experiment.py", line 252, in run
+    cpu_before = target.cpu()
+  File "C:\Users\****\Downloads\infra-audit\tools\school-experiment.py", line 117, in cpu
+    values = [int(v) for v in self.ssh(node, "head", "-n", "1", "/proc/stat").split()[1:9]]
+  File "C:\Users\****\Downloads\infra-audit\tools\school-experiment.py", line 76, in ssh
+    return subprocess.run(command, check=True, capture_output=True, text=True, timeout=60).stdout
+  File "C:\Python310\lib\subprocess.py", line 503, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "C:\Python310\lib\subprocess.py", line 1149, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "C:\Python310\lib\subprocess.py", line 1525, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['ssh', '-i', 'C:\\Users\\****\\.ssh\\auditlab_ed25519', '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes', '-o', 'StrictHostKeyChecking=yes', '-o', 'UserKnownHostsFile=C:\\Users\\****\\AppData\\Local\\DKU-InfraAudit\\work\\known_hosts', 'ubuntu@x.x.x.x', 'head -n 1 /proc/stat']' timed out after 60 seconds
+exit 1 | ended 2026-11-22 10:03:16Z

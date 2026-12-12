@@ -1,0 +1,19 @@
+DKU | Infrastructure Design and Deployment
+Stage: 14-s2-final
+Started UTC: 2026-11-20T16:59:32.6406304Z
+Executable: python
+EVIDENCE normal_peak_rps=48.000
+EVIDENCE normal_p95_ms=98.988
+EVIDENCE normal_error_percent=0.000
+EVIDENCE normal_missing_after_replay=0.000
+EVIDENCE surge_peak_rps=76.000
+EVIDENCE surge_p95_ms=1971.107
+EVIDENCE surge_error_percent=0.000
+EVIDENCE surge_missing_after_replay=0.000
+EVIDENCE scaled_peak_rps=136.000
+EVIDENCE scaled_p95_ms=2970.688
+EVIDENCE scaled_error_percent=0.000
+EVIDENCE scaled_missing_after_replay=0.000
+Other output lines omitted from submission: 0
+Command exit: 0
+Ended UTC: 2026-11-20T17:00:05.1917654Z

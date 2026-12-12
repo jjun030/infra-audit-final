@@ -1,0 +1,19 @@
+{
+  "run_id": "20261122T120931261945Z-app-durability-r4",
+  "name": "app-durability-r4",
+  "environment": "school",
+  "sent": 80,
+  "acked": 60,
+  "rpo_s": 14.77172470000005,
+  "rto_s": 21.05676659999881,
+  "acked_missing_before_replay": 20,
+  "acked_missing_after_replay": 0,
+  "missing_before_replay": 40,
+  "missing_after_replay": 0,
+  "duplicate_rows": 0,
+  "spool_before_next_backup": 80,
+  "spool_after_next_backup": 0,
+  "slo_misses": [
+    "RTO > 15 s"
+  ]
+}

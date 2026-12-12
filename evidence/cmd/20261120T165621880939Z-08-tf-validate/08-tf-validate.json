@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T16:56:24.2207214Z",
+  "Ended": "2026-11-20T16:56:37.5686586Z",
+  "Command": "terraform.exe",
+  "Label": "08-tf-validate",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

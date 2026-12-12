@@ -1,0 +1,20 @@
+auditlab | 85_backup_before_destroy | started 2026-11-23 03:03:04Z
+> python.exe -I recreate_precheck.py
+backup on this PC: final-events-20261123120309.db integrity ok rows 235424 bytes 58957824 seconds 8.2
+sha256 3b8ae1b2a2bbd4a6f8f596222652bcdb
+  raw: runs 52, recorded ids 34860, absent from the backup 0
+  followup: runs 100, recorded ids 93040, absent from the backup 0
+  resilience: runs 47, recorded ids 80712, absent from the backup 0
+loopback restore: rebuilt 235424 missing 0 unexpected 0 seconds 46.6
+plan destroy: exit 0
+  # cloudstack_instance.node["collector-1"] will be destroyed
+  # cloudstack_instance.node["collector-2"] will be destroyed
+  # cloudstack_instance.node["store"] will be destroyed
+  Plan: 0 to add, 0 to change, 3 to destroy.
+plan create from empty state: exit 0
+  # cloudstack_instance.node["collector-1"] will be created
+  # cloudstack_instance.node["collector-2"] will be created
+  # cloudstack_instance.node["store"] will be created
+  Plan: 3 to add, 0 to change, 0 to destroy.
+NOT APPLIED. No VM was deleted or created.
+exit 0 | ended 2026-11-23 03:04:06Z

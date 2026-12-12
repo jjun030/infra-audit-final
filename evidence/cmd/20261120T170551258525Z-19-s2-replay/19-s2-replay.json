@@ -1,0 +1,9 @@
+{
+  "Started": "2026-11-20T17:05:53.2711493Z",
+  "Ended": "2026-11-20T17:06:31.5028706Z",
+  "Command": "python",
+  "Label": "19-s2-replay",
+  "ExitCode": 0,
+  "Screenshot": true,
+  "Detail": "Captured dedicated native console."
+}

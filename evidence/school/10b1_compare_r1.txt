@@ -1,0 +1,9 @@
+auditlab | 10b1_compare_r1 | started 2026-11-22 10:05:12Z
+> python.exe school-experiment.py compare --round 1 --config client.json
+20261122T100515000368Z-cmp-c1-normal-r1 {'peak_rps': 82, 'avg_rps': 66.28, 'p95_ms': 72.56, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 52.9} SLO misses: none
+20261122T100530182660Z-cmp-c2-normal-r1 {'peak_rps': 80, 'avg_rps': 65.21, 'p95_ms': 73.56, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 51.8} SLO misses: none
+20261122T100545010904Z-cmp-c1-surge-r1 {'peak_rps': 335, 'avg_rps': 277.92, 'p95_ms': 202.64, 'error_percent': 0.08, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 65.7} SLO misses: none
+20261122T100610026022Z-cmp-c2-surge-r1 {'peak_rps': 464, 'avg_rps': 271.79, 'p95_ms': 201.22, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 54.4} SLO misses: none
+20261122T100635602420Z-cmp-c1-surge-cache-r1 {'peak_rps': 594, 'avg_rps': 363.38, 'p95_ms': 139.1, 'error_percent': 0.15, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 76.0} SLO misses: none
+20261122T100656727320Z-cmp-c2-surge-cache-r1 {'peak_rps': 576, 'avg_rps': 339.45, 'p95_ms': 161.66, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 69.1} SLO misses: none
+exit 0 | ended 2026-11-22 10:07:18Z

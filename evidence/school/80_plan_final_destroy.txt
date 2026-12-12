@@ -1,0 +1,15 @@
+auditlab | 80_plan_final_destroy | started 2026-11-23 03:04:22Z
+> python.exe -I tf_stage.py plan final-destroy
+03:04:23Z auditlab | terraform plan final-destroy | approved: delete 3, change 0
+03:04:23Z school.tfvars: collector_count = 2
+03:04:25Z # cloudstack_instance.node["collector-1"] will be destroyed
+03:04:25Z # cloudstack_instance.node["collector-2"] will be destroyed
+03:04:25Z # cloudstack_instance.node["store"] will be destroyed
+03:04:25Z Plan: 0 to add, 0 to change, 3 to destroy.
+03:04:26Z target delete: auditlab-collector-1 (cloudstack_instance.node["collector-1"])
+03:04:26Z target delete: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+03:04:26Z target delete: auditlab-store (cloudstack_instance.node["store"])
+03:04:26Z plan-policy forbids deletes by design; gated by exact-target check and owner approval
+03:04:27Z plan sha256 13313a768974848d4c778977990d6a9e66399f74a3a46ed6a26cdc49be70df93
+03:04:27Z NOT APPLIED
+exit 0 | ended 2026-11-23 03:04:27Z

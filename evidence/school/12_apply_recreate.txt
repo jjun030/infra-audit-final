@@ -1,0 +1,18 @@
+10:23:02Z auditlab | terraform apply recreate | approved: create 3, change 0
+10:23:04Z target create: auditlab-collector-1 (cloudstack_instance.node["collector-1"])
+10:23:04Z target create: auditlab-collector-2 (cloudstack_instance.node["collector-2"])
+10:23:04Z target create: auditlab-store (cloudstack_instance.node["store"])
+10:23:04Z pre-check passed; other VMs 6
+10:23:04Z > terraform apply recreate.tfplan
+10:23:07Z cloudstack_instance.node["store"]: Creating...
+10:23:07Z cloudstack_instance.node["collector-1"]: Creating...
+10:23:07Z cloudstack_instance.node["collector-2"]: Creating...
+10:23:29Z cloudstack_instance.node["collector-2"]: Creation complete after 22s [id=6dd526f1-668b-4eda-a873-1e5b95836fc4]
+10:23:44Z cloudstack_instance.node["store"]: Creation complete after 37s [id=da8c236a-6099-49a4-8d69-0b317f044417]
+10:23:53Z cloudstack_instance.node["collector-1"]: Creation complete after 46s [id=c19fab7e-d6db-4ba2-800b-b09ea43e23d1]
+10:23:53Z Apply complete! Resources: 3 added, 0 changed, 0 destroyed.
+10:23:53Z apply exit: 0
+10:23:53Z cloud: auditlab-collector-1 count=1
+10:23:53Z cloud: auditlab-collector-2 count=1
+10:23:53Z cloud: auditlab-store count=1
+10:23:53Z other VMs unchanged: True (6); total 6 -> 9

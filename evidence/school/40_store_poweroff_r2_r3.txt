@@ -1,0 +1,8 @@
+auditlab | 40_store_poweroff_r2_r3 | started 2026-11-22 18:06:45Z
+> python.exe school-failover.py store-off --config client.json --round 2 --repeats 2
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T180648577313Z-failover-store-off-r2 {'peak_rps': 16, 'avg_rps': 9.92, 'p95_ms': 668.98, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 31.4, 'first_success_after_stop_s': 0.15, 'outage_to_replay_complete_s': 73.84} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+20261122T180830672285Z-failover-store-off-r3 {'peak_rps': 17, 'avg_rps': 10.0, 'p95_ms': 671.19, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 26.4, 'first_success_after_stop_s': 0.12, 'outage_to_replay_complete_s': 74.44} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-22 18:10:06Z

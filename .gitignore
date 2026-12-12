@@ -1,0 +1,15 @@
+.work/
+__pycache__/
+.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+*.db*
+*.zip
+*.exe
+.env*
+START.cmd
+evidence-raw/

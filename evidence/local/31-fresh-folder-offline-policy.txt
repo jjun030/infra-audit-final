@@ -1,0 +1,26 @@
+# fresh-folder-check.py --offline-policy, 2026-12-07, local container: synthetic plans only, no terraform, nothing planned or applied
+[ok] offline policy: compliant plan -> exit 0, verdict pass (expected pass)
+    EVIDENCE policy_scope=1
+    EVIDENCE policy_size=1
+    EVIDENCE policy_ingress=1
+    EVIDENCE policy_forwards=1
+    EVIDENCE policy_fixtures_as_intended=1
+    EVIDENCE verdict=pass
+[ok] offline policy: open SSH ingress -> exit 1, verdict violation (expected violation)
+    EVIDENCE policy_scope=1
+    EVIDENCE policy_size=1
+    EVIDENCE policy_ingress=0
+    EVIDENCE policy_forwards=1
+    EVIDENCE policy_fixtures_as_intended=1
+    EVIDENCE verdict=violation
+[ok] offline policy: plan cut off (unreadable) -> exit 2, verdict checker_error (expected checker_error)
+    EVIDENCE plan_unreadable=JSONDecodeError
+    EVIDENCE verdict=checker_error
+    EVIDENCE fixture[foreign VM name] as intended
+    EVIDENCE fixture[plan deletes a VM] as intended
+[ok] offline policy: plan without resource fields -> exit 2, verdict checker_error (expected checker_error)
+    EVIDENCE plan_unreadable=KeyError
+    EVIDENCE verdict=checker_error
+    EVIDENCE fixture[foreign VM name] as intended
+    EVIDENCE fixture[plan deletes a VM] as intended
+failed steps: none; synthetic plans only, no terraform, nothing planned or applied

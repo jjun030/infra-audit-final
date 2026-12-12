@@ -1,0 +1,18 @@
+auditlab | 17_06_collector_1_journal | started 2026-11-22 10:45:24Z
+> python.exe -I node_extra.py journal collector-1
+[auditlab-collector-1]
+$ sudo journalctl -u infra-audit -n 25 --no-pager
+  Nov 22 10:25:44 auditlab-collector-1 systemd[1]: Started infra-audit.service - Audit collector or journal.
+  Nov 22 10:26:57 auditlab-collector-1 systemd[1]: Stopping infra-audit.service - Audit collector or journal...
+  Nov 22 10:26:57 auditlab-collector-1 systemd[1]: infra-audit.service: Deactivated successfully.
+  Nov 22 10:26:57 auditlab-collector-1 systemd[1]: Stopped infra-audit.service - Audit collector or journal.
+  Nov 22 10:26:57 auditlab-collector-1 systemd[1]: Started infra-audit.service - Audit collector or journal.
+  Nov 22 10:27:06 auditlab-collector-1 systemd[1]: Stopping infra-audit.service - Audit collector or journal...
+  Nov 22 10:27:06 auditlab-collector-1 systemd[1]: infra-audit.service: Deactivated successfully.
+  Nov 22 10:27:06 auditlab-collector-1 systemd[1]: Stopped infra-audit.service - Audit collector or journal.
+  Nov 22 10:27:16 auditlab-collector-1 systemd[1]: Started infra-audit.service - Audit collector or journal.
+  Nov 22 10:27:28 auditlab-collector-1 systemd[1]: Stopping infra-audit.service - Audit collector or journal...
+  Nov 22 10:27:28 auditlab-collector-1 systemd[1]: infra-audit.service: Deactivated successfully.
+  Nov 22 10:27:28 auditlab-collector-1 systemd[1]: Stopped infra-audit.service - Audit collector or journal.
+  Nov 22 10:27:28 auditlab-collector-1 systemd[1]: Started infra-audit.service - Audit collector or journal.
+exit 0 | ended 2026-11-22 10:45:26Z

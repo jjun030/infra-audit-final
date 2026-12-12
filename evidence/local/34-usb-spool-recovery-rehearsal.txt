@@ -1,0 +1,11 @@
+usb spool recovery test 20261211T053541Z (rehearsal on one device)
+PC  spool: /tmp/auditlab-usb-csiyu8uw/pc/usb-test-20261211T053541Z/spool  {"volume_id": 39}
+USB spool: /tmp/auditlab-usb-csiyu8uw/usb/auditlab-usb-test-20261211T053541Z  {"volume_id": 39}
+store baseline: 20 events
+collectors down: enqueue {'kept copies=2': 60}, send failed 60/60, held {'pc': 60, 'usb': 60}
+PC spool folder renamed to spool.moved-aside; original path exists: False
+USB-only replay: CLI exit 0 in 0.225s, {"kept": null, "delivered": 60, "pending": 0, "awaiting_backup_or_retry": 0, "conflicts": 0, "unreadable_spools": 1, "same_file": false, "accepted_by": {"1": 60}}
+  sent 60, stored 60, missing 0, duplicates 0, unexpected 0; PC path recreated during replay: False
+PC copy returned with 60 events: CLI exit 0, store rows added 0
+store baseline unchanged: True (20 events)
+RESULT PASS

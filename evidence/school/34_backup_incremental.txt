@@ -1,0 +1,36 @@
+auditlab | 34_backup_incremental | started 2026-11-22 14:13:20Z
+> python.exe -I backup_incremental.py
+2026-11-22T13:59:17+00:00 rows  154701 seconds 24.751
+2026-11-22T13:59:40+00:00 rows       0 seconds 10.088
+2026-11-22T14:00:10+00:00 rows       2 seconds 10.105
+2026-11-22T14:00:40+00:00 rows       0 seconds 10.087
+2026-11-22T14:01:10+00:00 rows       0 seconds 10.072
+2026-11-22T14:01:40+00:00 rows      50 seconds 10.168
+2026-11-22T14:02:10+00:00 rows       0 seconds 10.078
+2026-11-22T14:02:40+00:00 rows      51 seconds 10.309
+2026-11-22T14:03:10+00:00 rows     149 seconds 10.161
+2026-11-22T14:03:40+00:00 rows      50 seconds 10.124
+2026-11-22T14:04:10+00:00 rows       0 seconds 10.087
+2026-11-22T14:04:40+00:00 rows     115 seconds 10.164
+2026-11-22T14:05:10+00:00 rows      85 seconds 10.130
+2026-11-22T14:05:40+00:00 rows      50 seconds 10.159
+2026-11-22T14:06:10+00:00 rows       0 seconds 10.081
+2026-11-22T14:06:40+00:00 rows      45 seconds 10.225
+2026-11-22T14:07:10+00:00 rows     155 seconds 10.166
+2026-11-22T14:07:40+00:00 rows       0 seconds 10.085
+2026-11-22T14:08:11+00:00 rows     530 seconds 10.506
+2026-11-22T14:08:41+00:00 rows     907 seconds 10.548
+2026-11-22T14:09:11+00:00 rows    1795 seconds 10.642
+2026-11-22T14:09:40+00:00 rows    1268 seconds 10.270
+2026-11-22T14:10:10+00:00 rows       2 seconds 10.141
+2026-11-22T14:10:40+00:00 rows       0 seconds 10.100
+2026-11-22T14:11:10+00:00 rows       0 seconds 10.088
+2026-11-22T14:11:40+00:00 rows       0 seconds 10.111
+2026-11-22T14:12:10+00:00 rows       0 seconds 10.084
+2026-11-22T14:12:40+00:00 rows       0 seconds 10.111
+2026-11-22T14:13:10+00:00 rows       0 seconds 10.075
+runs 29 idle 13 idle median seconds 10.087
+runs that carried rows 16 unreachable-source alerts 29
+mirror rows 159955 estimated transfer bytes per row 203
+full copy full-20261122T135917646633Z.db 38682624
+exit 0 | ended 2026-11-22 14:13:22Z

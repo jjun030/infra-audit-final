@@ -1,0 +1,3 @@
+two-path test 2026-12-09T07:17:13.084+00:00 | host vm… | python 3.13.18 | posix
+round 1 cut A: 95.03 s, new 200, server ACK+stored 200 (A 0, B 200), spool only 0, availability 100.0%, first success 1.012 s, rerouted 93 (create->ACK first 1011.6 ms, max 1017.5 ms), create->ACK p95 1013.4 ms max 1017.5 ms, after reopen A 11 B 9, missing 0, duplicates 0, live-path failed attempts 0 | PASS
+RESULT PASS

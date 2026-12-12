@@ -1,0 +1,5 @@
+auditlab | 21b_poweroff_c2_r2 | started 2026-11-22 11:11:59Z
+> python.exe school-faults.py poweroff --use 2 --round 2 --config client.json
+20261122T111200724697Z-fault-poweroff-c2-r2 {'peak_rps': 11, 'avg_rps': 9.92, 'p95_ms': 1095.35, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 29.4, 'first_success_after_stop_s': 0.1, 'outage_to_replay_complete_s': 53.8} SLO misses: none
+longest gap between successes 0.34 s; fault errors none ; causes {}
+exit 0 | ended 2026-11-22 11:13:03Z

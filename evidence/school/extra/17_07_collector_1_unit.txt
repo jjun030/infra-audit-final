@@ -1,0 +1,26 @@
+auditlab | 17_07_collector_1_unit | started 2026-11-22 10:45:30Z
+> python.exe -I node_extra.py unit collector-1
+[auditlab-collector-1]
+$ systemctl cat infra-audit
+  # /etc/systemd/system/infra-audit.service
+  [Unit]
+  Description=Audit collector or journal
+  After=network-online.target
+  Wants=network-online.target
+
+  [Service]
+  DynamicUser=yes
+  StateDirectory=infra-audit
+  WorkingDirectory=/var/lib/infra-audit
+  LoadCredential=config.json:/etc/infra-audit/config.json
+  LoadCredential=tls.key:/etc/infra-audit/tls.key
+  ExecStart=/usr/bin/python3 /opt/infra-audit/service.py %d/config.json
+  Restart=on-failure
+  NoNewPrivileges=yes
+  PrivateTmp=yes
+  ProtectSystem=strict
+  ProtectHome=yes
+
+  [Install]
+  WantedBy=multi-user.target
+exit 0 | ended 2026-11-22 10:45:31Z

@@ -1,0 +1,6 @@
+auditlab | 58_final_regression_store_loss | started 2026-11-22 19:10:00Z
+> python.exe school-failover.py store-loss --config client.json --round 4
+targets ['auditlab-store', 'auditlab-collector-1', 'auditlab-collector-2'] paths {'store->replica': True, 'collector-1->replica': True, 'collector-2->primary': True}
+20261122T191003106441Z-failover-store-loss-retain-r4 {'peak_rps': 12, 'avg_rps': 9.98, 'p95_ms': 221.66, 'error_percent': 0.0, 'missing_before_replay': 8, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 31.3, 'first_success_after_stop_s': 0.16, 'outage_to_replay_complete_s': 109.43} SLO misses: none
+detail {'primary': 0, 'replica': 0, 'backup': 0}
+exit 0 | ended 2026-11-22 19:12:09Z

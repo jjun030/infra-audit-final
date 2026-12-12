@@ -1,0 +1,11 @@
+auditlab | 54_capacity_steps | started 2026-11-22 18:58:33Z
+> python.exe school-capacity.py --config client.json --step 300x60 --step 360x60 --step 420x60 --step 480x60
+20261122T185834565699Z-capacity-two-way-300rps-60s {'peak_rps': 365, 'avg_rps': 299.72, 'p95_ms': 210.01, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 68.2} SLO misses: none
+offered 300/s, served 299.7/s, p95 from schedule 219 ms, errors 0.00%, generator delay p95 15 ms
+20261122T185943910655Z-capacity-two-way-360rps-60s {'peak_rps': 428, 'avg_rps': 358.64, 'p95_ms': 191.16, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 72.1} SLO misses: none
+offered 360/s, served 358.6/s, p95 from schedule 200 ms, errors 0.00%, generator delay p95 15 ms
+20261122T190053030060Z-capacity-two-way-420rps-60s {'peak_rps': 495, 'avg_rps': 419.4, 'p95_ms': 353.88, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 75.9} SLO misses: none
+offered 420/s, served 419.4/s, p95 from schedule 387 ms, errors 0.00%, generator delay p95 16 ms
+20261122T190201540996Z-capacity-two-way-480rps-60s {'peak_rps': 565, 'avg_rps': 471.7, 'p95_ms': 659.19, 'error_percent': 0.0, 'missing_before_replay': 0, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 83.2} SLO misses: none
+offered 480/s, served 471.7/s, p95 from schedule 851 ms, errors 0.00%, generator delay p95 514 ms
+exit 0 | ended 2026-11-22 19:03:11Z

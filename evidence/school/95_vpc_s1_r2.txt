@@ -1,0 +1,4 @@
+auditlab | 95_vpc_s1_r2 | started 2026-11-23 07:46:45Z
+> python.exe school-experiment.py s1 --config client.json --out vpc
+20261123T074648283705Z-s1-c2 {'peak_rps': 13, 'avg_rps': 9.97, 'p95_ms': 1088.99, 'error_percent': 0.42, 'missing_before_replay': 1, 'missing_after_replay': 0, 'duplicate_rows': 0, 'spool_pending': 0, 'client_cpu_percent': 61.5, 'first_success_after_stop_s': 0.13, 'outage_to_replay_complete_s': 22.08} SLO misses: none
+exit 0 | ended 2026-11-23 07:47:21Z

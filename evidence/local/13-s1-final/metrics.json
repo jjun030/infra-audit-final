@@ -1,0 +1,34 @@
+{
+  "single": {
+    "requests": 24,
+    "workers": 4,
+    "peak_rps": 0,
+    "p95_ms": 1266.8444000300951,
+    "error_percent": 100.0,
+    "cpu_percent": 12.048345300742069,
+    "rss_mib": 46.3359375,
+    "retries": 0,
+    "cache_hit_percent": 0.0,
+    "missing_before_replay": 24,
+    "missing_after_replay": 0,
+    "duplicate_rows": 0,
+    "recovery_ms": 17105.05250003189,
+    "first_success_ms": 0
+  },
+  "failover": {
+    "requests": 24,
+    "workers": 4,
+    "peak_rps": 4,
+    "p95_ms": 1279.7311000176705,
+    "error_percent": 0.0,
+    "cpu_percent": 14.101744339321517,
+    "rss_mib": 69.26171875,
+    "retries": 24,
+    "cache_hit_percent": 0.0,
+    "missing_before_replay": 0,
+    "missing_after_replay": 0,
+    "duplicate_rows": 0,
+    "recovery_ms": 8179.208399960771,
+    "first_success_ms": 1148.3401999576017
+  }
+}

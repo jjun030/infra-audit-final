@@ -1,0 +1,50 @@
+{
+  "normal": {
+    "requests": 48,
+    "workers": 4,
+    "peak_rps": 48,
+    "p95_ms": 98.98780001094565,
+    "error_percent": 0.0,
+    "cpu_percent": 194.60617575254486,
+    "rss_mib": 48.3125,
+    "retries": 0,
+    "cache_hit_percent": 0.0,
+    "missing_before_replay": 0,
+    "missing_after_replay": 0,
+    "duplicate_rows": 0,
+    "recovery_ms": null,
+    "first_success_ms": 55.18730002222583
+  },
+  "surge": {
+    "requests": 480,
+    "workers": 40,
+    "peak_rps": 76,
+    "p95_ms": 1971.107400022447,
+    "error_percent": 0.0,
+    "cpu_percent": 146.3590720219098,
+    "rss_mib": 51.47265625,
+    "retries": 0,
+    "cache_hit_percent": 0.0,
+    "missing_before_replay": 0,
+    "missing_after_replay": 0,
+    "duplicate_rows": 0,
+    "recovery_ms": null,
+    "first_success_ms": 93.25880004325882
+  },
+  "scaled": {
+    "requests": 480,
+    "workers": 40,
+    "peak_rps": 136,
+    "p95_ms": 2970.688199973665,
+    "error_percent": 0.0,
+    "cpu_percent": 94.12728145224295,
+    "rss_mib": 71.8515625,
+    "retries": 0,
+    "cache_hit_percent": 96.94444444444444,
+    "missing_before_replay": 0,
+    "missing_after_replay": 0,
+    "duplicate_rows": 0,
+    "recovery_ms": null,
+    "first_success_ms": 106.471800012514
+  }
+}

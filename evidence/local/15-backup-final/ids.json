@@ -1,0 +1,14 @@
+{
+  "backup": {
+    "backup_event": "607f6ff65ad14e81afce613352aba713",
+    "after_backup": [
+      "a5c6c98b09b649b3a935633ffa60e481",
+      "aad0015efb8a476a9ccae32c548a08a6"
+    ],
+    "outage_event": "6cdb0e511c89434fa781d6b2525381d7",
+    "restored": [
+      "607f6ff65ad14e81afce613352aba713",
+      "6cdb0e511c89434fa781d6b2525381d7"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+09:44:46Z auditlab | approved replacement | 2026-11-22
+09:44:48Z pre-check passed: targets ['auditlab-collector-1', 'auditlab-store']; other VMs 6
+09:44:48Z > terraform apply c1fix.tfplan
+09:44:50Z cloudstack_instance.node["store"]: Destroying... [id=a35a3858-e233-4ba7-8af1-045c06ee0863]
+09:44:50Z cloudstack_instance.node["collector-1"]: Destroying... [id=c8c6986f-f3ff-4b44-8e54-47faaf838da5]
+09:45:05Z cloudstack_instance.node["collector-1"]: Destruction complete after 15s
+09:45:05Z cloudstack_instance.node["store"]: Destruction complete after 15s
+09:45:05Z cloudstack_instance.node["collector-1"]: Creating...
+09:45:05Z cloudstack_instance.node["store"]: Creating...
+09:45:27Z cloudstack_instance.node["collector-1"]: Creation complete after 21s [id=4242087b-9652-438e-a4ef-54c571fd2754]
+09:45:42Z cloudstack_instance.node["store"]: Creation complete after 36s [id=69a82d38-76fd-41c0-85c3-222accb18c0d]
+09:45:42Z Apply complete! Resources: 2 added, 0 changed, 2 destroyed.
+09:45:42Z Outputs:
+09:45:42Z node_addresses = <sensitive>
+09:45:42Z apply exit: 0
+09:45:42Z auditlab-store: new id=True old expunged=True state=Running
+09:45:42Z auditlab-collector-1: new id=True old expunged=True state=Running
+09:45:42Z other VMs unchanged: True (6); total 8
+09:45:45Z follow-up plan detailed-exitcode: 0 (0 = No changes)
